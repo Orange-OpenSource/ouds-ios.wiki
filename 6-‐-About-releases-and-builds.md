@@ -27,7 +27,7 @@ Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80
 The builds are available through TestFlight. Snapshots tags are made for each builds: a `ci` tags and a `Test_Flight` tag. They are suffixed by the commit hash which has been pull for builds. In theory, a `ci` tag means the stuff has already be built, and the `Test_Flight` tag means the built has been uploaded. No releases on GitHub are created here, [only lightweight tags](https://github.com/Orange-OpenSource/ouds-ios/tags).
 
 ```text
-For example a commit of hash 1ebf090fd64fc02e0a11c59296e3c32749e1351e will have two tags: _ci/1ebf090_ and *Test_Flight/1ebf090*
+For example a commit of hash 1ebf090fd64fc02e0a11c59296e3c32749e1351e will have two tags: ci/1ebf090 and Test_Flight/1ebf090
 ```
 
 ## Alpha builds
