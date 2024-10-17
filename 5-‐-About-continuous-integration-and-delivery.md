@@ -1,16 +1,14 @@
-# Continuous integration and delivery
-
 Today we host the project fully in this GitHub repository. However, because we do not want to leave outside certificates and provisioning profiles, we keep these sensitive files in our own GitLab CI runners and use a dedicated project to make the alpha, beta and production builds.
 
 In the future, the demo app will be moved there so as to build it using both this public and open source repository (converted to a full Swift Package project) and internal private resources (like assets or brand elements).
 
-## About CI/CD with GitLabCI
+# About CI/CD with GitLabCI
 
 You can setup in your side a _GitLab CI_ runner which can trigger some _Fastlane_ actions for example each night.
 However of course you will need _distribution certificate_ (in .p12 format with private key) and the _release provisioning profile_ in your runner keychain.
 Of course you will need also to fill secrets and environement variables. Do not expect use to share these secrets.
 
-### GitLab CI pipeline
+## GitLab CI pipeline
 
 You can copy/paste this file to define your YAML for GitLab CI.
 
@@ -220,7 +218,7 @@ build_production:
   when: manual
 ```
 
-### Prepare environement build Shell script
+## Prepare environement build Shell script
 
 We use a script to prepare the workspace
 
@@ -347,7 +345,7 @@ export IOS_APP_COMMIT_SHA
 echo "✅ It seems all environment variables are defined, let's continue"
 ```
 
-### GitHub download Shell script
+## GitHub download Shell script
 
 The fllowing script will download the source from GitHub with the workspace prepared by the previous script.
 
@@ -436,9 +434,9 @@ echo "✅ It seems the sources have been downloaded and extracted successfully!"
 
 Note that the *GITHUB_ACCESS_TOKEN* mus be a fine grained personal access token with permissions *read and write* for *contents*, *read only* for *metadata*, and *read and write* for *commit statuses* and *issues*. Click on [this hyperlink](https://github.com/settings/tokens?type=beta) to create such token, however you may need to contact your GitHub organization admins for validation or help. For [Orange-OpenSource](https://github.com/Orange-OpenSource), use the usual help address you should know.
 
-## How it works
+# How it works
 
-### Alpha builds
+## Alpha builds
 
 The *alpha* builds must be created using a manual trigger of our internal pipeline. It needs a <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-GitHub-branch-commit.png">branch</a> to pull with sources to builds, and some issue(s) number(s). The last commit hash will be computed and used. A first step will prepare the build then a second step will build and upload the app.
 
@@ -448,7 +446,7 @@ Both our <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/doc
 
 There are also in the app <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-in_app.jpeg">some extra fields</a> defined in the app _Info.plist_ through _Fastlane_ and _GitLab CI_ showing the app version, its build number, the build type (DEBUG for local builds, ALPHA for alpha release, BETA for beta release, PROD for production release) and the build details (issues numbers). The <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-display_name.jpeg">display name</a> will be modified too.
 
-### Beta builds
+## Beta builds
 
 The *beta* builds are created with a scheduled pipeline.
 This is quite the same logic as *alpha builds*, but with Git tags associated to the builds on *develop* branch (one for the build prefixed by *ci/*, one for TestFlight upload prefixed by *Test_Flight*) with commit hash as suffix.
