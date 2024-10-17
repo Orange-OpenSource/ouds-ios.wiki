@@ -1,18 +1,16 @@
-# How to update tokens
-
 Until at least the version [v0.4.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.4.0) of the project, the tokens were added manually in the code base. It was time consuming but we managed until now to deal all the tokens, test the architecture and stress it, and implement unit tests. In a near future we will sue an internal project, nicknamed "tokenator" which will parse the JSON files outputed by *Figma* to Swift source code.
 
 If you want to submit new tokens, you must follow these steps.
 
-## Create an issue
+# Create an issue
 
 The *Token Update Request* issue template can help you when you will [create the issue asking for tokens updates](https://github.com/Orange-OpenSource/ouds-ios/issues/new?template=token_update.yml)
 
-## Submit a clean pull request
+# Submit a clean pull request
 
 You may have to update several parts of the library to have a good implement of the tokens
 
-### For raw tokens
+## For raw tokens
 
 You will find several types of files for raw tokens you should update:
 * First, the "values files": they contain extensions of _Swift enum_ gathering the tokens ; values are defined there
@@ -28,7 +26,7 @@ Do not forget to update the unit tests. If a token has been renamed, rename the 
 
 In few words, raw tokens are just universes of raw values.
 
-### For semantic tokens
+## For semantic tokens
 
 You will find several types of files for semantic tokens you should update:
 * First, the "values files": it contains semantic tokens declarations and definitions as protocols
