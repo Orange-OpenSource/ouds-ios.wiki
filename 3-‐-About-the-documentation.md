@@ -1,6 +1,4 @@
-# About the documentation
-
-## Upload web content (now)
+# Upload web content (now)
 
 We explained in the [DEVELOP file](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#documentation) and [the release README](https://github.com/Orange-OpenSource/ouds-ios/tree/develop/docs_release#about-documentation) how the documentation is managed.
 
@@ -11,7 +9,7 @@ Thus, until now we build the documentation using Xcode, and export each DocC cat
 
 The [uploadWebDoc](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/uploadWebDoc.sh) does this job.
 
-## Build web content (before)
+# Build web content (before)
 
 If you want the script to convert the _Swift package_ DocC catalogs (without any reference to non-macOS API like UIKit), the following script can help:
 
