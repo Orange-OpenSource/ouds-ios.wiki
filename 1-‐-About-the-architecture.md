@@ -61,4 +61,4 @@ flowchart TD
 
 # The showcase app
 
-Today the project contains a demo application exposing the features provided by the library. In the future this project will be move elswhere, inside an internal forge so as to be able the application with open source public content (this library) and also private assets which should not be exposed
+Today the project contains a demo application exposing the features provided by the library. In the future this project will be move elsewhere, inside an internal forge so as to be able  to build the application with open source public content (this library) and also private assets which should not be exposed (fonts, resources, brands to not subclass, etc.).
