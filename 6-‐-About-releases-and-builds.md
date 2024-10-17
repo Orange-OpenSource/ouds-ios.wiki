@@ -32,6 +32,6 @@ For example a commit of hash 1ebf090fd64fc02e0a11c59296e3c32749e1351e will have 
 
 ## Alpha builds
 
-Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD) can ake alpha builds using branches to pull and build.
-The builds are available through TestFlight
-No tags are done.
+Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD) can make alpha builds using branches to pull and build.
+The builds are available through TestFlight.
+No tags nor release are done.
