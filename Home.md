@@ -2,7 +2,7 @@
 
 ## Why this wiki?
 
-You will find here some informations related to this GitHub project which do not have any suitable place in *DEVELOP*, *CONTRIBUTING* or *README* files. This documention are more for the development team or any contributor looking for more details.
+You will find here some informations related to this GitHub project which do not have any suitable place in *DEVELOP*, *CONTRIBUTING* or *README* files. This documention are more for the development team or any contributor looking for more details. Charts, scripts and other heavy content can be stored here. 
 
 ## Maybe you wanted these files
 
