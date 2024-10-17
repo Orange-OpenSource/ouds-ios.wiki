@@ -1,4 +1,4 @@
-# Continuous intergation and delivery
+# Continuous integration and delivery
 
 Today we host the project fully in this GitHub repository. However, because we do not want to leve outside certificates and provisoning profiles, we keep these sensitive files in our own GitLab CI runners and use a dedicated project to make the alpha, beta and production builds.
 
