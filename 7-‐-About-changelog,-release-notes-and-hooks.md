@@ -172,7 +172,7 @@ Then run the following command to build a release note from tag1 to tag2 (or HEA
 git cliff --config cliff.toml --output RELEASE_NOTE.md tag1..tag2
 ```
 
-## About changelog
+# About changelog
 
 You can use the same tool for CHANGELOG if you want to keep only one CHANGELOG, but this tool is not suitable if several CHANGELOG exist (like one per module).
 In case you want one CHANGELOG, apply the following `.toml` file and run `git-cliff`.
