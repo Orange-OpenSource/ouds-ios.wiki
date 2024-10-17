@@ -1,6 +1,6 @@
 # Continuous integration and delivery
 
-Today we host the project fully in this GitHub repository. However, because we do not want to leve outside certificates and provisoning profiles, we keep these sensitive files in our own GitLab CI runners and use a dedicated project to make the alpha, beta and production builds.
+Today we host the project fully in this GitHub repository. However, because we do not want to leave outside certificates and provisioning profiles, we keep these sensitive files in our own GitLab CI runners and use a dedicated project to make the alpha, beta and production builds.
 
 In the future, the demo app will be moved there so as to build it using both this public and open source repository (converted to a full Swift Package project) and internal private resources (like assets or brand elements).
 
@@ -12,7 +12,7 @@ Of course you will need also to fill secrets and environement variables. Do not 
 
 ### GitLab CI pipeline
 
-You ca, copy/paste this file to define your about YAML for GitLab CI.
+You can copy/paste this file to define your YAML for GitLab CI.
 
 ```yaml
 # Software Name: OUDS iOS
