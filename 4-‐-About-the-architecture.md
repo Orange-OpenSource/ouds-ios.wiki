@@ -62,3 +62,19 @@ flowchart TD
 # The showcase app
 
 Today the project contains a demo application exposing the features provided by the library. In the future this project will be move elswhere, inside an internal forge so as to be able the application with open source public content (this library) and also private assets which should not be exposed
+
+# The tokens
+
+Tokens can be seen as atomic elements (but not with the same definition as in atomic design like the [Orange Design System implementation](https://github.com/Orange-OpenSource/ods-ios/)).
+
+A *raw token* contains a raw value, like a dimension, a color, a size. We use here the smallest primitive type possible for several reasons. First, they will have a lower memory fingerprint (much better to save hunderds of hexadecimal strings compared to SwiftUI Color obbjects). In addition, because we splitted tokens in protocols / enums, and make implemention in extensions, and allow overriding, we are constrained to use @objc runtime which force us to use Objective-C compatible types. Having less code, not complex, will help the tokenator (the tool generated Swift source code from Figma JSON) to provide Swift sources in the near future.
+
+A *semantic token* points to a raw token, and is used by components. A semantic token brings meanings, higher level notions. For example, a raw token can be a "red color", and a semantic token pointing to it can be a "danger information color".
+
+# The themes
+
+A theme is, a fact, a big massive bucket of semantic tokens. We choose to pack all semantic tokens in protocols, so as to force any theme to manage them. Because Swift does not have notions of abstract classes compared to Kotlin, we have choosen to define an `OUDSTheme` which can be considered like an almost-abstract class.
+
+Then, a white label them may just inherit from this class and override the tokens it needs.
+The real, default theme to use, will be the `OrangeTheme` providing in its module brand colors and overriding some tokens with the suitable values. In fact, because the `OUDSTheme` and the `OrangeTheme` are isolated, the `OUDSTheme` cannot get the Orange brand colors, so some tokens cannot be defined at that level but remaing overridable in the subclass.
+
