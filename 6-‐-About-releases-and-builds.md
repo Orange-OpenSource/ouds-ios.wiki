@@ -14,8 +14,8 @@ For example a release v0.4.0 will have a tag 0.4.0 and a release on GitHub
 
 ## Release candidates
 
-We can make release candidats tags, withut release. It means the release will come soon and is considered enoughs table.
-We add the *-rc* suffix with an interger value in the end, starting by 1? and incremented by 1 at each step.
+We can make release candidats tags, without release. It means the release will come soon and is considered enoughs table.
+We add the *-rc* suffix with an interer value in the end, starting by 1, and incremented by 1 at each step.
 
 ```text
 For example a release candidate for version v0.4.0 will have a tag 0.4.0-rc1, then maybe 0.4.0-rc2, etc.
