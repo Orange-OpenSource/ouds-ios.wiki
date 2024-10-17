@@ -1,10 +1,8 @@
-# Orange Unified Design System iOS library wiki
-
-## Why this wiki?
+# Why this wiki?
 
 You will find here some informations related to this GitHub project which do not have any suitable place in *DEVELOP*, *CONTRIBUTING* or *README* files. This documentation is more for the development team or any contributor looking for more details. Charts, scripts and other heavy content can be stored here. 
 
-## Common files references
+# Common files references
 
 Maybe you were looking for some particular files or references:
 
