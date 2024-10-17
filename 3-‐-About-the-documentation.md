@@ -5,9 +5,9 @@
 We explained in the [DEVELOP file](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#documentation) and [the release README](https://github.com/Orange-OpenSource/ouds-ios/tree/develop/docs_release#about-documentation) how the documentation is managed.
 
 In fact, the OUDS project contains mainly the iOS library exposed as a Swift Package, which contains several targets.
-We failed to find an efficient and suer friendly solution to get the DocC documentation in the source code and convert to HTML pages ; there were each time issues with iOS-specific API or management of multiple targets.
+We failed to find an efficient and user friendly solution to get the DocC documentation in the source code and convert to HTML pages ; there were each time issues with iOS-specific API (like UIKit) or management of multiple targets.
 
-Thus, until now we build the documentation using Xcode, and export each DocC catalog as DocC archives. Then a script process all these folders and merge them before pushing the result to the GitHub pages dedicated page.
+Thus, until now we build the documentation using Xcode, and export each DocC catalog as DocC archives. Then a script process all these folders and merge them before pushing the result to the GitHub pages dedicated branch.
 
 The [uploadWebDoc](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/uploadWebDoc.sh) does this job.
 
