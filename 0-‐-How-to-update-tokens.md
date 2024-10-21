@@ -1,38 +1,89 @@
-Until at least the version [v0.4.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.4.0) of the project, the tokens were added manually in the code base. It was time consuming but we managed until now to deal all the tokens, test the architecture and stress it, and implement unit tests. In a near future we will sue an internal project, nicknamed "tokenator" which will parse the JSON files outputed by *Figma* to Swift source code.
+Until at least the version [v0.4.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.4.0) of the project, the tokens were added manually in the code base. It was time consuming but we managed until now to deal all the tokens, test the architecture and stress it, and implement unit tests.
 
-If you want to submit new tokens, you must follow these steps.
+Since version after v0.4.1, we use an internal project, nicknamed "*tokenator*", absed on [style-dictionary](https://github.com/amzn/style-dictionary) which will parse the JSON files outputed by *Figma* to Swift source code.
 
-# Create an issue
+If you want to submit new tokens, you must follow these steps. If you need to merge the updates of the *tokenator*, read the dedication section below.
 
-The *Token Update Request* issue template can help you when you will [create the issue asking for tokens updates](https://github.com/Orange-OpenSource/ouds-ios/issues/new?template=token_update.yml)
+# Submit new tokens from scratch
 
-# Submit a clean pull request
+## Create an issue
 
-You may have to update several parts of the library to have a good implement of the tokens
+The *Token Update Request* GitHub issue template can help you when you will [create the issue asking for tokens updates](https://github.com/Orange-OpenSource/ouds-ios/issues/new?template=token_update.yml)
 
-## For raw tokens
+## Submit a clean pull request
+
+You may have to update several parts of the library to have a good implement of the tokens. Please, refer to [CONTRIBUTING](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/CONTRIBUTING.md) and [DEVELOP](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md).
+
+### For raw tokens
 
 You will find several types of files for raw tokens you should update:
 * First, the "values files": they contain extensions of _Swift enum_ gathering the tokens ; values are defined there
-* Then, the "type aliases" files: they contain type aliases so as to keep consitancy between the design system / Figjam grammar and the library
+* Then, the "type aliases" files: they contain type aliases so as to keep consistancy between the design system / Figma grammar and the library
 * And also the "declarations" files: they contain the declarations of the _Swift enum_ types which will contain the values
 * Finaly, the "composites" files: to gather definitions of composite tokens (i.e. tokens with several properties)
 
-The tokenator will generate and submit only values files ; that is the reason why declarations, composite types and type alaises have been defined elsewhere.
+In most of cases, only the *value files* will be updated.
 
-The "values files" can be "+Values" files with the values of the tokens, updated by the tokenator, or "+Composites" files with composite tokens the tokenator is not (yet) able to manage.
+The *tokenator* will generate and submit only values files ; that is the reason why declarations, composite types and type alaises have been defined elsewhere.
 
 Do not forget to update the unit tests. If a token has been renamed, rename the test case and refactor its body. If a token has been removed, remove the associated tests. If a token has been added, add the same tests as the others.
 
+The "values files" can be "+Values" files with the values of the tokens, updated by the tokenator, or "+Composites" files with composite tokens the tokenator is not (yet) able to manage.
+
 In few words, raw tokens are just universes of raw values.
 
-## For semantic tokens
+### For semantic tokens
 
 You will find several types of files for semantic tokens you should update:
 * First, the "values files": it contains semantic tokens declarations and definitions as protocols
-* Then, the "type aliases" files: they contain type aliases so as to keep consitancy between the design system / Figjam grammar and the library
+* Then, the "type aliases" files: they contain type aliases so as to keep consistancy between the design system / Figma grammar and the library
 * And also the "multiple files": they contain definitions of objects wich have pair of semantic tokens (for light and dark color schemes, or compact and regular size classes)
 
 Do not forget to update the unit tests. If a token has been renamed, rename the test case and refactor its body. If a token has been removed, remove the associated tests. If a token has been added, add the same tests as the others.
 
 In few words, semantic tokens are just object used in higher levels pointing to lower levels tokens; the raw ones, associated to raw values
+
+## Tokenator updates integration
+
+### Pull, compile, run, check
+
+First, pull the branch, compile the project and run the app. No warning must appear, all unit tests must pass.
+
+### Maintain tests
+
+Then, check if tokens have been removed, renamed, updated or added.
+Unit tests for removed tokens must be removed or updated.
+Unit tests for renamed tokens must be renamed.
+Unit tests of updated should still pass. If tests fail, check why and see with design team if this is expected or if tests must be updated.
+Add unit tests for added tokens.
+
+### Maintain CHANGELOG
+
+After that, update the CHANGELOG.
+Add the suitable entries in the version section: renamed and updated tokens must be listed in "changed" section. Removed tokens must be listed in "Removed" sections. Added tokens must be listed in "Added" sections. In a few words, this is *keep a changelo* best practices.
+For each line of the CHANGELOG dedicated to this udpate, refer the *tokenator* timestamp, for example:
+
+```text
+- [Library] Update `OpacityRawTokens` (tokenator *20241021134644*)
+```
+
+### Maintain documentation
+
+Check if the source code documentation needs to be updated: do not refer to removed tokens, update names of renamed ones.
+
+### Merge with a nice commit
+
+Finaly, merge the things into *develop* with the _squash and merge commit_ mode, using *conventional commit messages* rules. If you bring breaking change (i.e. remove or rename tokens thus breaking public API and retrocompatiblity), use the **!** symbol.
+You should prefer *chore* keyword (quite global meaning, maybe most suitable compared to "feat" or "refactor"). If you add only new tokens, use "feat". If you renamed or removed only use "refactor". If you change value, use "chore". If you don't mind, prefer "chore".
+
+For example, for an update of raw tokens of opacity applying tokenator outputs timestamped 20241021134644n related to PR 225
+```text
+chore(🤖): update `OpacityRawTokens` (tokenator generation 20241021134644) (#225)
+```
+
+For example, for the case where tokens have been renamed or removed, breaking public API:
+```text
+refactor(🤖)!: update `OpacityRawTokens` (tokenator generation 20241021134644) (#225)
+```
+
+The 🤖 is just to have fancy Git history.
