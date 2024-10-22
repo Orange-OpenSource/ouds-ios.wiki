@@ -80,7 +80,7 @@ If needed, build an alpha release using the CI/CD pipeline job, or at least buil
 Finaly, merge the things into *develop* with the _squash and merge commit_ mode, using *conventional commit messages* rules. If you bring breaking changes (i.e. remove or rename tokens thus breaking public API and retrocompatiblity), use the **!** symbol.
 You should prefer *chore* keyword (quite global meaning, maybe most suitable compared to "feat" or "refactor"). If you add only new tokens, use "feat". If you renamed or removed only use "refactor". If you change value, use "chore". If you don't mind, prefer "chore".
 
-For example, for an update of raw tokens of opacity applying tokenator outputs timestamped 20241021134644n related to PR 225
+For example, for an update of raw tokens of opacity applying tokenator outputs timestamped 20241021134644 related to PR 225
 ```text
 chore(🤖): update `OpacityRawTokens` (tokenator generation 20241021134644) (#225)
 ```
