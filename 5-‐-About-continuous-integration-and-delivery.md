@@ -455,3 +455,7 @@ The *beta* build is automatically uploaded to _TestFlight_ for a dedicated team 
 
 The *Mattermostt* hook is also used, the app display name and the build details are updated too.
 
+## Production builds
+
+The *production* builds are created with manual trigger of pipeline. It will be done on *mai* branch, in release configuration, and shipped to TestFlight.
+
