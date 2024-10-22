@@ -64,7 +64,7 @@ stages:
 
 .common_alpha:
   tags:
-    - xcode15.3
+    - xcode16 # Must match of course a registered and enabled runner with this label and Xcode 16 installed
 
 .common_alpha_ios:
   extends: .common_alpha
@@ -120,7 +120,7 @@ build_alpha:
 
 .common_beta:
   tags:
-    - xcode15.3
+    - xcode16 # Must match of course a registered and enabled runner with this label and Xcode 16 installed
   rules:
     - if: $CI_PIPELINE_SOURCE == "schedule" # Only scheduled pipeline needed
 
@@ -178,7 +178,7 @@ build_beta_ios:
 
 .common_prod:
   tags:
-    - xcode15.3
+    - xcode16 # Must match of course a registered and enabled runner with this label and Xcode 16 installed
 
 .common_prod_ios:
   extends: .common_prod
