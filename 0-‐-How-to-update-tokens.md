@@ -60,7 +60,7 @@ Add unit tests for added tokens.
 ### Maintain CHANGELOG
 
 After that, update the CHANGELOG.
-Add the suitable entries in the version section: renamed and updated tokens must be listed in "changed" section. Removed tokens must be listed in "Removed" sections. Added tokens must be listed in "Added" sections. In a few words, this is *keep a changelo* best practices.
+Add the suitable entries in the version section: renamed and updated tokens must be listed in "Changed" section. Removed tokens must be listed in "Removed" sections. Added tokens must be listed in "Added" sections. In a few words, this is *keep a changelog* best practices.
 For each line of the CHANGELOG dedicated to this udpate, refer the *tokenator* timestamp, for example:
 
 ```text
@@ -71,9 +71,13 @@ For each line of the CHANGELOG dedicated to this udpate, refer the *tokenator* t
 
 Check if the source code documentation needs to be updated: do not refer to removed tokens, update names of renamed ones.
 
+### Build alpha version or check locally
+
+If needed, build an alpha release using the CI/CD pipeline job, or at least build locally the app with the update tokens and check modifications.
+
 ### Merge with a nice commit
 
-Finaly, merge the things into *develop* with the _squash and merge commit_ mode, using *conventional commit messages* rules. If you bring breaking change (i.e. remove or rename tokens thus breaking public API and retrocompatiblity), use the **!** symbol.
+Finaly, merge the things into *develop* with the _squash and merge commit_ mode, using *conventional commit messages* rules. If you bring breaking changes (i.e. remove or rename tokens thus breaking public API and retrocompatiblity), use the **!** symbol.
 You should prefer *chore* keyword (quite global meaning, maybe most suitable compared to "feat" or "refactor"). If you add only new tokens, use "feat". If you renamed or removed only use "refactor". If you change value, use "chore". If you don't mind, prefer "chore".
 
 For example, for an update of raw tokens of opacity applying tokenator outputs timestamped 20241021134644n related to PR 225
