@@ -43,7 +43,7 @@ Do not forget to update the unit tests. If a token has been renamed, rename the 
 
 In few words, semantic tokens are just object used in higher levels pointing to lower levels tokens; the raw ones, associated to raw values
 
-## Tokenator updates integration
+# Tokenator updates integration
 
 ### Pull, compile, run, check
 
