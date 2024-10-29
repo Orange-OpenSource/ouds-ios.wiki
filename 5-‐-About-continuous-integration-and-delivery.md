@@ -434,9 +434,9 @@ echo "✅ It seems the sources have been downloaded and extracted successfully!"
 
 Note that the *GITHUB_ACCESS_TOKEN* mus be a fine grained personal access token with permissions *read and write* for *contents*, *read only* for *metadata*, and *read and write* for *commit statuses* and *issues*. Click on [this hyperlink](https://github.com/settings/tokens?type=beta) to create such token, however you may need to contact your GitHub organization admins for validation or help. For [Orange-OpenSource](https://github.com/Orange-OpenSource), use the usual help address you should know.
 
-# How it works
+## How it works
 
-## Alpha builds
+### Alpha builds
 
 The *alpha* builds must be created using a manual trigger of our internal pipeline. It needs a <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-GitHub-branch-commit.png">branch</a> to pull with sources to builds, and some issue(s) number(s). The last commit hash will be computed and used. A first step will prepare the build then a second step will build and upload the app.
 
@@ -446,7 +446,7 @@ Both our <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/doc
 
 There are also in the app <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-in_app.jpeg">some extra fields</a> defined in the app _Info.plist_ through _Fastlane_ and _GitLab CI_ showing the app version, its build number, the build type (DEBUG for local builds, ALPHA for alpha release, BETA for beta release, PROD for production release) and the build details (issues numbers). The <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-display_name.jpeg">display name</a> will be modified too.
 
-## Beta builds
+### Beta builds
 
 The *beta* builds are created with a scheduled pipeline.
 This is quite the same logic as *alpha builds*, but with Git tags associated to the builds on *develop* branch (one for the build prefixed by *ci/*, one for TestFlight upload prefixed by *Test_Flight*) with commit hash as suffix.
@@ -455,7 +455,19 @@ The *beta* build is automatically uploaded to _TestFlight_ for a dedicated team 
 
 The *Mattermostt* hook is also used, the app display name and the build details are updated too.
 
-## Production builds
+### Production builds
 
 The *production* builds are created with manual trigger of pipeline. It will be done on *mai* branch, in release configuration, and shipped to TestFlight.
 
+# About CI/CD with GitHub Actions
+
+Because we host our library and demo app on GitHub, we need to be sure the code compiles and the tests pass befoire merging for example. We want also to be sure DCO is applied (even if not mandatory today) and if no secrets are leaked.
+
+We use a *GitHub Actions* so as to define a workflow with some actions to build demo application and test the library.
+It will help use to ensure code on pull requests or being merged compiles and has all tests green.
+This workflow is defined in [this YAML](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/workflows/build-and-test.yml)
+
+We have also a *gitleaks* workflow making some scans on the code to loook fo secrets leaks, defined in [this YAML](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/workflows/gitleaks-action.yml).
+
+We use also two GitHub apps making controls on pull requests and defining wether or not prerequisites are filled or not.
+There is on control to check if [PR template are all defined ](https://github.com/stilliard/github-task-list-completed), and one if [DCO is applied](https://probot.github.io/apps/dco/).
