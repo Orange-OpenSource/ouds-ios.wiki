@@ -9,7 +9,7 @@ Today OUDS provides an [Android library](https://github.com/Orange-OpenSource/ou
 
 # Which themes are provided?
 
-The *Orange theme* is provided, as the default theme. There is also an *inverse theme* for particular use cases. Brands themes like *Sosh* are not managed yet, but are planned to be, and will be defined in our internal repository so as to not allow users to subclass it and use it except if allowed.
+The [*Orange theme*](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) is provided, as the default theme. There is also an [*inverse theme*](https://ios.unified-design-system.orange.com/documentation/oudsthemesinverse/) for particular use cases. Brands themes like *Sosh* are not managed yet, but are planned to be, and will be defined in our internal repository so as to not allow users to subclass it and use it except if allowed.
 
 # What are the design system specifications?
 
