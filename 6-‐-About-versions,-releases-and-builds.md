@@ -10,6 +10,8 @@ The builds are available through TestFlight.
 For example a production release of version v0.4.0 will have a tag 0.4.0 and a release on GitHub
 ```
 
+In fact, the demo app has production releases, as an image of the library production release. The most interesting thing is the library version ; any production build is tagged and considered frozen.
+
 # Release candidates tags
 
 We can make release candidate tags, without release. It means the release will come soon and is considered enough stable to be shipped.
@@ -28,9 +30,11 @@ The builds are available through TestFlight and are considered as beta builds. S
 For example a commit of hash 1ebf090fd64fc02e0a11c59296e3c32749e1351e will have two snpashot tags: ci/1ebf090 and Test_Flight/1ebf090, and will be used for a beta release during a nightly build
 ```
 
+In few words, each night we build new stuff and people can test as beta previews.
+
 # Alpha builds
 
 Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD) can make alpha builds using branches to pull and build.
 The builds are available through TestFlight.
 No tags nor release nor snapshots are done.
-Only on-demand builds.
+Only on-demand builds. There are for people wanting to etst the app as is, for some feature being implemented or needed to be reviewed before any merge. For example, accessibility experts, designers and product owner can ask for alpha builds.
