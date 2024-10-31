@@ -4,7 +4,7 @@ OUDS means "Orange Unified Design System". This is a new design system, again, b
 
 # For which platform OUDS is available?
 
-Today OUDS provides an [Android library](https://github.com/Orange-OpenSource/ouds-android), this [iOS library](https://github.com/Orange-OpenSource/ouds-ios) and a [web library](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap). Some work was done on Flutter, but this environment has been deprecated and the repository destroyed. In fact, Flutter was expected to be used for AMEA (Africa, Middle-East and Asia) area for all apps, but Orange MEA decided to choose another solution. Because Flutter is not recommended in the Orange guidelines, only Android (Kotlin), iOS (Swift) and Web (Boosted) are managed.
+Today OUDS provides an [Android library](https://github.com/Orange-OpenSource/ouds-android), this [iOS library](https://github.com/Orange-OpenSource/ouds-ios) and a [web library](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap). Some work was done on *Flutter*, but this environment has been deprecated and the repository destroyed. In fact, *Flutter* was expected to be used for AMEA (Africa, Middle-East and Asia) area for all apps, but *Orange MEA* decided to choose another solution. Because *Flutter* is not recommended in the Orange guidelines, only *Android (Kotlin)*, *iOS (Swift*) and *Web (Boosted)* are managed.
 <!-- À un moment il faut assumer les décisions merdeuses et être transparent avec les utilisateurs, ces questions vont arriver -->
 
 # Which themes are provided?
@@ -17,12 +17,12 @@ All specifications are defined in *Figma*, used by the design team, even if we s
 
 # Why OUDS is under MIT license?
 
-To allow Orange subcontractors and affiliates, and also countries instances in fact, to use the OUDS products, it was necessary to provide the soruce code under an open source licence. *MIT* was enough permissive and understandable, so has been used. For legal reasons, it was not possible to keep internally the source code and give it to affiliates and subcontractors for free.
+To allow *Orange* subcontractors and affiliates, and also countries instances in fact, to use the OUDS products, it was necessary to provide the soruce code under an open source licence. *MIT* was enough permissive and understandable, so has been used. For legal reasons, it was not possible to keep internally the source code and give it to affiliates and subcontractors for free.
 For the same reasons, no *inner source* license was applied, nor *common source* process.
 
 # OUDS is not ODS?
 
-ODS means "Orange Design System*. It was an attempt to define whole new design system but for Orange affiliates and countries in AMEA and Europe areas. It provides components and themes for [Android](https://github.com/Orange-OpenSource/ods-android/), [iOS](https://github.com/Orange-OpenSource/ods-ios) and [Flutter](https://github.com/Orange-OpenSource/ods-flutter) apps and [web projects](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap). But because this design system did not embed the One-I system of Orange France, the project has been delayed, almost considered as unmaintained with two years of work and efforts wasted.
+ODS means "Orange Design System*. It was an attempt to define whole new design system but for Orange affiliates and countries in AMEA and Europe areas. It provides components and themes for [Android](https://github.com/Orange-OpenSource/ods-android/), [iOS](https://github.com/Orange-OpenSource/ods-ios) and [Flutter](https://github.com/Orange-OpenSource/ods-flutter) apps and [web projects](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap). But because this design system did not embed the *One-I* system of *Orange France*, the project has been delayed, almost considered as unmaintained with two years of work and efforts wasted.
 <!-- À un moment il faut dire ce qu'il est, et assumer qu'Orange France a mis le bordel -->
 
 # What is "tokenator" 🤖?
