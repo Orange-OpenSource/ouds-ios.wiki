@@ -11,6 +11,10 @@ Today OUDS provides an [Android library](https://github.com/Orange-OpenSource/ou
 
 The [*Orange theme*](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) is provided, as the default theme. There is also an [*inverse theme*](https://ios.unified-design-system.orange.com/documentation/oudsthemesinverse/) for particular use cases. Brands themes like *Sosh* are not managed yet, but are planned to be, and will be defined in our internal repository so as to not allow users to subclass it and use it except if allowed.
 
+# Which components are provided?
+
+No components have been implemented yet, but we hope to have some of them at for the end of the year (buttons, text inputs).
+
 # What are the design system specifications?
 
 All specifications are defined in *Figma*, used by the design team, even if we struggle to have well defined issues on GitHub for transparency and comfort of use. Do not expect to have muchd etails here, sadly.
