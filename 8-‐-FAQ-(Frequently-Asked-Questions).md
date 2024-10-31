@@ -22,7 +22,7 @@ For the same reasons, no *inner source* license was applied, nor *common source*
 
 # OUDS is not ODS?
 
-ODS means "Orange Design System*. It was an attempt to define whole new design system but for Orange affiliates and countries in AMEA and Europe areas. It provides components and themes for [Android](https://github.com/Orange-OpenSource/ods-android/), [iOS](https://github.com/Orange-OpenSource/ods-ios) and [Flutter](https://github.com/Orange-OpenSource/ods-flutter) apps and [web projects](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap). But because this design system did not embed the *One-I* system of *Orange France*, the project has been delayed, almost considered as unmaintained with two years of work and efforts wasted.
+ODS means "Orange Design System*. It was an attempt to define whole new design system but for *Orange* affiliates and countries in AMEA and Europe areas. It provides components and themes for [Android](https://github.com/Orange-OpenSource/ods-android/), [iOS](https://github.com/Orange-OpenSource/ods-ios) and [Flutter](https://github.com/Orange-OpenSource/ods-flutter) apps and [web projects](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap). But because this design system did not embed the *One-I* system of *Orange France*, the project has been delayed, almost considered as unmaintained with two years of work and efforts wasted.
 <!-- À un moment il faut dire ce qu'il est, et assumer qu'Orange France a mis le bordel -->
 
 # What is "tokenator" 🤖?
