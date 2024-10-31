@@ -41,4 +41,4 @@ In few words, each night we build new stuff and people can test as beta previews
 Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD) can make alpha builds using branches to pull and build.
 The builds are available through TestFlight.
 No tags nor release nor snapshots are done.
-Only on-demand builds. There are for people wanting to etst the app as is, for some feature being implemented or needed to be reviewed before any merge. For example, accessibility experts, designers and product owner can ask for alpha builds.
+Only on-demand builds. There are for people wanting to test the app as is, for some feature being implemented or needed to be reviewed before any merge. For example, accessibility experts, designers and product owner can ask for alpha builds.
