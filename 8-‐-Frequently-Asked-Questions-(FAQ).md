@@ -127,7 +127,7 @@ def count_patterns_in_directory(directory, pattern):
 if __name__ == "__main__":
     # Update references to directories of course
     # Do not forget to `chmod u+x` the file
-    # And define the path to the oudios repository
+    # And define the path to the ouds-ios repository
     project_root = "ouds-ios/OUDS/Core/"
 
     print("Core raw tokens:")
