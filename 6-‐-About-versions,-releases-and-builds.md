@@ -7,7 +7,8 @@ The production builds are made using our [CI/CD pipeline](https://github.com/Ora
 The builds are available through TestFlight.
 
 ```text
-For example a production release of version v0.4.0 will have a tag 0.4.0 and a release on GitHub
+For example a production release of version v0.4.0 
+will have a tag 0.4.0 and a release on GitHub
 ```
 
 In fact, the demo app has production releases, as an image of the library production release. The most interesting thing is the library version ; any production build is tagged and considered frozen.
@@ -18,7 +19,8 @@ We can make release candidate tags, without release. It means the release will c
 We add the *-rc* suffix with an integer value in the end, starting by 1, and incremented by 1 at each step.
 
 ```text
-For example a release candidate for a futur production release of version v0.4.0 will have a tag 0.4.0-rc1, then maybe 0.4.0-rc2, etc.
+For example a release candidate for a futur production release of version v0.4.0 
+will have a tag 0.4.0-rc1, then maybe 0.4.0-rc2, etc.
 ```
 
 # Beta / nightly builds, snapshots tags
@@ -27,7 +29,9 @@ Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80
 The builds are available through TestFlight and are considered as beta builds. Snapshots tags are made for each builds: a `ci` tags and a `Test_Flight` tag. They are suffixed by the commit hash which has been pull for builds. In theory, a `ci` tag means the stuff has already be built, and the `Test_Flight` tag means the build has been uploaded. No releases on GitHub are created here, [only lightweight tags](https://github.com/Orange-OpenSource/ouds-ios/tags).
 
 ```text
-For example a commit of hash 1ebf090fd64fc02e0a11c59296e3c32749e1351e will have two snpashot tags: ci/1ebf090 and Test_Flight/1ebf090, and will be used for a beta release during a nightly build
+For example a commit of hash 1ebf090fd64fc02e0a11c59296e3c32749e1351e
+ will have two snpashot tags: ci/1ebf090 and Test_Flight/1ebf090, 
+and will be used for a beta release during a nightly build
 ```
 
 In few words, each night we build new stuff and people can test as beta previews.
