@@ -11,11 +11,11 @@ The [uploadWebDoc](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/do
 
 To run the script:
 ```shell
-Replace X.Y.Z by your versions numbers
+# Replace X.Y.Z by your versions numbers
 ./uploadWebDoc.sh --libversion=X.Y.Z --usegit
 ```
 
-Things must be improved, see https://github.com/Orange-OpenSource/ouds-ios/issues/95
+Things must be improved, see [#95](https://github.com/Orange-OpenSource/ouds-ios/issues/95)
 
 # Build web content (before)
 
