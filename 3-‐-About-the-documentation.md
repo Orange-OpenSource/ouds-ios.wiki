@@ -7,7 +7,15 @@ We failed to find an efficient and user friendly solution to get the DocC docume
 
 Thus, until now we build the documentation using Xcode, and export each DocC catalog as DocC archives. Then a script process all these folders and merge them before pushing the result to the GitHub pages dedicated branch.
 
-The [uploadWebDoc](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/uploadWebDoc.sh) does this job.
+The [uploadWebDoc](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/uploadWebDoc.sh) does this job with the help of a [Python script](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/merge-json-indexes.py). The workflow is quite simple: manualy use *Xcode* to build the documentation, then for each catalog export it as *doccarchive* in your *Downloads* folder and finaly run the *uploadWebDoc* script. The script will convert *doccarchives* to *zip* files, then extract JS, CSS, HTML and JSON resources before merging them.
+
+To run the script:
+```shell
+Replace X.Y.Z by your versions numbers
+./uploadWebDoc.sh --libversion=X.Y.Z --usegit
+```
+
+Things must be improved, see https://github.com/Orange-OpenSource/ouds-ios/issues/95
 
 # Build web content (before)
 
