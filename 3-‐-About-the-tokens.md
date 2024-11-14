@@ -25,6 +25,79 @@ To avoid to define data structures which can be heavy in the end like class or s
 
 There are some particular cases in the definition of tokens. In fact, the design team relies on *Figma* to define the design kits for all projects. These kits are based on tokens, i.e. kind of variables, any designer can user. However there are some specific needs for OUDS where notions are not available in *Figma*.
 
+### The multiple tokens
+
+In *Figma*, as defined in OUDS, it is possible for a token to have several values depending to what the _color scheme_ or the _size class_ are.
+For example, a color semantic token can be different wether the device is in light mode or dark mode.
+A dimension semantic token can be different wether the device is in compact or regular mode.
+The *tokenator* is only able to generate tokens withtou to much logic because it relies a lot on the JSON given by Figma.
+
+We choose to expose these particular tokens wrapped in `Multiple*` object. Thus, in the component, module or themes levels, users will only manage one variable containing the values for the specific cases. It will prevent users to use bad tokens because too many of them are provided. It will be also easier to test the combinations (i.e. ensure for `InverseTheme` the colors remain the same for light and dark scheme) and ensure the values are the expected ones.
+
+Today we have tokens depending to size class:
+- `MultipleSpaceTokens`
+- `MultipleFontLetterSpacingTokens`
+- `MultipleFontSizeTokens`
+- `MultipleSpaceTokens`
+- `MultipleTypographyTokens`
+
+We have also tokens depending to color schemes:
+- `MultipleColorTokens`
+- `MultipleElevationTokens` (because of box shadow)
+
+#### Some examples
+
+```swift
+// MARK: - For colors
+
+// The color raw token colorFunctionalDodgerBlue500 is assigned for light and dark modes
+var colorBgStatusInfoEmphasized: ColorSemanticToken { MultipleColorTokens(ColorRawTokens.colorFunctionalDodgerBlue500) }
+
+// The color raw token colorFunctionalSun100 is for light mode, and colorFunctionalSun900 for dark mode
+var colorBgStatusWarningMuted: ColorSemanticToken { MultipleColorTokens(light: ColorRawTokens.colorFunctionalSun100, dark: ColorRawTokens.colorFunctionalSun900) }
+
+// MARK: - For elevations
+
+// This elevation as for value elevationBottom_3_300 for both light and dark modes
+// ElevationCompositeSemanticToken is a typealias for MultipleElevationTokens used for consistency in the code
+var elevationStickyDefault: ElevationCompositeSemanticToken {
+        ElevationCompositeSemanticToken(ElevationRawTokens.elevationBottom_3_300) }
+
+// MARK: - For font letter spacing
+
+// The semantic token fontLetterSpacingDisplayLarge as the value fontLetterSpacing850 for compact mode and fontLetterSpacing1450 for regular mode
+var fontLetterSpacingDisplayLarge: MultipleFontLetterSpacingTokens { MultipleFontLetterSpacingTokens(compact: TypographyRawTokens.fontLetterSpacing850, regular: TypographyRawTokens.fontLetterSpacing1450) }
+
+// MARK: - For font line height
+
+// The typography semantic token fontLineHeightLabelLarge as the valeu fontLineHeight450 for both comapct and regular size classes
+var fontLineHeightLabelLarge: MultipleFontLineHeightTokens { MultipleFontLineHeightTokens(TypographyRawTokens.fontLineHeight450) }
+
+// MARK: - For font size
+
+// The typography semantic token fontSizeBodyMedium has the value fontSize200 for both size classes
+var fontSizeBodyMedium: MultipleFontSizeTokens { MultipleFontSizeTokens(TypographyRawTokens.fontSize200) }
+
+// MARK: - For size
+
+// The size semantic token sizeIconWithHeadingXLargeShort contains the value dimension550 to use for compact mode and dimension650 for regular
+var sizeIconWithHeadingXLargeShort: MultipleSizeTokens { MultipleSizeTokens(compact: DimensionRawTokens.dimension550, regular: DimensionRawTokens.dimension650) }
+
+// MARK: - For space
+
+// The space semantic token spaceScaledTall has the value dimension300 for compact mode and dimension400 for regular mode
+var spaceScaledTall: MultipleSpaceTokens { MultipleSpaceTokens(compact: DimensionRawTokens.dimension300, regular: DimensionRawTokens.dimension400) }
+
+// MARK: - For typography
+
+//The typography semantic token (which here is a composite) as typeBold650 value for compact size class and typeBold850 for regular size class
+var typeDisplaySmall: MultipleTypographyTokens { MultipleTypographyTokens(compact: TypographyRawTokens.typeBold650, regular: TypographyRawTokens.typeBold850) }
+```
+
+Note the `Multiple*` contains only the values with some helpers, but it is the duty of the _theme_ or _users_ to use the suitable value.
+
+**Note also because the *tokenator* cannot generate "multiple" tokens they are defined in sepaated files and must be update manualy.**
+
 ### The composite tokens
 
 A *composite token* is a specific token which is defined by several tokens values.
