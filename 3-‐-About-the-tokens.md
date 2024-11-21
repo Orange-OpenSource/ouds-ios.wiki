@@ -30,7 +30,8 @@ There are some particular cases in the definition of tokens. In fact, the design
 In *Figma*, as defined in OUDS, it is possible for a token to have several values depending to what the _color scheme_ or the _size class_ are.
 For example, a color semantic token can be different wether the device is in light mode or dark mode.
 A dimension semantic token can be different wether the device is in compact or regular mode.
-The *tokenator* is only able to generate tokens withtou to much logic because it relies a lot on the JSON given by Figma.
+The *tokenator* is only able to generate tokens without to much logic because it relies a lot on the JSON given by Figma.
+Even if Figma is not abale to ma,age composite tokens and mutiple tokens, the design team stil tinkers such tokens. Thus they exist in Figma but do not appear in the JSON. Si the tokenator cannot process them and they must be defined manualy by the development team.
 
 We choose to expose these particular tokens wrapped in `Multiple*` object. Thus, in the component, module or themes levels, users will only manage one variable containing the values for the specific cases. It will prevent users to use bad tokens because too many of them are provided. It will be also easier to test the combinations (i.e. ensure for `InverseTheme` the colors remain the same for light and dark scheme) and ensure the values are the expected ones.
 
