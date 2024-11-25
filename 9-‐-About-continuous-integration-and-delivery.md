@@ -96,6 +96,7 @@ test_alpha_ios:
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
     - bundle exec fastlane ios test
+    - bundle exec fastlane test_ui
 
 build_alpha:
   extends: .common_alpha_ios
@@ -153,6 +154,7 @@ test_beta_ios:
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
     - bundle exec fastlane ios test
+    - bundle exec fastlane test_ui
 
 build_beta_ios:
   extends: .common_beta_ios
