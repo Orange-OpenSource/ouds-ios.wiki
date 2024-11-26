@@ -1,0 +1,86 @@
+You may need some detaisl about our release process.
+
+# Working with sprints and board
+
+We work with sprints of 2 weeks, which means we plan to make a new release each 2 weeks.$
+A [GitHub project](https://github.com/orgs/Orange-OpenSource/projects/40) exists at the organization level with also a focus on [the iOS project](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
+
+In that board, you will find several columns:
+- **No status** for issues without statuses, we did not check them yet
+- **Triage** for issues to process in the future
+- **Todo** for issues to process in the current sprint
+- **In Progress** for issues the development team is working on
+- **In Review** for issues for which impllementations has been made, reviewed, can be merged bu need validation of product owner, accessibility referent and design team
+- **Done** for any done and merge issues
+
+# Use of issues
+
+Issues must appear somewhere [in the board](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
+Labels must be used to bring clarity, here are some you should use:
+- [💥 blocking](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%92%A5%20blocking) if the issue cannot be processed for some blocking reason
+- [⚠%EF%B8%8F on hold](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%9A%A0%EF%B8%8F%20on%20hold) if the issue should not be processed yet because for example of a dependency
+- [📱 demo app](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%B1%20demo%20app) for any issue related to the demo app
+- [🔍 triage](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%94%8D%20triage) for issues not checked / read / managed yet, e.g. freshly-created issues
+- [🔨 tool](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%94%A8%20tool) for any issue related to tools, and they should not be reviewed by product owner, a11y team and design team
+- [👌 OK PO](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%91%8C%20OK%20PO) if the product owner validated the issue implementation
+- [👌 OK Accessibility](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%91%8C%20OK%20Accessibility) if the a11y team validated the issue implementation
+- [👌 OK Design](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%91%8C%20OK%20Design) if the design team validated the issue implementation
+- [⌛ Waiting for validations](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%8C%9B%20Waiting%20for%20validations) if a pull request has beenr eviwed by the development team and the associated issue (which should be in *in review¨norad column) must be validated by the product owner, the a11y team and the design team
+- [👂 acessibility](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%91%82%20acessibility) for issues related to accessibility
+- [🐞 bug](https://github.com/Orange-OpenSource/ouds-ios/labels/🐞 bug) for issues related to bugs
+- [📀 token](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%80%20token) for any issue related to tokens
+- [🆕 feature](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%86%95%20feature) for new features
+- [⚛%EF%B8%8F component](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%9A%9B%EF%B8%8F%20component) for issues related to components
+- [🎇 module](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%8E%87%20module) for issues related to modules
+- [📘 library](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%98%20library) for issues related to the Swift Package library and not the demo app
+
+- [📖 documentation](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%96%20documentation) for issues related to documentation
+
+# Use of pull requests
+
+Each issue must have an associated pull request.
+The issue is "shared" with people who created it, bug reporter, product owner, design and a11y teams etc. They are more apropriate for disucssions and notifications than pull requests.
+The pull request is dedicated to the development team ; expect no interaction from there is you are not part of the develoment team.
+A pull request which must not be merged as is and is not ready to be reviewed must be in *draft mode*.
+If a pull request has been reviewed, can be merged as is, but needs validation of product owner, design and a11y teams, a label "[%E2%8C%9B%20Waiting%20for%20validations]("https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%8C%9B%20Waiting%20for%20validations)" is added on it.
+
+# Validation process
+
+Here is a *Mermaid* chart explaining how validation is done
+
+```mermaid
+flowchart TD
+%% Nodes
+    A("An issue is created")
+    B("The development team moves the issue in 'In progress'")
+    C("A draft pull request can be done")
+    D("Implementation of the issue")
+    E("Implemention done, pull request not anymore in draft mode")
+    F("The development team makes code reviews")
+    G{"Code review is OK ?"}
+    H("Move issue in 'In review'")
+    I("Make alpha build")
+    J{Request 3 reviews}
+    K("Merge in develop branch")
+    L("Nightly build (beta)")
+    M("End of sprint, make new release")
+
+%% Edge connections between nodes
+    A --> B --> C --> D --> E --> F --> G
+    G -- NO --> D
+    G -- YES --> H
+    H --> I --> J
+    J -- OK PO --> K
+    J -- OK accessibility --> K
+    J -- OK design --> K
+    K --> L
+    L --> M
+
+%% Individual node styling. Try the visual editor toolbar for easier styling!
+    style A color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style G color:#FFFFFF, stroke:#00C853, fill:#00C853
+    style I color:#FFFFFF, stroke:#2962FF, fill:#2962FF
+    style J color:#FFFFFF, stroke:#00C853, fill:#00C853
+    style L color:#FFFFFF, stroke:#2962FF, fill:#2962FF
+    style M color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+```
