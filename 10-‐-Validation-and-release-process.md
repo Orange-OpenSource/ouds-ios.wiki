@@ -40,7 +40,7 @@ Each issue must have an associated pull request.
 The issue is "shared" with people who created it, bug reporter, product owner, design and a11y teams etc. They are more apropriate for disucssions and notifications than pull requests.
 The pull request is dedicated to the development team ; expect no interaction from there is you are not part of the develoment team.
 A pull request which must not be merged as is and is not ready to be reviewed must be in *draft mode*.
-If a pull request has been reviewed, can be merged as is, but needs validation of product owner, design and a11y teams, a label "[%E2%8C%9B%20Waiting%20for%20validations]("https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%8C%9B%20Waiting%20for%20validations")" is added on it.
+If a pull request has been reviewed, can be merged as is, but needs validation of product owner, design and a11y teams, a label "[⌛ Waiting for validations](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%8C%9B%20Waiting%20for%20validations)" is added on it.
 
 # Validation process
 
