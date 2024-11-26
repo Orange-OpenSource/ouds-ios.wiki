@@ -60,27 +60,27 @@ flowchart TD
     G{"Code review is OK ?"}
     H("Move issue in 'In review'")
     I("Make alpha build")
-    J{Request 3 reviews}
-    K("Merge in develop branch")
-    L("Nightly build (beta)")
-    M("End of sprint, make new release")
+    J("Issue updated with build details")
+    K{Request 3 reviews}
+    L("Merge in develop branch")
+    M("Nightly build (beta)")
+    N("End of sprint, make new release, update issues with release details")
 
 %% Edge connections between nodes
     A --> B --> C --> D --> E --> F --> G
     G -- NO --> D
     G -- YES --> H
-    H --> I --> J
-    J -- OK PO --> K
-    J -- OK accessibility --> K
-    J -- OK design --> K
-    K --> L
-    L --> M
+    H --> I --> J --> K
+    K -- OK PO --> L
+    K -- OK accessibility --> L
+    K -- OK design --> L
+    L --> M --> N
 
 %% Individual node styling. Try the visual editor toolbar for easier styling!
     style A color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
     style G color:#FFFFFF, stroke:#00C853, fill:#00C853
     style I color:#FFFFFF, stroke:#2962FF, fill:#2962FF
-    style J color:#FFFFFF, stroke:#00C853, fill:#00C853
+    style K color:#FFFFFF, stroke:#00C853, fill:#00C853
     style L color:#FFFFFF, stroke:#2962FF, fill:#2962FF
-    style M color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style N color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
 ```
