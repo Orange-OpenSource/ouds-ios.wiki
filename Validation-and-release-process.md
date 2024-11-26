@@ -1,5 +1,3 @@
-You may need some detaisl about our release process.
-
 # Working with sprints and board
 
 We work with sprints of 2 weeks, which means we plan to make a new release each 2 weeks.$
