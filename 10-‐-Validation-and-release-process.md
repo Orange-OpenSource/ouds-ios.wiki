@@ -1,6 +1,6 @@
 # Working with sprints and board
 
-We work with sprints of 2 weeks, which means we plan to make a new release each 2 weeks.$
+We work with sprints of 2 weeks, which means we plan to make a new release each 2 weeks.
 A [GitHub project](https://github.com/orgs/Orange-OpenSource/projects/40) exists at the organization level with also a focus on [the iOS project](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
 
 In that board, you will find several columns:
@@ -40,7 +40,7 @@ Each issue must have an associated pull request.
 The issue is "shared" with people who created it, bug reporter, product owner, design and a11y teams etc. They are more apropriate for disucssions and notifications than pull requests.
 The pull request is dedicated to the development team ; expect no interaction from there is you are not part of the develoment team.
 A pull request which must not be merged as is and is not ready to be reviewed must be in *draft mode*.
-If a pull request has been reviewed, can be merged as is, but needs validation of product owner, design and a11y teams, a label "[%E2%8C%9B%20Waiting%20for%20validations]("https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%8C%9B%20Waiting%20for%20validations)" is added on it.
+If a pull request has been reviewed, can be merged as is, but needs validation of product owner, design and a11y teams, a label "[%E2%8C%9B%20Waiting%20for%20validations]("https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%8C%9B%20Waiting%20for%20validations")" is added on it.
 
 # Validation process
 
