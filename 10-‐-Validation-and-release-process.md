@@ -61,8 +61,9 @@ flowchart TD
     J("Issue updated with build details")
     K{Request 3 reviews}
     L("Merge in develop branch")
-    M("Nightly build (beta)")
-    N("End of sprint, make new release, update issues with release details")
+    M("Nightly build (beta) with testFLight and CI tags")
+    N("Few days before end of sprint make release candidate tag")
+    O("End of sprint, make new release, new tag, update issues with release details")
 
 %% Edge connections between nodes
     A --> B --> C --> D --> E --> F --> G
@@ -72,7 +73,7 @@ flowchart TD
     K -- OK PO --> L
     K -- OK accessibility --> L
     K -- OK design --> L
-    L --> M --> N
+    L --> M --> N --> O
 
 %% Individual node styling. Try the visual editor toolbar for easier styling!
     style A color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
@@ -80,5 +81,5 @@ flowchart TD
     style I color:#FFFFFF, stroke:#2962FF, fill:#2962FF
     style K color:#FFFFFF, stroke:#00C853, fill:#00C853
     style M color:#FFFFFF, stroke:#2962FF, fill:#2962FF
-    style N color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style O color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
 ```
