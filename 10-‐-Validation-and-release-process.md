@@ -61,7 +61,7 @@ flowchart TD
     J("Issue updated with build details")
     K{Request 3 reviews}
     L("Merge in develop branch")
-    M("Nightly build (beta) with testFLight and CI tags")
+    M("Nightly build (beta) with TestFlight and CI tags")
     N("Few days before end of sprint make release candidate tag")
     O("End of sprint, make new release, new tag, update issues with release details")
 
