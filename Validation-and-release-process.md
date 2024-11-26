@@ -18,7 +18,7 @@ In that board, you will find several columns:
 Issues must appear somewhere [in the board](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
 Labels must be used to bring clarity, here are some you should use:
 - [💥 blocking](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%92%A5%20blocking) if the issue cannot be processed for some blocking reason
-- [⚠%EF%B8%8F on hold](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%9A%A0%EF%B8%8F%20on%20hold) if the issue should not be processed yet because for example of a dependency
+- [⚠ on hold](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%9A%A0%EF%B8%8F%20on%20hold) if the issue should not be processed yet because for example of a dependency
 - [📱 demo app](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%B1%20demo%20app) for any issue related to the demo app
 - [🔍 triage](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%94%8D%20triage) for issues not checked / read / managed yet, e.g. freshly-created issues
 - [🔨 tool](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%94%A8%20tool) for any issue related to tools, and they should not be reviewed by product owner, a11y team and design team
@@ -27,7 +27,7 @@ Labels must be used to bring clarity, here are some you should use:
 - [👌 OK Design](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%91%8C%20OK%20Design) if the design team validated the issue implementation
 - [⌛ Waiting for validations](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%8C%9B%20Waiting%20for%20validations) if a pull request has beenr eviwed by the development team and the associated issue (which should be in *in review¨norad column) must be validated by the product owner, the a11y team and the design team
 - [👂 acessibility](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%91%82%20acessibility) for issues related to accessibility
-- [🐞 bug](https://github.com/Orange-OpenSource/ouds-ios/labels/🐞 bug) for issues related to bugs
+- [🐞bug](https://github.com/Orange-OpenSource/ouds-ios/labels/🐞%20bug) for issues related to bugs
 - [📀 token](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%80%20token) for any issue related to tokens
 - [🆕 feature](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%86%95%20feature) for new features
 - [⚛%EF%B8%8F component](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%9A%9B%EF%B8%8F%20component) for issues related to components
