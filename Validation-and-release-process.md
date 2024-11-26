@@ -30,7 +30,7 @@ Labels must be used to bring clarity, here are some you should use:
 - [🐞bug](https://github.com/Orange-OpenSource/ouds-ios/labels/🐞%20bug) for issues related to bugs
 - [📀 token](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%80%20token) for any issue related to tokens
 - [🆕 feature](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%86%95%20feature) for new features
-- [⚛%EF%B8%8F component](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%9A%9B%EF%B8%8F%20component) for issues related to components
+- [⚛ component](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%9A%9B%EF%B8%8F%20component) for issues related to components
 - [🎇 module](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%8E%87%20module) for issues related to modules
 - [📘 library](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%98%20library) for issues related to the Swift Package library and not the demo app
 
