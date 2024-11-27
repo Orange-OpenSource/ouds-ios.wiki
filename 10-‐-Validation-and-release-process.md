@@ -108,15 +108,12 @@ flowchart TD
     style M color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
     style N color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
     style O color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
-    style P color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
 
     %% Blue for PO, a11Y and design team
     style K color:#FFFFFF, stroke:#2962FF, fill:#2962FF
-    style Q color:#FFFFFF, stroke:#2962FF, fill:#2962FF
 
     %% Green for automated tasks or CI/CD related topics
     style I color:#FFFFFF, stroke:#00C853, fill:#00C853
     style J color:#FFFFFF, stroke:#00C853, fill:#00C853
     style M color:#FFFFFF, stroke:#00C853, fill:#00C853
-    style R color:#FFFFFF, stroke:#00C853, fill:#00C853
 ```
