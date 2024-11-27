@@ -76,10 +76,25 @@ flowchart TD
     L --> M --> N --> O
 
 %% Individual node styling.
-    style A color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
-    style G color:#FFFFFF, stroke:#00C853, fill:#00C853
-    style I color:#FFFFFF, stroke:#2962FF, fill:#2962FF
-    style K color:#FFFFFF, stroke:#00C853, fill:#00C853
-    style M color:#FFFFFF, stroke:#2962FF, fill:#2962FF
+    %% Purple - for development team actions
+    style B color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style C color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style D color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style E color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style F color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style G color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style H color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style I color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style J color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style L color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style M color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    style N color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
     style O color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+
+    %% Blue for PO, a11Y and design team
+  %%  style K color:#FFFFFF, stroke:#00C853, fill:#00C853
+ %%   style I color:#FFFFFF, stroke:#2962FF, fill:#2962FF
+%%    style K color:#FFFFFF, stroke:#00C853, fill:#00C853
+%%    style M color:#FFFFFF, stroke:#2962FF, fill:#2962FF
+%%    style O color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
 ```
