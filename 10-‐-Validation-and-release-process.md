@@ -56,7 +56,7 @@ flowchart TD
     E("Implemention done, pull request not anymore in draft mode")
     F("The development team makes code reviews")
     G{"Code review is OK ?"}
-    H("Move issue in 'In review'")
+    H("Move issue in 'In review', mark pull request as 'Waiting for validations'")
     I("Make alpha build")
     J("Issue updated with build details")
     K{Request 3 reviews}
@@ -75,7 +75,7 @@ flowchart TD
     K -- OK design --> L
     L --> M --> N --> O
 
-%% Individual node styling. Try the visual editor toolbar for easier styling!
+%% Individual node styling.
     style A color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
     style G color:#FFFFFF, stroke:#00C853, fill:#00C853
     style I color:#FFFFFF, stroke:#2962FF, fill:#2962FF
