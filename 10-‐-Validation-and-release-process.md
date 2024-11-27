@@ -49,6 +49,24 @@ Here is a *Mermaid* chart explaining how validation is done
 ```mermaid
 flowchart TD
 %% Nodes
+    P("In purple, tasks for develoment team")
+    Q("In blue, tasks for PO / a11y / design teams")
+    R("In green, automated or CI/CD tasks")
+
+%% Individual node styling.
+    %% Purple - for development team actions
+    style P color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+
+    %% Blue for PO, a11Y and design team
+    style Q color:#FFFFFF, stroke:#2962FF, fill:#2962FF
+
+    %% Green for automated tasks or CI/CD related topics
+    style R color:#FFFFFF, stroke:#00C853, fill:#00C853
+```
+
+```mermaid
+flowchart TD
+%% Nodes
     A("An issue is created")
     B("The development team moves the issue in 'In progress'")
     C("A draft pull request can be done")
@@ -64,9 +82,6 @@ flowchart TD
     M("Nightly build (beta) with TestFlight and CI tags")
     N("Few days before end of sprint make release candidate tag")
     O("End of sprint, make new release, new tag, update issues with release details")
-    P("In purple, tasks for develoment team")
-    Q("In blue, tasks for PO / a11y / design teams")
-    R("In green, automated or CI/CD tasks")
 
 %% Edge connections between nodes
     A --> B --> C --> D --> E --> F --> G
