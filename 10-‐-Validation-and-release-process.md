@@ -11,6 +11,8 @@ In that board, you will find several columns:
 - **In Review** for issues for which impllementations has been made, reviewed, can be merged bu need validation of product owner, accessibility referent and design team
 - **Done** for any done and merge issues
 
+This is the duty of the development team to define the versions of the releases (using semantic versioning) and to say wether or not something can be shipped or not. We try until now to ship new release each end of sprint (i.e. 3 weeks).
+
 # Use of issues
 
 Issues must appear somewhere [in the board](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
