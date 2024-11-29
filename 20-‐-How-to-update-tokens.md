@@ -92,4 +92,11 @@ refactor(🤖)!: update `OpacityRawTokens` (tokenator generation 20241021134644)
 
 The 🤖 is just to have fancy Git history.
 
+## Danger zone
+
 **Keep in mind there are limitations because of _Figma_ and some operations cannot be automated. For further details [go to this wiki section](https://github.com/Orange-OpenSource/ouds-ios/wiki/21-‐-Figma-troubleshooting)**
+
+In addition, if semantic tokens have been added in generated files  the associated protocols must be updated.
+
+If tokens have been renamed or removed, it could mean the public API is broken.
+You can ensure the retrocompatiblity by keeping the old version and the new one, or keep only the new one. But notify of these breaking changes in the CHANGELOG bu increasing the X version, and highlight this break in the Git history (see [these rules](https://www.conventionalcommits.org/en/v1.0.0/) or refer to our [DEVELOP](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#commits-changelog-release-note-versioning)).
