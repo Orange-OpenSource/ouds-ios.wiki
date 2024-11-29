@@ -91,3 +91,5 @@ refactor(🤖)!: update `OpacityRawTokens` (tokenator generation 20241021134644)
 ```
 
 The 🤖 is just to have fancy Git history.
+
+**Keep in mind there are limitations because of _Figma_ and some operations cannot be automated. For further details [go to this wiki section](https://github.com/Orange-OpenSource/ouds-ios/wiki/21-‐-Figma-troubleshooting)**
