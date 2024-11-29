@@ -44,6 +44,8 @@ In few words, we keep isolated in modules the `OUDSTheme` and the `OrangeTheme`,
 
 Here are the files the *tokenator* cannot automatically update because cannot guess some logic not available in its JSON to process:
 
+### Definitions files
+
 - `ColorMultipleSemanticTokens` definitions in *OUDSTheme+ColorMultipleSemanticTokens.swift`
 - `ElevationCompositeSemanticTokens` definitions in *OUDSTheme+ElevationCompositeSemanticTokens.swift`
 - `ElevationMultipleSemanticTokens` definitions in *OUDSTheme+ElevationMultipleSemanticTokens.swift`
@@ -52,8 +54,12 @@ Here are the files the *tokenator* cannot automatically update because cannot gu
 - `TypographyCompositeSemanticTokens` definitions in *OUDSTheme+TypographyCompositeSemanticTokens.swift`
 - *OrangeTheme+SemanticColorTokens.swift`
 - `ElevationCompositeRawToken` definitions in *ElevationRawTokens+Composites.swift`
-
 - `TypographyRawTokens` definitions in *TypographyRawTokens+Composites.swift`
+- `ElevationRawTokens` composites definitions in `ElevationRawTokens+Composites.swift`
+- `TypographyRawTokens` composites definitions in `TypographyRawTokens+Composites.swift`
+
+### Declaration files
+
 - `ColorMultipleSemanticTokens` declarations in *ColorMultipleSemanticTokens.swift`
 - `ElevationCompositeSemanticTokens` declarations in *ElevationCompositeSemanticTokens.swift`
 - `ElevationMultipleSemanticTokens` declarations in *ElevationMultipleSemanticTokens.swift`
@@ -61,3 +67,32 @@ Here are the files the *tokenator* cannot automatically update because cannot gu
 - `SpaceMultipleSemanticTokens` declarations in *SpaceMultipleSemanticTokens.swift`
 - `TypographyCompositeSemanticTokens` declarations in *TypographyCompositeSemanticTokens.swift`
 - `TypographyMultipleSemanticTokens` declarations in *TypographyMultipleSemanticTokens.swift`
+
+Also, the *tokenator* does not update protocols declaring semantic tokens.
+
+## Generated files
+
+Here are the files _tokenator_ updates:
+
+### Raw tokens
+
+- `BorderRawTokens` definitions in `BorderRawTokens+Values.swift`
+- `ColorRawTokens` definitions in `ColorRawTokens+Values.swift`
+- `DimensionRawTokens` definitions in `DimensionRawTokens+Values.swift`
+- `ElevationRawTokens` definitions in `ElevationRawTokens+Values.swift`
+- `GridRawTokens` definitions in `GridRawTokens+Values.swift`
+- `OpacityRawTokens` definitions in `OpacityRawTokens+Values.swift`
+- `TypographyRawTokens` definitions in `TypographyRawTokens+Values.swift` (soon)
+
+### Semantic tokens
+
+- `BorderSemanticTokens` definitions in `OUDSTheme+BorderSemanticTokens.swift`
+- `ColorSemanticTokens` definitions in `OUDSTheme+ColorSemanticTokens.swift`
+- `ElevationSemanticTokens` definitions in `OUDSTheme+ElevationSemanticTokens.swift`
+- `GridSemanticTokens` definitions in `OUDSTheme+GridSemanticTokens.swift`
+- `OpacitySemanticTokens` definitions in `OUDSTheme+OpacitySemanticTokens.swift`
+- `SizeSemanticTokens` definitions in `OUDSTheme+SizeSemanticTokens.swift`
+- `SpaceSemanticTokens` definitions in `OUDSTheme+SpaceSemanticTokens.swift`
+- `TypographySemanticTokens` definitions in `OUDSTheme+TypographySemanticTokens.swift` (soon)
+
+Note that not the `InverseTheme` nor the `OrangeTheme` are managed by the *tokenator*, so their files are not updated  (like *InverseTheme+ColorSemanticTokens.swift* and *OrangeTheme+SemanticColorTokens.swift*
