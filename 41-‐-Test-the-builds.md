@@ -43,8 +43,8 @@ flowchart TD
     B("Create if needed your developer account")
     C("Register your devices in your Team")
     D("If you don't have one, create an Apple Development certificate for you.
-    You may need to ask for a Certificate Signing Request associated tou your certificate creation request.
-    You will then get the public key only (.pub file) or the file with public and private key (.p12)")
+    You may need to ask for a Certificate Signing Request associated to your certificate creation request.
+    You will then get the public key only file (.pub) or the file with public and private keys (.p12)")
     E("Download and install in your keychain your certificate")
     F("Create a new App ID with the good Apple team and the bundle identifier you want.
     No need to choose capabilities today for OUDS iOS")
