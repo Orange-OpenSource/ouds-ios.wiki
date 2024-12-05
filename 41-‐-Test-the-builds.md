@@ -8,6 +8,8 @@ You need to be added in the *TestFlight* dedicated group to get the builds you w
 
 Only development team can trigger and manage such builds.
 
+Of course, you will need an Apple device like an iPhone or an iPad, with [TestFlight installed on it](https://testflight.apple.com/).
+
 Contact [Pierre-Yves Lapersonne](https://github.com/pylapp) or [Ludovic Pinel](https://github.com/ludovic35) to get access or to ask alpha builds on a specific GitHub branch.
 
 # Local builds
