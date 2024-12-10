@@ -9,7 +9,7 @@ A "component token" can be defined so as to be used in components and make the g
 ## Semantic tokens
 
 A *semantic token* points to a raw token, and is used by components. A semantic token brings meanings, higher level notions. For example, a raw token can be a "red color", and a semantic token pointing to it can be a "danger information color".
-Semantic tokens are used by components tokens and shared definition of themes. They are splitted in kind of families, i.e. borders, dimensions, colors, spacings, elevations, sizings, opacities, grids and typographies. For some of theses tokens, like for borders, subfamilies can be defined likes width, radius and style. Finally, any of these raw tokens is associated to a raw value which will be - in the end - applied to SwiftUI views inside components. Type aliases will help to make a simple math between any semantic tokens and raw tokens.
+Semantic tokens are used by components tokens and shared definition of themes. They are splitted in kind of families, i.e. borders, dimensions, colors, spacings, elevations, sizings, opacities, grids and fonts. For some of theses tokens, like for borders, subfamilies can be defined likes width, radius and style. Finally, any of these raw tokens is associated to a raw value which will be - in the end - applied to SwiftUI views inside components. Type aliases will help to make a simple math between any semantic tokens and raw tokens.
 
 <img width="2592" alt="Chart about semantic tokens" src="https://github.com/user-attachments/assets/3a000f60-07af-4388-ba7c-3ac384c436bf">
 
@@ -40,7 +40,7 @@ Today we have tokens depending to size class:
 - `MultipleFontLetterSpacingTokens`
 - `MultipleFontSizeTokens`
 - `MultipleSpaceTokens`
-- `MultipleTypographyTokens`
+- `MultipleFontTokens`
 
 We have also tokens depending to color schemes:
 - `MultipleColorTokens`
@@ -67,17 +67,17 @@ var elevationStickyDefault: ElevationCompositeSemanticToken {
 // MARK: - For font letter spacing
 
 // The semantic token fontLetterSpacingDisplayLarge as the value fontLetterSpacing850 for compact mode and fontLetterSpacing1450 for regular mode
-var fontLetterSpacingDisplayLarge: MultipleFontLetterSpacingTokens { MultipleFontLetterSpacingTokens(compact: TypographyRawTokens.fontLetterSpacing850, regular: TypographyRawTokens.fontLetterSpacing1450) }
+var fontLetterSpacingDisplayLarge: MultipleFontLetterSpacingTokens { MultipleFontLetterSpacingTokens(compact: FontRawTokens.fontLetterSpacing850, regular: FontRawTokens.fontLetterSpacing1450) }
 
 // MARK: - For font line height
 
-// The typography semantic token fontLineHeightLabelLarge as the valeu fontLineHeight450 for both comapct and regular size classes
-var fontLineHeightLabelLarge: MultipleFontLineHeightTokens { MultipleFontLineHeightTokens(TypographyRawTokens.fontLineHeight450) }
+// The font semantic token fontLineHeightLabelLarge as the valeu fontLineHeight450 for both comapct and regular size classes
+var fontLineHeightLabelLarge: MultipleFontLineHeightTokens { MultipleFontLineHeightTokens(FontRawTokens.fontLineHeight450) }
 
 // MARK: - For font size
 
-// The typography semantic token fontSizeBodyMedium has the value fontSize200 for both size classes
-var fontSizeBodyMedium: MultipleFontSizeTokens { MultipleFontSizeTokens(TypographyRawTokens.fontSize200) }
+// The font semantic token fontSizeBodyMedium has the value fontSize200 for both size classes
+var fontSizeBodyMedium: MultipleFontSizeTokens { MultipleFontSizeTokens(FontRawTokens.fontSize200) }
 
 // MARK: - For size
 
@@ -89,10 +89,10 @@ var sizeIconWithHeadingXLargeShort: MultipleSizeTokens { MultipleSizeTokens(comp
 // The space semantic token spaceScaledTall has the value dimension300 for compact mode and dimension400 for regular mode
 var spaceScaledTall: MultipleSpaceTokens { MultipleSpaceTokens(compact: DimensionRawTokens.dimension300, regular: DimensionRawTokens.dimension400) }
 
-// MARK: - For typography
+// MARK: - For font
 
-//The typography semantic token (which here is a composite) as typeBold650 value for compact size class and typeBold850 for regular size class
-var typeDisplaySmall: MultipleTypographyTokens { MultipleTypographyTokens(compact: TypographyRawTokens.typeBold650, regular: TypographyRawTokens.typeBold850) }
+//The font semantic token (which here is a composite) as typeBold650 value for compact size class and typeBold850 for regular size class
+var typeDisplaySmall: MultipleFontTokens { MultipleFontTokens(compact: FontRawTokens.typeBold650, regular: FontRawTokens.typeBold850) }
 ```
 
 Note the `Multiple*` contains only the values with some helpers, but it is the duty of the _theme_ or _users_ to use the suitable value.
@@ -105,13 +105,13 @@ A *composite token* is a specific token which is defined by several tokens value
 
 #### In raw tokens
 
-For example, `TypographyRawTokens` contain a token named `typeBold850`. This token is defined as is:
+For example, `FontRawTokens` contain a token named `typeBold850`. This token is defined as is:
 
 ```swift
-public static let typeBold850 = TypographyCompositeRawToken(size: fontSize850, lineHeight: fontLineHeight1050, weight: fontWeight700, letterSpacing: fontLetterSpacing850)
+public static let typeBold850 = FontCompositeRawToken(size: fontSize850, lineHeight: fontLineHeight1050, weight: fontWeight700, letterSpacing: fontLetterSpacing850)
 ```
 
-In fact, for the typography tokens, some raw tokens are composite because their definition rely on other tokens (here font size, font line height, font line weight, font letter spacing).
+In fact, for the font tokens, some raw tokens are composite because their definition rely on other tokens (here font size, font line height, font line weight, font letter spacing).
 
 `ElevationRawTokens` contain also such composites tokens because some of these raw tokens are designed for box shadow effects, for example: 
 
@@ -119,7 +119,7 @@ In fact, for the typography tokens, some raw tokens are composite because their 
 public static let elevationBottom_1_100 = ElevationCompositeRawToken(x: elevationX0, y: elevationY100, blur: elevationBlur200, color: ColorRawTokens.colorTransparentBlack100)
 ```
 
-Today `TypographyRawTokens` and `ElevationRawTokens` are the raw tokens types which contain composite tokens. There values are defined in dedicated files because the *tokenator* is not able to generate theme (the *Figma* tool does not handle composite tokens, so does not provide them in its JSON).
+Today `FontRawTokens` and `ElevationRawTokens` are the raw tokens types which contain composite tokens. There values are defined in dedicated files because the *tokenator* is not able to generate theme (the *Figma* tool does not handle composite tokens, so does not provide them in its JSON).
 
 #### In semantic tokens
 
@@ -127,7 +127,7 @@ Because some raw tokens are composite which cannot be generated by the *tokenato
 
 Thus, all *elevation semantic tokens* not using composite raw tokens are declared in `ElevationSemanticTokens`, and composite tokens are declared in `ElevationCompositeSemanticTokens`. 
 
-In addition, all *typography semantic tokens* not using composite raw tokens are declared in `TypographySemanticTokens`, and composite tokens are declared in `TypographyCompositeSemanticTokens`. 
+In addition, all *font semantic tokens* not using composite raw tokens are declared in `FontSemanticTokens`, and composite tokens are declared in `FontCompositeSemanticTokens`. 
 
 # Available tokens
 
@@ -141,7 +141,7 @@ Semantic tokens below are provided [by the library](https://ios.unified-design-s
 - opacity ([`OpacitySemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/opacitysemantictokens))
 - size ([`SizeSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/sizesemantictokens))
 - space ([`SpaceSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacesemantictokens))
-- typography, composite ([`TypographyCompositeSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/typographycompositesemantictokens)) and not composite ([`TypographySemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/typographysemantictokens))
+- font, composite ([`FontCompositeSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontcompositesemantictokens)) and not composite ([`FontSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontsemantictokens))
 
 ## Raw tokens
 
@@ -152,4 +152,4 @@ Raw tokens below are provided [by the library](https://ios.unified-design-system
 - elevation ([`ElevationRawTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/elevationrawtokens))
 - grid ([`GridRawTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/gridrawtokens))
 - opacity ([`OpactityRawTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/opacityrawtokens))
-- typography ([`TypographyRawTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/typographyrawtokens))
+- font ([`FontRawTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/fontrawtokens))
