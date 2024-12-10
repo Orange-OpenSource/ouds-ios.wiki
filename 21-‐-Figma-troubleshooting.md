@@ -17,7 +17,7 @@ Here are the tokens families which depend to the size class:
 - font size semantic tokens (wrapped in `MultipleFontSizeSemanticTokens`)
 - size semantic tokens (wrapped in `MultipleSizeSemanticTokens`)
 - space semantic tokens (wrapped in `MultipleSpaceSemanticTokens`)
-- typography semantic tokens (wrapped in `MultipleTypographyCompositeRawTokens`)
+- font semantic tokens (wrapped in `MultipleFontCompositeRawTokens`)
 
 Because *Figma cannot manage such "multiple" tokens, it produces only the variables to use suffixed by _Light_ and _Dark_ for color-scheme-related tokens, and suffixed by _Mobile_ and _Tablet_ for size-class-related tokens. The *tokenator* then parses the JSON *Figma* outputs and generates these suffixed Swift variables. The devlopment team in its side will keep up-to-date the "multiple" tokens wrapping the values to use.
 
@@ -51,12 +51,12 @@ Here are the files the *tokenator* cannot automatically update because cannot gu
 - `ElevationMultipleSemanticTokens` definitions in *OUDSTheme+ElevationMultipleSemanticTokens.swift`
 - `SizeMultipleSemanticTokens` definitions in *OUDSTheme+SizeMultipleSemanticTokens.swift`
 - `SpaceMultipleSemanticTokens` definitions in *OUDSTheme+SpaceMultipleSemanticTokens.swift`
-- `TypographyCompositeSemanticTokens` definitions in *OUDSTheme+TypographyCompositeSemanticTokens.swift`
+- `FontCompositeSemanticTokens` definitions in *OUDSTheme+FontCompositeSemanticTokens.swift`
 - *OrangeTheme+SemanticColorTokens.swift`
 - `ElevationCompositeRawToken` definitions in *ElevationRawTokens+Composites.swift`
-- `TypographyRawTokens` definitions in *TypographyRawTokens+Composites.swift`
+- `FontyRawTokens` definitions in *FontRawTokens+Composites.swift`
 - `ElevationRawTokens` composites definitions in `ElevationRawTokens+Composites.swift`
-- `TypographyRawTokens` composites definitions in `TypographyRawTokens+Composites.swift`
+- `FontRawTokens` composites definitions in `FontRawTokens+Composites.swift`
 
 ### Declaration files
 
@@ -65,8 +65,8 @@ Here are the files the *tokenator* cannot automatically update because cannot gu
 - `ElevationMultipleSemanticTokens` declarations in *ElevationMultipleSemanticTokens.swift`
 - `SizeMultipleSemanticTokens` declarations in *SizeMultipleSemanticTokens.swift`
 - `SpaceMultipleSemanticTokens` declarations in *SpaceMultipleSemanticTokens.swift`
-- `TypographyCompositeSemanticTokens` declarations in *TypographyCompositeSemanticTokens.swift`
-- `TypographyMultipleSemanticTokens` declarations in *TypographyMultipleSemanticTokens.swift`
+- `FontCompositeSemanticTokens` declarations in *FontCompositeSemanticTokens.swift`
+- `FontMultipleSemanticTokens` declarations in *FontMultipleSemanticTokens.swift`
 
 Also, the *tokenator* does not update protocols declaring semantic tokens.
 
@@ -82,7 +82,7 @@ Here are the files _tokenator_ updates:
 - `ElevationRawTokens` definitions in `ElevationRawTokens+Values.swift`
 - `GridRawTokens` definitions in `GridRawTokens+Values.swift`
 - `OpacityRawTokens` definitions in `OpacityRawTokens+Values.swift`
-- `TypographyRawTokens` definitions in `TypographyRawTokens+Values.swift` (soon)
+- `FontRawTokens` definitions in `FontRawTokens+Values.swift` (soon)
 
 ### Semantic tokens
 
@@ -93,6 +93,6 @@ Here are the files _tokenator_ updates:
 - `OpacitySemanticTokens` definitions in `OUDSTheme+OpacitySemanticTokens.swift`
 - `SizeSemanticTokens` definitions in `OUDSTheme+SizeSemanticTokens.swift`
 - `SpaceSemanticTokens` definitions in `OUDSTheme+SpaceSemanticTokens.swift`
-- `TypographySemanticTokens` definitions in `OUDSTheme+TypographySemanticTokens.swift` (soon)
+- `FontSemanticTokens` definitions in `OUDSTheme+FontSemanticTokens.swift` (soon)
 
 Note that not the `InverseTheme` nor the `OrangeTheme` are managed by the *tokenator*, so their files are not updated  (like *InverseTheme+ColorSemanticTokens.swift* and *OrangeTheme+SemanticColorTokens.swift*
