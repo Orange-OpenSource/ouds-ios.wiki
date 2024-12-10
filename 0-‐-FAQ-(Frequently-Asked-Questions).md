@@ -37,25 +37,25 @@ You can find *tokenator* contributions [by filtering the Git history](https://gi
 
 # How many tokens OUDS iOS provides?
 
-With version [0.5.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.5.0), we provide:
-- ~ 393 core raw tokens
-- ~ 22 Orange raw tokens
-- ~ 575 core semantic tokens
+With version [0.8.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.8.0), we provide:
+- 429 core raw tokens
+- 22 Orange brand raw tokens
+- 976 core semantic tokens
 
 Yo can find below a Python script to compute the number of tokens.
 In few words, here are the outputs:
 ```text
 Core raw tokens:
 	 ElevationRawTokens+Values.swift: 16
-	 TypographyRawTokens+Composites.swift: 21
-	 ColorRawTokens+Values.swift: 136
-	 OpacityRawTokens+Values.swift: 10
+	 FontRawTokens+Values.swift: 69
+	 ColorRawTokens+Values.swift: 170
+	 OpacityRawTokens+Values.swift: 25
+	 FontRawTokens+Composites.swift: 21
 	 DimensionRawTokens+Values.swift: 36
-	 GridRawTokens+Values.swift: 44
-	 TypographyRawTokens+Values.swift: 69
+	 GridRawTokens+Values.swift: 30
 	 ElevationRawTokens+Composites.swift: 37
-	 BorderRawTokens+Values.swift: 24
-Core raw tokens --> 393
+	 BorderRawTokens+Values.swift: 25
+Core raw tokens --> 429
 
 Orange raw tokens:
 	 OrangeBrandColorRawTokens+Values.swift: 20
@@ -63,18 +63,24 @@ Orange raw tokens:
 Orange raw tokens --> 22
 
 Core semantic tokens:
-	GridSemanticTokens.swift: 15
+	GridSemanticTokens.swift: 12
 	BorderSemanticTokens.swift: 15
-	SizeSemanticTokens.swift: 45
+	SpaceMultipleSemanticTokens.swift: 13
+	SizeSemanticTokens.swift: 83
 	ElevationCompositeSemanticTokens.swift: 8
 	OpacitySemanticTokens.swift: 6
-	TypographySemanticTokens.swift: 63
-	ColorSemanticTokens.swift: 244
-	ElevationSemanticTokens.swift: 32
-	SpaceSemanticTokens.swift: 99
-	TypographyCompositeSemanticTokens.swift: 23
-	DimensionSemanticTokens.swift: 25
-Core semantic tokens --> 575
+	ColorMultipleSemanticTokens.swift: 167
+	ColorSemanticTokens.swift: 328
+	FontMultipleSemanticTokens.swift: 51
+	FontCompositeSemanticTokens.swift: 23
+	ElevationSemanticTokens.swift: 34
+	SpaceSemanticTokens.swift: 80
+	SizeMultipleSemanticTokens.swift: 34
+	FontSemanticTokens.swift: 111
+	ElevationMultipleSemanticTokens.swift: 11
+Core semantic tokens --> 976
+
+Total number of tokens --> 1427
 ```
 
 And the Python code:
@@ -134,6 +140,8 @@ if __name__ == "__main__":
     # And define the path to the ouds-ios repository
     project_root = "ouds-ios/OUDS/Core/"
 
+    global_accumulator = 0
+
     print("Core raw tokens:")
     occurrences = count_patterns_in_directory(project_root + "Tokens/RawTokens/Sources/Values", "public static let")
     accumulator = 0
@@ -141,6 +149,7 @@ if __name__ == "__main__":
         print(f"\t {file}: {counts}")
         accumulator += counts
     print(f"Core raw tokens --> {accumulator}")
+    global_accumulator += accumulator
 
     print("\nOrange raw tokens:")
     occurrences = count_patterns_in_directory(project_root + "Themes/Orange/Sources/Values", "public static let")
@@ -149,6 +158,7 @@ if __name__ == "__main__":
         print(f"\t {file}: {counts}")
         accumulator += counts
     print(f"Orange raw tokens --> {accumulator}")
+    global_accumulator += accumulator
 
     print("\nCore semantic tokens:")
     occurrences = count_patterns_in_directory(project_root + "Tokens/SemanticTokens/Sources/Values", "var")
@@ -157,4 +167,7 @@ if __name__ == "__main__":
         print(f"\t{file}: {counts}")
         accumulator += counts
     print(f"Core semantic tokens --> {accumulator}")
+    global_accumulator += accumulator
+
+    print(f"\nTotal number of tokens --> {global_accumulator}")
 ```
