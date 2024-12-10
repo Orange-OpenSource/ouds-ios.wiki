@@ -59,7 +59,7 @@ Core raw tokens --> 429
 
 Orange raw tokens:
 	 OrangeBrandColorRawTokens+Values.swift: 20
-	 OrangeBrandTypographyRawTokens+Values.swift: 2
+	 OrangeBrandFontRawTokens+Values.swift: 2
 Orange raw tokens --> 22
 
 Core semantic tokens:
