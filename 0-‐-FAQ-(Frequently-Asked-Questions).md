@@ -37,7 +37,7 @@ You can find *tokenator* contributions [by filtering the Git history](https://gi
 
 # How many tokens OUDS iOS provides?
 
-With version [0.8.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.8.0), we provide:
+With in coming version [0.8.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.8.0), we will provide 1,427 tokens:
 - 429 core raw tokens
 - 22 Orange brand raw tokens
 - 976 core semantic tokens
