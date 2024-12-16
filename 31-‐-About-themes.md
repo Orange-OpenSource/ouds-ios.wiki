@@ -2,14 +2,14 @@
 
 A theme is, a fact, a big massive bucket of semantic tokens. We choose to pack all semantic tokens in protocols, so as to force any theme to manage them. Because Swift does not have notions of abstract classes compared to Kotlin, we have choosen to define an `OUDSTheme` which can be considered like an almost-abstract class.
 
-Then, a white label theme may just inherit from this class and override the tokens it needs.
+Then, a white label theme may just inherit from this class and override the tokens it needs and must chekc in its side all tokens are defined (there are troubles with colors).
 The real, default theme to use, will be the `OrangeTheme` providing in its module brand colors and overriding some tokens with the suitable values. In fact, because the `OUDSTheme` and the `OrangeTheme` are isolated, the `OUDSTheme` cannot get the Orange brand colors, so some tokens cannot be defined at that level but remain overridable in the subclass.
 
 The object oriented paradigm implementation in Swift is a bit different that the one found with Java or Kotlin. For example we do not have abstract classes and Swift relies a lot in composition with protocols and extensions. Thus a theme can be composed using protocols containing as properties the semantics tokens. These tokens must also be overridable. Any default values and logic can be in a kind of fake abstract class named `OUDSTheme`. This theme will be then subclassed using OOP inheritance in the real default theme named `OrangeTheme`. Any other theme can be a subclass of `OrangeTheme` (e.g. country specific theme) or `OUDSTheme` (for white label).
 
 Themes must be able to override semantic tokens and components tokens, and use its own raw tokens without sharing them to other themes. The existing raw tokens, shared between all themes, are not overridable because their definitions are frozen.
 
-<img width="1098" alt="Themes chart" src="https://github.com/user-attachments/assets/cfe632ba-07f6-4a3e-97bb-6723accc4ca6">
+<img width="1095" alt="Themes classes diagram (v3)" src="https://github.com/user-attachments/assets/44326418-efa4-49c7-b4b5-2de5b50f23de" />
 
 # Available themes
 
@@ -17,4 +17,4 @@ Today two themes are avaialble but their definitions are still in progress:
 - the [Orange theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)
 - the [Inverse theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesinverse/)
 
-They both are based on a kid of abstract theme ([OUDS Theme](https://ios.unified-design-system.orange.com/documentation/ouds/oudstheme))
+They both are based on a kind of abstract theme ([OUDS Theme](https://ios.unified-design-system.orange.com/documentation/ouds/oudstheme))
