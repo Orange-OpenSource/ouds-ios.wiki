@@ -68,8 +68,10 @@ Today the project contains a demo application exposing the features provided by 
 If you look in the source code, you may find we use a lof of *Swift protocols* for semantic tokens and *Swift enums* for raw tokens.
 In fact, we declare all semantic tokens in protocols, with one protocol by "family" of tokens. It permits several things: to gather all tokens in one object, to force any thing wanting to implement tokens to implement **all** tokens. In addition, because these protocols containing the declarations of tokens are not updated by the *tokenator* (which updates the definitions of tokens, i.e. their implementations), we can write any documentation we want in the same file and this documentation is prevented to be erased by *tokenator* updates.
 
-Extensions are used for the same logic: raw tokens are declaraed in a documented enum, and all tokens are generated in an extension of that enum. *static let* is used [for optimization issues with namespaces](https://forums.swift.org/t/static-let-in-enum-vs-struct/36152).
+Extensions are used for the same logic: raw tokens are declared in a documented enum, and all tokens are generated in an extension of that enum. *static let* is used [for optimization issues with namespaces](https://forums.swift.org/t/static-let-in-enum-vs-struct/36152).
+
+The tokens are overriden thanks to `@objc open` combination so as to make possible to override these values in extensions (thanks to `@objc`) and from objects outside the module (thanks to `open`). Thus we can split values and responsabilities in different _Swift Package Manager targets_ and keep overriding and inheritance possible.
 
 # Use of Swift classes
 
-Swift classes are sued for themes implementation because they allow overriding and inheritance. Thus we cand efine subthemes and child classes for tests, voerriding tokens we want. It matches perfectly the needs of this design system: define themes, which can be overriden or not (use of *final* or *open* keywords), with the possibility to override tokens.
+Swift classes are used for themes implementation because they allow overriding and inheritance. Thus we can define subthemes and children classes for tests, overriding tokens we want. It matches perfectly the needs of this design system: define themes, which can be overriden or not (use of *final* or *open* keywords), with the possibility to override tokens.
