@@ -17,4 +17,4 @@ Today two themes are avaialble but their definitions are still in progress:
 - the [Orange theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)
 - the [Inverse theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesinverse/)
 
-They both are based on a kind of abstract theme ([OUDS Theme](https://ios.unified-design-system.orange.com/documentation/ouds/oudstheme))
+They both are based on a kind of abstract theme ([OUDS Theme](https://ios.unified-design-system.orange.com/documentation/ouds/themes))
