@@ -11,7 +11,7 @@ A "component token" can be defined so as to be used in components and make the g
 A *semantic token* points to a raw token, and is used by components. A semantic token brings meanings, higher level notions. For example, a raw token can be a "red color", and a semantic token pointing to it can be a "danger information color".
 Semantic tokens are used by components tokens and shared definition of themes. They are splitted in kind of families, i.e. borders, dimensions, colors, spacings, elevations, sizings, opacities, grids and fonts. For some of theses tokens, like for borders, subfamilies can be defined likes width, radius and style. Finally, any of these raw tokens is associated to a raw value which will be - in the end - applied to SwiftUI views inside components. Type aliases will help to make a simple math between any semantic tokens and raw tokens.
 
-<img width="2592" alt="Chart about semantic tokens" src="https://github.com/user-attachments/assets/3a000f60-07af-4388-ba7c-3ac384c436bf">
+<img width="2592" alt="OUDS - iOS - Chart - Semantic token classes diagram (v3)" src="https://github.com/user-attachments/assets/2ee5b696-5943-4d57-b857-cee16fc8092c" />
 
 ## Raw tokens
 
