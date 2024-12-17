@@ -3,7 +3,7 @@
 The OUDS iOS library provides a library as a *Swift Package* so as to let users (i.e. developers) to integrate the library inside Xcode.
 It is not planned (yet) to expose the library as *XCFramework* or *Pod*.
 
-The architecture of the proejct with the themes definition can be explained as bellow.
+The architecture of the project with the themes definition can be explained as bellow.
 
 <a href="https://github.com/user-attachments/assets/3ac4ffca-5abf-4ddd-8285-4deb88d52067" title="Click to open the chart">
 <img width="2016" alt="OUDS - iOS - Chart - General (v3)" src="https://github.com/user-attachments/assets/3ac4ffca-5abf-4ddd-8285-4deb88d52067" />
@@ -63,7 +63,7 @@ In fact, we declare all semantic tokens in protocols, with one protocol by "fami
 
 Extensions are used for the same logic: raw tokens are declared in a documented enum, and all tokens are generated in an extension of that enum. *static let* is used [for optimization issues with namespaces](https://forums.swift.org/t/static-let-in-enum-vs-struct/36152).
 
-The tokens are overriden thanks to `@objc open` combination so as to make possible to override these values in extensions (thanks to `@objc`) and from objects outside the module (thanks to `open`). Thus we can split values and responsabilities in different _Swift Package Manager targets_ and keep overriding and inheritance possible.
+The tokens are overriden thanks to `@objc open` combination so as to make possible to override these values in extensions declared in protocols (thanks to `@objc`) and from objects outside the module (thanks to `open`). Thus we can split values and responsabilities in different _Swift Package Manager targets_ and keep overriding and inheritance possible.
 
 # Use of Swift classes
 
