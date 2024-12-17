@@ -19,7 +19,7 @@ A *raw token* contains a raw value, like a dimension, a color, a size. We use he
 
 To avoid to define data structures which can be heavy in the end like class or structs, only primitives types are used for raw tokens (thus indirectyl for higher level tokens like semantics and components ones). Use each time type aliases whill help develoeprs to find easily which type of tokens they want without using bigger objects.
 
-<img width="2592" alt="Chart about semantic tokens" src="https://github.com/user-attachments/assets/42e0a78a-2e0d-4535-b510-dab4bcf76e72">
+<img width="2592" alt="OUDS - iOS - Chart - Semantic token classes diagram (v3)" src="https://github.com/user-attachments/assets/b26da1f3-9a41-4fae-bfa7-d0ca036bb8b1" />
 
 ## Particular cases
 
@@ -153,3 +153,4 @@ Raw tokens below are provided [by the library](https://ios.unified-design-system
 - grid ([`GridRawTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/gridrawtokens))
 - opacity ([`OpactityRawTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/opacityrawtokens))
 - font ([`FontRawTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/fontrawtokens))
+
