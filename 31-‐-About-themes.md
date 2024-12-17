@@ -2,15 +2,15 @@
 
 A theme is, a fact, a big massive bucket of semantic tokens. We choose to pack all semantic tokens in protocols, so as to force any theme to manage them. Because Swift does not have notions of abstract classes compared to Kotlin, we have choosen to define an `OUDSTheme` which can be considered like an almost-abstract class.
 
-Then, a white label theme may just inherit from this class and override the tokens it needs and must chekc in its side all tokens are defined (there are troubles with colors).
-The real, default theme to use, will be the `OrangeTheme` providing in its module brand colors and overriding some tokens with the suitable values. In fact, because the `OUDSTheme` and the `OrangeTheme` are isolated, the `OUDSTheme` cannot get the Orange brand colors, so some tokens cannot be defined at that level but remain overridable in the subclass.
+Then, a white label theme may just inherit from this class and override the tokens it needs and must check in its side all tokens are defined (there are troubles with colors).
+The real, default theme to use, will be the `OrangeTheme` providing in its module brand colors and overriding some tokens with the suitable values. In fact, because the `OUDSTheme` and the `OrangeTheme` are isolated, the `OUDSTheme` cannot get the Orange brand colors, so some tokens cannot be defined at that level but remain overridable in the subclass (see [this page for more details](https://github.com/Orange-OpenSource/ouds-ios/wiki/21-%E2%80%90-Figma-troubleshooting#non-isolation-between-tokens)).
 
 The object oriented paradigm implementation in Swift is a bit different that the one found with Java or Kotlin. For example we do not have abstract classes and Swift relies a lot in composition with protocols and extensions. Thus a theme can be composed using protocols containing as properties the semantics tokens. These tokens must also be overridable. Any default values and logic can be in a kind of fake abstract class named `OUDSTheme`. This theme will be then subclassed using OOP inheritance in the real default theme named `OrangeTheme`. Any other theme can be a subclass of `OrangeTheme` (e.g. country specific theme) or `OUDSTheme` (for white label).
 
-Themes must be able to override semantic tokens and components tokens, and use its own raw tokens without sharing them to other themes. The existing raw tokens, shared between all themes, are not overridable because their definitions are frozen.
+Themes must be able to override semantic tokens and components tokens, and use their own raw tokens without sharing them to other themes. The existing raw tokens, shared between all themes, are not overridable because their definitions are frozen.
 
-<a href="https://github.com/user-attachments/assets/237ff0dc-ac0f-4d6d-ad9d-e14e37397686" title="Click to open the chart">
-<img width="2340" alt="OUDS - iOS - Chart - Themes classes diagram (v4)" src="https://github.com/user-attachments/assets/237ff0dc-ac0f-4d6d-ad9d-e14e37397686" />
+<a href="https://github.com/user-attachments/assets/7c53c3af-30fd-4445-a5e3-b48db79a6bd5" title="Click to open the chart">
+<img width="2340" alt="OUDS - iOS - Chart - Themes classes diagram (v5)" src="https://github.com/user-attachments/assets/7c53c3af-30fd-4445-a5e3-b48db79a6bd5" />
 </a>
 
 # Available themes
