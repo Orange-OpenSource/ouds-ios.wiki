@@ -17,22 +17,22 @@ If you want the technical details about the Swift Package, feel free to [use the
 
 # Wiki sections
 
-## 0 - Questions
+#### 0 - Questions
 
 * [Frequently Asked Question](https://github.com/Orange-OpenSource/ouds-ios/wiki/0-%E2%80%90-FAQ-(Frequently-Asked-Questions))
 
-## 1 - Sprints
+#### 1 - Sprints
 
 * [Validation and release process](https://github.com/Orange-OpenSource/ouds-ios/wiki/10-%E2%80%90-Validation-and-release-process)
 
-## 2 - How to
+#### 2 - How to
 
 * [How to update tokens](https://github.com/Orange-OpenSource/ouds-ios/wiki/20-%E2%80%90-How-to-update-tokens)
 * [How to update components](https://github.com/Orange-OpenSource/ouds-ios/wiki/21-%E2%80%90-How-to-update-components)
 * [How to update modules](https://github.com/Orange-OpenSource/ouds-ios/wiki/22-%E2%80%90-How-to-update-modules)
 * [Figma troubleshooting](https://github.com/Orange-OpenSource/ouds-ios/wiki/23-%E2%80%90-Figma-troubleshooting)
 
-## 3 - Architectures
+#### 3 - Architectures
 
 * [About the architecture](https://github.com/Orange-OpenSource/ouds-ios/wiki/30-%E2%80%90-About-the-architecture)
 * [About the themes](https://github.com/Orange-OpenSource/ouds-ios/wiki/31-%E2%80%90-About-themes)
@@ -40,12 +40,12 @@ If you want the technical details about the Swift Package, feel free to [use the
 * [About the components](https://github.com/Orange-OpenSource/ouds-ios/wiki/33-%E2%80%90-About-the-components)
 * [About the tokens](https://github.com/Orange-OpenSource/ouds-ios/wiki/34-%E2%80%90-About-the-tokens)
 
-## 4 - Tests
+#### 4 - Tests
 
 * [About tests](https://github.com/Orange-OpenSource/ouds-ios/wiki/40-%E2%80%90-About-tests)
 * [Test the builds](https://github.com/Orange-OpenSource/ouds-ios/wiki/41-%E2%80%90-Test-the-builds)
 
-## 5 - Other technical topics
+#### 5 - Other technical topics
 
 * [About versions, releases and builds](https://github.com/Orange-OpenSource/ouds-ios/wiki/50-%E2%80%90-About-versions,-releases-and-builds)
 * [About continuous integration and delivery](https://github.com/Orange-OpenSource/ouds-ios/wiki/51-%E2%80%90-About-continuous-integration-and-delivery)
