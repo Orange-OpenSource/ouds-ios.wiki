@@ -1,10 +1,12 @@
 Until at least the version [v0.4.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.4.0) of the project, the tokens were added manually in the code base. It was time consuming but we managed until now to deal all the tokens, test the architecture and stress it, and implement unit tests.
 
-Since version after v0.4.1, we use an internal project, nicknamed "*tokenator*", absed on [style-dictionary](https://github.com/amzn/style-dictionary) which will parse the JSON files outputed by *Figma* to Swift source code.
+Since version after v0.4.1, we use an internal project, nicknamed "*tokenator*", based on [style-dictionary](https://github.com/amzn/style-dictionary) which will parse the JSON files outputed by *Figma* to Swift source code.
 
-If you want to submit new tokens, you must follow these steps. If you need to merge the updates of the *tokenator*, read the dedication section below.
+If you want to submit new tokens, you must follow these steps. If you need to merge the updates of the *tokenator*, read the dedicated section below.
 
 # Submit new tokens from scratch
+
+Before all, if you plan to add new tokens, contact the design team before so as to make them able to update their *Figma* kit then produce the evolutions in the JSON for the *tokenator*. Any improvement you bring without prior modifications by the design team can be lost in the next generation of tokens.
 
 ## Create an issue
 
@@ -48,7 +50,6 @@ In few words, semantic tokens are just object used in higher levels pointing to 
 ### Pull, compile, run, check
 
 First, pull the branch, compile the project and run the app. No warning must appear, all unit tests must pass.
-
 ### Maintain tests
 
 Then, check if tokens have been removed, renamed, updated or added.
@@ -56,6 +57,11 @@ Unit tests for removed tokens must be removed or updated.
 Unit tests for renamed tokens must be renamed.
 Unit tests of updated should still pass. If tests fail, check why and see with design team if this is expected or if tests must be updated.
 Add unit tests for added tokens.
+
+All UI tests must pass locally. If not, see with the design team why the tokens changed.
+All unit tests must pass lcoally. If raw tokens unit tests don't pass, check why, maybe there are descrepencies in values. If semantic tokens unit tests don't pass, it could mean there are issues in overridings or in protocols definitions. You will have to check why.
+
+The GitHub Action CI/CD can help you also for build, linter and tests things (but UI tests fail on the runners so run them locally, see [#305](https://github.com/Orange-OpenSource/ouds-ios/issues/305)).
 
 ### Maintain CHANGELOG
 
@@ -94,7 +100,8 @@ The 🤖 is just to have fancy Git history.
 
 ### Danger zone
 
-**Keep in mind there are limitations because of _Figma_ and some operations cannot be automated. For further details [go to this wiki section](https://github.com/Orange-OpenSource/ouds-ios/wiki/21-‐-Figma-troubleshooting)**
+**Keep in mind there are limitations because of _Figma_ and some operations cannot be automated. For further details [go to this wiki section](https://github.com/Orange-OpenSource/ouds-ios/wiki/21-‐-Figma-troubleshooting)**.
+_Multiple_ or _composite_ tokens may need to be updated manually.
 
 In addition, if semantic tokens have been added in generated files  the associated protocols must be updated.
 
