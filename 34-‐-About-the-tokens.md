@@ -11,7 +11,9 @@ A "component token" can be defined so as to be used in components and make the g
 A *semantic token* points to a raw token, and is used by components. A semantic token brings meanings, higher level notions. For example, a raw token can be a "red color", and a semantic token pointing to it can be a "danger information color".
 Semantic tokens are used by components tokens and shared definition of themes. They are splitted in kind of families, i.e. borders, dimensions, colors, spacings, elevations, sizings, opacities, grids and fonts. For some of theses tokens, like for borders, subfamilies can be defined likes width, radius and style. Finally, any of these raw tokens is associated to a raw value which will be - in the end - applied to SwiftUI views inside components. Type aliases will help to make a simple math between any semantic tokens and raw tokens.
 
+<a href="https://github.com/user-attachments/assets/2ee5b696-5943-4d57-b857-cee16fc8092c" title="Click to open the chart">
 <img width="2592" alt="OUDS - iOS - Chart - Semantic token classes diagram (v3)" src="https://github.com/user-attachments/assets/2ee5b696-5943-4d57-b857-cee16fc8092c" />
+</a>
 
 ## Raw tokens
 
@@ -19,8 +21,9 @@ A *raw token* contains a raw value, like a dimension, a color, a size. We use he
 
 To avoid to define data structures which can be heavy in the end like class or structs, only primitives types are used for raw tokens (thus indirectyl for higher level tokens like semantics and components ones). Use each time type aliases whill help develoeprs to find easily which type of tokens they want without using bigger objects.
 
+<a href="https://github.com/user-attachments/assets/4a817c94-c317-4d93-a4ed-8dd1c760f5b4" title="Click to open the chart">
 <img width="1728" alt="OUDS - iOS - Chart - Raw token classes diagram (v3)" src="https://github.com/user-attachments/assets/4a817c94-c317-4d93-a4ed-8dd1c760f5b4" />
-
+</a>
 
 ## Particular cases
 
