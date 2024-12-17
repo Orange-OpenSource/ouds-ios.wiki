@@ -1,6 +1,6 @@
 # What is OUDS?
 
-OUDS means "Orange Unified Design System". This is a new design system, again, but _unified_, trying to merge all requirements of Orange brands and affiliates so as to provide a unique design system, unified across all platforms and for all countries, companies, users and apps. Guidelines for TV, Android, iOS and web environments will be merged in a "cohesive" approach, and any Orange-related softwares including brand apps like Parnasse and Sosh, *Orange Innovation Cup* apps and Orange countries and affiliates app will use this project in the future. The proejct is open source and topics like accessibility and ecodesign are also managed.
+OUDS means "Orange Unified Design System". This is a new design system, again, but _unified_, trying to merge all requirements of Orange brands and affiliates so as to provide a unique design system, unified across all platforms and for all countries, companies, users and apps. Guidelines for TV, Android, iOS and web environments will be merged in a "cohesive" approach, and any Orange-related softwares including brand apps like Parnasse and Sosh, *Orange Innovation Cup* apps and Orange countries and affiliates apps will have to use this project in the future. The project is open source and topics like accessibility and ecodesign are also managed. Some assets related to brand, like for Sosh or Parnasse are not planned ot be released in open source mode and will be defined in internal repositories.
 
 # For which platform OUDS is available?
 
@@ -22,11 +22,12 @@ No components have been implemented yet, but we hope to have some of them at for
 
 # What are the design system specifications?
 
-All specifications are defined in *Figma*, used by the design team, even if we struggle to have well defined issues on GitHub for transparency and comfort of use. Do not expect to have muchd etails here, sadly.
+All specifications are defined in *Figma*, used by the design team, even if we struggle to have well defined issues on GitHub for transparency and comfort of use. Do not expect to have much details here, sadly.
+You can find plenty of details in the official website at [unified-design-system.orange.com](https://unified-design-system.orange.com).
 
 # Why OUDS is under MIT license?
 
-To allow *Orange* subcontractors and affiliates, and also countries instances in fact, to use the OUDS products, it was necessary to provide the soruce code under an open source licence. *MIT* was enough permissive and understandable, so has been used. For legal reasons, it was not possible to keep internally the source code and give it to affiliates and subcontractors for free.
+To allow *Orange* subcontractors and affiliates, and also countries instances in fact, to use the OUDS products, it was necessary to provide the source code under an open source licence to avoid recharging or billing troubles within distinct juridical entities. *MIT* was enough permissive and understandable, so has been used. For legal reasons, it was not possible to keep internally the source code and give it to affiliates and subcontractors for free.
 For the same reasons, no *inner source* license was applied, nor *common source* process.
 
 # OUDS is not ODS?
@@ -42,7 +43,7 @@ You can find *tokenator* contributions [by filtering the Git history](https://gi
 
 # How many tokens OUDS iOS provides?
 
-With in coming version [0.8.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.8.0), we will provide 1,427 tokens:
+With version [0.8.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.8.0), we will provide 1,400 tokens:
 - 429 core raw tokens
 - 22 Orange brand raw tokens
 - 976 core semantic tokens
@@ -52,7 +53,7 @@ In few words, here are the outputs:
 ```text
 Core raw tokens:
 	 ElevationRawTokens+Values.swift: 16
-	 FontRawTokens+Values.swift: 69
+	 FontRawTokens+Values.swift: 61
 	 ColorRawTokens+Values.swift: 170
 	 OpacityRawTokens+Values.swift: 25
 	 FontRawTokens+Composites.swift: 21
@@ -60,7 +61,7 @@ Core raw tokens:
 	 GridRawTokens+Values.swift: 30
 	 ElevationRawTokens+Composites.swift: 37
 	 BorderRawTokens+Values.swift: 25
-Core raw tokens --> 429
+Core raw tokens --> 421
 
 Orange raw tokens:
 	 OrangeBrandColorRawTokens+Values.swift: 20
@@ -72,20 +73,20 @@ Core semantic tokens:
 	BorderSemanticTokens.swift: 15
 	SpaceMultipleSemanticTokens.swift: 13
 	SizeSemanticTokens.swift: 83
-	ElevationCompositeSemanticTokens.swift: 8
+	ElevationCompositeSemanticTokens.swift: 11
 	OpacitySemanticTokens.swift: 6
-	ColorMultipleSemanticTokens.swift: 167
-	ColorSemanticTokens.swift: 328
-	FontMultipleSemanticTokens.swift: 51
-	FontCompositeSemanticTokens.swift: 23
+	ColorMultipleSemanticTokens.swift: 174
+	ColorSemanticTokens.swift: 342
+	FontMultipleSemanticTokens.swift: 33
+	FontCompositeSemanticTokens.swift: 24
 	ElevationSemanticTokens.swift: 34
 	SpaceSemanticTokens.swift: 80
 	SizeMultipleSemanticTokens.swift: 34
-	FontSemanticTokens.swift: 111
+	FontSemanticTokens.swift: 85
 	ElevationMultipleSemanticTokens.swift: 11
-Core semantic tokens --> 976
+Core semantic tokens --> 957
 
-Total number of tokens --> 1427
+Total number of tokens --> 1400
 ```
 
 And the Python code:
