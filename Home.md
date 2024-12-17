@@ -2,7 +2,7 @@
 
 You will find here some informations related to this GitHub project which do not have any suitable place in *DEVELOP*, *CONTRIBUTING* or *README* files. This documentation is more for the development team or any contributor looking for more details. Charts, scripts and other heavy content can be stored here. 
 
-By working on OUDS iOS you agree this process, principles and ways to work.
+**By working on, with or for, OUDS iOS you agree this process, principles and ways to work.**
 
 # Common files references
 
