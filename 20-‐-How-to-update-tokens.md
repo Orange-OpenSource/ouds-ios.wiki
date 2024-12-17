@@ -50,6 +50,7 @@ In few words, semantic tokens are just object used in higher levels pointing to 
 ### Pull, compile, run, check
 
 First, pull the branch, compile the project and run the app. No warning must appear, all unit tests must pass.
+
 ### Maintain tests
 
 Then, check if tokens have been removed, renamed, updated or added.
@@ -76,6 +77,7 @@ For each line of the CHANGELOG dedicated to this udpate, refer the *tokenator* t
 ### Maintain documentation
 
 Check if the source code documentation needs to be updated: do not refer to removed tokens, update names of renamed ones.
+Update DocC catalogs, Swift doc, README, etc.
 
 ### Build alpha version or check locally
 
