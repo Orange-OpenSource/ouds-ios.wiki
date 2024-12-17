@@ -3,6 +3,10 @@
 The OUDS iOS library provides a library as a *Swift Package* so as to let users (i.e. developers) to integrate the library inside Xcode.
 It is not planned (yet) to expose the library as *XCFramework* or *Pod*.
 
+The architecture of the proejct with the themes definition can be explained as bellow.
+
+<img width="2016" alt="OUDS - iOS - Chart - General (v3)" src="https://github.com/user-attachments/assets/3ac4ffca-5abf-4ddd-8285-4deb88d52067" />
+
 This package contains several modules with their own responsabilities and hierarchy.
 
 <img width="1170" alt="OUDS - iOS - Chart - Package diagram (v3)" src="https://github.com/user-attachments/assets/c28b379f-ca1b-4d72-9b09-23f503f6987a" />
