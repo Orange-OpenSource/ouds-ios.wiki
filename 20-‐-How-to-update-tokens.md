@@ -102,7 +102,7 @@ The 🤖 is just to have fancy Git history.
 
 ### Danger zone
 
-**Keep in mind there are limitations because of _Figma_ and some operations cannot be automated. For further details [go to this wiki section](https://github.com/Orange-OpenSource/ouds-ios/wiki/21-‐-Figma-troubleshooting)**.
+**Keep in mind there are limitations because of _Figma_ and some operations cannot be automated. For further details [go to this wiki section](https://github.com/Orange-OpenSource/ouds-ios/wiki/23-%E2%80%90-Figma-troubleshooting)**.
 _Multiple_ or _composite_ tokens may need to be updated manually.
 
 In addition, if semantic tokens have been added in generated files  the associated protocols must be updated.
