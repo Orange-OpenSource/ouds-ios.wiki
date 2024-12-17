@@ -1,6 +1,6 @@
 # What is OUDS?
 
-OUDS means "Orange Unified Design System". This is a new design system, again, but _unified_, trying to merge all requirements of Orange brands and affiliates so as to provide a unique design system, unified across all platforms and for all countries, companies, users and apps.
+OUDS means "Orange Unified Design System". This is a new design system, again, but _unified_, trying to merge all requirements of Orange brands and affiliates so as to provide a unique design system, unified across all platforms and for all countries, companies, users and apps. Guidelines for TV, Android, iOS and web environments will be merged in a "cohesive" approach, and any Orange-related softwares including brand apps like Parnasse and Sosh, *Orange Innovation Cup* apps and Orange countries and affiliates app will use this project in the future. The proejct is open source and topics like accessibility and ecodesign are also managed.
 
 # For which platform OUDS is available?
 
