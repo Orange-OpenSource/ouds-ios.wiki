@@ -4,7 +4,7 @@ Tokens can be seen as atomic elements (but not with the same definition as in at
 
 ## Component tokens
 
-A "component token" can be defined so as to be used in components and make the glue with semantic tokens. They must be overridable by themes. For example, a component token "button background" can point to a "danger information color" semantic token, pointing finaly to a "red color" raw tokens with a "FF0000" String raw value.
+A "component token" can be defined so as to be used in components and make the glue with semantic tokens. They must be overridable by themes. For example, a component token "button background" can point to a "danger information color" semantic token, pointing finaly to a "red color" raw tokens with a "#FF0000FF" String raw value.
 
 ## Semantic tokens
 
@@ -19,7 +19,7 @@ Semantic tokens are used by components tokens and shared definition of themes. T
 
 A *raw token* contains a raw value, like a dimension, a color, a size. We use here the smallest primitive type possible for several reasons. First, they will have a lower memory fingerprint (much better to save hunderds of hexadecimal strings compared to SwiftUI Color obbjects). In addition, because we splitted tokens in protocols / enums, and make implemention in extensions, and allow overriding, we are constrained to use @objc runtime which force us to use Objective-C compatible types. Having less code, not complex, will help the tokenator (the tool generated Swift source code from Figma JSON) to provide Swift sources in the near future.
 
-To avoid to define data structures which can be heavy in the end like class or structs, only primitives types are used for raw tokens (thus indirectyl for higher level tokens like semantics and components ones). Use each time type aliases whill help develoeprs to find easily which type of tokens they want without using bigger objects.
+To avoid to define data structures which can be heavy in the end like class or structs, only primitives types are used for raw tokens (thus indirectly for higher level tokens like semantics and components ones). Use each time type aliases will help developers to find easily which type of tokens they want without using bigger objects.
 
 <a href="https://github.com/user-attachments/assets/4a817c94-c317-4d93-a4ed-8dd1c760f5b4" title="Click to open the chart">
 <img width="1728" alt="OUDS - iOS - Chart - Raw token classes diagram (v3)" src="https://github.com/user-attachments/assets/4a817c94-c317-4d93-a4ed-8dd1c760f5b4" />
@@ -40,15 +40,17 @@ Even if Figma is not abale to ma,age composite tokens and mutiple tokens, the de
 We choose to expose these particular tokens wrapped in `Multiple*` object. Thus, in the component, module or themes levels, users will only manage one variable containing the values for the specific cases. It will prevent users to use bad tokens because too many of them are provided. It will be also easier to test the combinations (i.e. ensure for `InverseTheme` the colors remain the same for light and dark scheme) and ensure the values are the expected ones.
 
 Today we have tokens depending to size class:
+- `MultipleSpaceSemanticTokens`
+- `MultipleSizeSemanticTokens`
+- `MultipleFontLetterSpacingSemanticTokens`
+- `MultipleFontSizeSemanticTokens`
+- `MultipleFontLineHeightSemanticTokens`
+- `MultipleFontCompositeRawTokens`
 - `MultipleSpaceTokens`
-- `MultipleFontLetterSpacingTokens`
-- `MultipleFontSizeTokens`
-- `MultipleSpaceTokens`
-- `MultipleFontTokens`
 
 We have also tokens depending to color schemes:
-- `MultipleColorTokens`
-- `MultipleElevationTokens` (because of box shadow)
+- `MultipleColorSemanticTokens`
+- `MultipleElevationSmenaticTokens` (because of box shadow)
 
 #### Some examples
 
@@ -140,12 +142,19 @@ In addition, all *font semantic tokens* not using composite raw tokens are decla
 Semantic tokens below are provided [by the library](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/):
 - borders ([`BorderSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/bordersemantictokens))
 - colors ([`ColorSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorsemantictokens))
-- elevation, composite ([`ElevationCompositeSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationcompositesemantictokens)) and not composite ([`ElevationSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationsemantictokens))
+- colors multiple ([`ColorMultipleSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormultiplesemantictokens/))
+- elevation ([`ElevationSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationsemantictokens))
+- elevation composite ([`ElevationCompositeSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationcompositesemantictokens))
+- elevation multiple ([`ElevationMultipleSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationmultiplesemantictokens))
 - grid ([`GridSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/gridsemantictokens))
 - opacity ([`OpacitySemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/opacitysemantictokens))
 - size ([`SizeSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/sizesemantictokens))
+- multiple size ([`SizeMultipleSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/sizemultiplesemantictokens))
 - space ([`SpaceSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacesemantictokens))
-- font, composite ([`FontCompositeSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontcompositesemantictokens)) and not composite ([`FontSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontsemantictokens))
+- space multiple ([`SpaceMultipleSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacemultiplesemantictokens))
+- font ([`FontSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontsemantictokens))
+- font composite ([`FontCompositeSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontcompositesemantictokens)) 
+- font multiple ([`FontMultipleSemanticTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontmultiplesemantictokens)) 
 
 ## Raw tokens
 
