@@ -38,7 +38,7 @@ You should prefer *refactor* keyword if component is refactored, or *feat* if ne
 
 For example, for an update of component "OUDSButton" with internal changes, for issue number "abc" and pull request number "def":
 ```text
-refactor: improve `OUDSButton` (#abc) (#def)
+refactor: improve `OUDSButton` component (#abc) (#def)
 
 Add details on the commit body about the changes
 ```
@@ -46,7 +46,7 @@ Add details on the commit body about the changes
 But if you break public API of the components:
 
 ```text
-refactor!: improve `OUDSButton` (#abc) (#def)
+refactor!: improve `OUDSButton` component (#abc) (#def)
 
 Add details in the commit body about non-breaking changes
 
@@ -56,7 +56,7 @@ BREAKING CHANGE: Add details in commit body about the breaking changes
 And if the component is new:
 
 ```text
-feat: add `OUDSButton` (#abc) (#def)
+feat: add `OUDSButton` component (#abc) (#def)
 
 Add details in the commit body about changes
 ```
