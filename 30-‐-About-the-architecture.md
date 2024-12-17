@@ -5,6 +5,8 @@ It is not planned (yet) to expose the library as *XCFramework* or *Pod*.
 
 This package contains several modules with their own responsabilities and hierarchy.
 
+<img width="1170" alt="OUDS - iOS - Chart - Package diagram (v3)" src="https://github.com/user-attachments/assets/c28b379f-ca1b-4d72-9b09-23f503f6987a" />
+
 ## OUDS
 
 The OUDS library contains high level utilities and objects.
