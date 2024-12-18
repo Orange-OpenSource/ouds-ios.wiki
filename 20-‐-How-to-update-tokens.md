@@ -98,6 +98,14 @@ For example, for the case where tokens have been renamed or removed, breaking pu
 refactor(🤖)!: update `OpacityRawTokens` (tokenator generation 20241021134644) (#225)
 ```
 
+If you know what is the design kit revision, add it in the commit body, like:
+
+```text
+chore(🤖): update `OpacityRawTokens` (tokenator generation 20241021134644) (#225)
+
+Design kit token library V.24.12.18
+``` 
+
 The 🤖 is just to have fancy Git history.
 
 ### Danger zone
