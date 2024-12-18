@@ -9,8 +9,8 @@ The object oriented paradigm implementation in Swift is a bit different that the
 
 Themes must be able to override semantic tokens and components tokens, and use their own raw tokens without sharing them to other themes. The existing raw tokens, shared between all themes, are not overridable because their definitions are frozen.
 
-<a href="https://github.com/user-attachments/assets/7c53c3af-30fd-4445-a5e3-b48db79a6bd5" title="Click to open the chart">
-<img width="2340" alt="OUDS - iOS - Chart - Themes classes diagram (v5)" src="https://github.com/user-attachments/assets/7c53c3af-30fd-4445-a5e3-b48db79a6bd5" />
+<a href="https://github.com/user-attachments/assets/7b833658-e7eb-40cd-935e-97c64c3cd8ec" title="Click to open the chart">
+<img width="1836" alt="OUDS - iOS - Chart - Themes classes diagram (v6)" src="https://github.com/user-attachments/assets/7b833658-e7eb-40cd-935e-97c64c3cd8ec" />
 </a>
 
 # Available themes
