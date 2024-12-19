@@ -21,10 +21,14 @@ In that board, you will find several columns:
 - **In Review** for issues for which impllementations has been made, reviewed, can be merged but need validation of product owner, accessibility referent and design team
 - **Done** for any done and merge issues
 
+### Definition of ready
+
 We can define the *definition of ready* for issues as the following set of conditions:
 - design for the demo app updated
 - components, semantic, raw tokens available
 - design of the component / module / feature ready
+
+### Definition of done
 
 We can define the *definition of done* for issues as the following set of conditions:
 - demo app has been updated
