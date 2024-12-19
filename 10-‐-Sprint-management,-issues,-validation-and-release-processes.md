@@ -44,7 +44,7 @@ We can define the *definition of done* for issues as the following set of condit
 
 This *definition of done* then relies strongly on alpha builds, and is also recalled in our [pull request template](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/pull_request_template.md)
 
-# Use of issues
+### Use of issues labels
 
 Issues must appear somewhere [in the board](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
 Labels must be used to bring clarity, here are some you should use:
