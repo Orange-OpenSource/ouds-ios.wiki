@@ -1,8 +1,18 @@
 # Working with sprints and board
 
-We work with sprints of 3 weeks, which means we plan to make a new release each 3 weeks, in a kind of *Kanban* mode.
-A [GitHub project](https://github.com/orgs/Orange-OpenSource/projects/40) exists at the organization level with also a focus on [the iOS project](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
+## Sprints
 
+We work with sprints of 3 weeks, which means we plan to make a new release each 3 weeks, in a kind of *Kanban* mode.
+Each end of sprint implies internal meetings as *sprint demo*, *sprint review* / retro* and *sprint grooming*.
+Things shown at *sprint demo* should be done things or almost done, but it is possible to show some work in progress.
+
+## Releases
+
+This is the duty of the development team to define the versions of the releases (using [semantic versioning](https://semver.org/) and to say wether or not something can be shipped or not. We try until now to ship new release each end of sprint (i.e. 3 weeks).
+
+## Issues and board
+
+A [GitHub project](https://github.com/orgs/Orange-OpenSource/projects/40) exists at the organization level with also a focus on [the iOS project](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
 In that board, you will find several columns:
 - **No status** for issues without statuses, we did not check them yet
 - **Triage** for issues to process in the future
@@ -11,10 +21,24 @@ In that board, you will find several columns:
 - **In Review** for issues for which impllementations has been made, reviewed, can be merged but need validation of product owner, accessibility referent and design team
 - **Done** for any done and merge issues
 
-This is the duty of the development team to define the versions of the releases (using [semantic versioning](https://semver.org/) and to say wether or not something can be shipped or not. We try until now to ship new release each end of sprint (i.e. 3 weeks).
+We can define the *definition of ready* for issues as the following set of conditions:
+- design for the demo app updated
+- components, semantic, raw tokens available
+- design of the component / module / feature ready
 
-Each end of sprint implies internal meetings as *sprint demo*, *sprint review* / retro* and *sprint grooming*.
-Things shown at *sprint demo* should be done things or almost done, but it is possible to show some work in progress.
+We can define the *definition of done* for issues as the following set of conditions:
+- demo app has been updated
+- tokens (components, semantics, raws) updated
+- component / feature / module implemented
+- unit tests implemented
+- UI tests implemented
+- documentation updated (both Swift doc and DocC catalog)
+- design team reviewed the evolution
+- a11y expert reviewed the evolution
+- PO reviewed the evolution
+- Q/A team tested the evolution
+
+This *definition of done* then relies strongly on alpha builds, and is also recalled in our [pull request template](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/pull_request_template.md)
 
 # Use of issues
 
@@ -36,7 +60,6 @@ Labels must be used to bring clarity, here are some you should use:
 - [⚛ component](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%9A%9B%EF%B8%8F%20component) for issues related to components
 - [🎇 module](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%8E%87%20module) for issues related to modules
 - [📘 library](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%98%20library) for issues related to the Swift Package library and not the demo app
-
 - [📖 documentation](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%96%20documentation) for issues related to documentation
 
 # Use of pull requests
