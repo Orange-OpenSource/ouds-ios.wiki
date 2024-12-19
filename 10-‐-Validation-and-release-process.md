@@ -1,6 +1,6 @@
 # Working with sprints and board
 
-We work with sprints of 3 weeks, which means we plan to make a new release each 3 weeks.
+We work with sprints of 3 weeks, which means we plan to make a new release each 3 weeks, in a kind of *Kanban* mode.
 A [GitHub project](https://github.com/orgs/Orange-OpenSource/projects/40) exists at the organization level with also a focus on [the iOS project](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
 
 In that board, you will find several columns:
@@ -8,10 +8,13 @@ In that board, you will find several columns:
 - **Triage** for issues to process in the future
 - **Todo** for issues to process in the current sprint
 - **In Progress** for issues the development team is working on
-- **In Review** for issues for which impllementations has been made, reviewed, can be merged bu need validation of product owner, accessibility referent and design team
+- **In Review** for issues for which impllementations has been made, reviewed, can be merged but need validation of product owner, accessibility referent and design team
 - **Done** for any done and merge issues
 
-This is the duty of the development team to define the versions of the releases (using semantic versioning) and to say wether or not something can be shipped or not. We try until now to ship new release each end of sprint (i.e. 3 weeks).
+This is the duty of the development team to define the versions of the releases (using [semantic versioning](https://semver.org/) and to say wether or not something can be shipped or not. We try until now to ship new release each end of sprint (i.e. 3 weeks).
+
+Each end of sprint implies internal meetings as *sprint demo*, *sprint review* / retro* and *sprint grooming*.
+Things shown at *sprint demo* should be done things or almost done, but it is possible to show some work in progress.
 
 # Use of issues
 
