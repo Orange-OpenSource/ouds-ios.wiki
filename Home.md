@@ -23,7 +23,7 @@ If you want the technical details about the Swift Package, feel free to [use the
 
 #### 1 - Sprints 🏃
 
-* [Validation and release process](https://github.com/Orange-OpenSource/ouds-ios/wiki/10-%E2%80%90-Validation-and-release-process)
+* [Sprint management, issues, validation and release processes](https://github.com/Orange-OpenSource/ouds-ios/wiki/10-%E2%80%90-Sprint-management,-issues,-validation-and-release-processes)
 
 #### 2 - How to 🧑‍🏫
 
