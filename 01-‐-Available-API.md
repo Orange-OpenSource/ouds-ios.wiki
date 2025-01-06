@@ -1,6 +1,8 @@
 Find below curated lists of tokens, components, modules and themes and OUDS API version providing them.
 
-# Raw tokens
+# Tokens
+
+## Raw tokens
 
 <!-- < 0.8.0 = Exists before version 0.8.0 but not looked for the exact version -->
 
@@ -14,7 +16,7 @@ Find below curated lists of tokens, components, modules and themes and OUDS API 
 | Grid Raw Tokens       |   < 0.8.0   |                  |               |
 | Opacity Raw Tokens    |   < 0.8.0   |                  |               |
 
-# Semantic tokens
+## Semantic tokens
 
 <!-- < 0.8.0 = Exists before version 0.8.0 but not looked for the exact version -->
 
@@ -36,7 +38,7 @@ Find below curated lists of tokens, components, modules and themes and OUDS API 
 | Space Multiple Semantic Tokens       |   < 0.8.0   |                  |               |
 | Space Semantic Tokens                |   < 0.8.0   |                  |               |
 
-# Components tokens
+## Components tokens
 
 No components tokens yet.
 
