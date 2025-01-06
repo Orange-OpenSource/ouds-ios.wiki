@@ -3,7 +3,7 @@
 ## Sprints
 
 We work with sprints of 3 weeks, which means we plan to make a new release each 3 weeks, in a kind of *Kanban* mode.
-Each end of sprint implies internal meetings as *sprint demo*, *sprint review* / retro* and *sprint grooming*.
+Each end of sprint implies internal meetings as *sprint demo*, *sprint review / retro* and *sprint grooming*.
 Things shown at *sprint demo* should be done things or almost done, but it is possible to show some work in progress.
 
 ## Releases
