@@ -34,15 +34,6 @@ All `FontCompositeRawToken` are defined in `FontRawTokens` *enum* file but seper
 
 Thus, the iOS develoment team keeps updated these tokens, and the *tokenator* can bring updates for any values to use to define theme.
 
-# Non isolation between tokens
-
-One of the main hot point in OUDS is to define *themes*, i.e. a set of combinations of values for tokens (which can be raw or semantic). All themes must be able to provide a bug bucket of tokens which can be overriden by subthemes. However, some themes can be strongly associated to brands and their assets (like colors) must be isolated.
-Thus, in our OUDS iOS architecture, we have to provide notions for themes and tokens, but keep separated for example some colors strongly related to Orange brand.
-
-However, in *Figma*, even if major part of color semantic tokens are defined using "shared" colors (i.e. like those defined in [`ColorRawTokens`](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/colorrawtokens), some of them points to Orange brand colors (i.e. like those defined in [`ColorOrangeBrandRawToken`](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/colororangebrandrawtoken). The *tokenator* is not able to pick in a suitable way these values, thus will generate not compilable code.
-The workaround we use in iOS side is to use `fatalError("🤖 Raw token unavailable for ...!")` in the "abstract" theme level then override the variable in the "top level theme" `OrangeTheme` which can access to the needed values.
-In few words, we keep isolated in modules the `OUDSTheme` and the `OrangeTheme`, but some raw tokens are not isolated in *Figma*.
-
 # What is generated or not
 
 ## Not generated files
