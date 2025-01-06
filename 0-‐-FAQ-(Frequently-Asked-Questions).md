@@ -16,9 +16,13 @@ Some work was done on *Flutter*, but this environment has been deprecated and th
 
 The [*Orange theme*](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) is provided, as the default theme. There is also an [*inverse theme*](https://ios.unified-design-system.orange.com/documentation/oudsthemesinverse/) for particular use cases. Brands themes like *Sosh* are not managed yet, but are planned to be, and will be defined in our internal repository so as to not allow users to subclass it and use it except if allowed.
 
+You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
+
 # Which components are provided?
 
-No components have been implemented yet, but we hope to have some of them at for the end of the year (buttons, text inputs).
+No components have been implemented yet.
+
+You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
 
 # What are the design system specifications?
 
