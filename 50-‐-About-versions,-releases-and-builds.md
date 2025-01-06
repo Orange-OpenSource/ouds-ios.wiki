@@ -30,7 +30,7 @@ The builds are available through TestFlight and are considered as beta builds. S
 
 ```text
 For example a commit of hash 1ebf090fd64fc02e0a11c59296e3c32749e1351e
- will have two snpashot tags: ci/1ebf090 and Test_Flight/1ebf090, 
+will have two snapshot tags: ci/1ebf090 and Test_Flight/1ebf090, 
 and will be used for a beta release during a nightly build
 ```
 
