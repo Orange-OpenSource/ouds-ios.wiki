@@ -35,7 +35,7 @@ If you want the technical details about the Swift Package, feel free to [use the
 #### 3 - Architectures 🧱
 
 * [About the architecture](https://github.com/Orange-OpenSource/ouds-ios/wiki/30-%E2%80%90-About-the-architecture)
-* [About the themes](https://github.com/Orange-OpenSource/ouds-ios/wiki/31-%E2%80%90-About-themes)
+* [About the themes](https://github.com/Orange-OpenSource/ouds-ios/wiki/31-%E2%80%90-About-the-themes)
 * [About the modules](https://github.com/Orange-OpenSource/ouds-ios/wiki/32-%E2%80%90-About-the-modules)
 * [About the components](https://github.com/Orange-OpenSource/ouds-ios/wiki/33-%E2%80%90-About-the-components)
 * [About the tokens](https://github.com/Orange-OpenSource/ouds-ios/wiki/34-%E2%80%90-About-the-tokens)
