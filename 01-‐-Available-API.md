@@ -7,7 +7,7 @@ Find below curated lists of tokens, components, modules and themes and OUDS API 
 <!-- < 0.8.0 = Exists before version 0.8.0 but not looked for the exact version -->
 
 | Name                  | Added since | Last update on | Deprecated since | Removed since |
-|-----------------------|-------------|------------------|---------------|
+|-----------------------|-------------|----------------|------------------|---------------|
 | [Border Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/borderrawtokens)     |   < 0.8.0   |                  |               |               |
 | [Color Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/colorrawtokens)      |   < 0.8.0   |                  |               |               |
 | [Dimension Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/dimensionrawtokens)  |   < 0.8.0   |                  |               |               |
@@ -21,7 +21,7 @@ Find below curated lists of tokens, components, modules and themes and OUDS API 
 <!-- < 0.8.0 = Exists before version 0.8.0 but not looked for the exact version -->
 
 | Name                                 | Added since | Last update on | Deprecated since | Removed since |
-|--------------------------------------|-------------|------------------|---------------|
+|--------------------------------------|-------------|----------------|------------------|---------------|
 | [Border Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/bordersemantictokens)               |   < 0.8.0   |                  |               |               |
 | [Color Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorsemantictokens)                |   < 0.8.0   |                  |               |               |
 | [Color Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormultiplesemantictokens)       |   < 0.8.0   |                  |               |               |
