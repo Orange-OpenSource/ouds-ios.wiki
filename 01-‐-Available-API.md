@@ -1,6 +1,6 @@
 Find below curated lists of tokens, components, modules and themes and OUDS API version providing them.
 
-# Tokens
+# 📀 Tokens
 
 ## Raw tokens
 
@@ -42,15 +42,15 @@ Find below curated lists of tokens, components, modules and themes and OUDS API 
 
 No components tokens yet.
 
-# Components
+# ⚛️ Components
 
 No component yet.
 
-# Modules
+# 🎇 Modules
 
 No module yet.
 
-# Themes
+# 🎨 Themes
 
 <!-- < 0.8.0 = Exists before version 0.8.0 but not looked for the exact version -->
 
