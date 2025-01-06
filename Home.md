@@ -17,7 +17,7 @@ If you want the technical details about the Swift Package, feel free to [use the
 
 # Wiki sections
 
-#### 0 - Questions ❓
+#### 0 - FAQ ❓ and API 🆕
 
 * [Frequently Asked Question](https://github.com/Orange-OpenSource/ouds-ios/wiki/0-%E2%80%90-FAQ-(Frequently-Asked-Questions))
 * [Availability of API](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API)
