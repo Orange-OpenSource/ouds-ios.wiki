@@ -41,6 +41,32 @@ ODS means "Orange Design System". It was an attempt to define whole new design s
 The tool provides modifications using pull requests and a [dedicated GitHub account](https://github.com/boosted-bot).
 You can find *tokenator* contributions [by filtering the Git history](https://github.com/Orange-OpenSource/ouds-ios/commits/develop/?author=boosted-bot).
 
+# How are integrated tokenator, ZeroHeight and Figma?
+
+Here is a simple chart explaining how things are defined in *Figma* side so as to be in the end integrated in the Swift codebase.
+
+```mermaid
+flowchart TD
+%% Nodes
+    A("Tokens and components are defined in Figma")
+    B("ZeroHeight exposes the implementation through JSON")
+    C("Tokenator (based on style-dictionary) converts JSON to Swift code")
+    D("Swift code is publicly submitted on GitHub with pull requests")
+
+%% Edge connections between nodes
+    A --> B --> C --> D
+
+%% Individual node styling.
+    %% Purple
+    style A color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+    %% Blue
+    style B color:#FFFFFF, stroke:#2962FF, fill:#2962FF
+    %% Green
+    style C color:#FFFFFF, stroke:#00C853, fill:#00C853
+    %% Red
+    style D color:#FFFFFF, stroke:#FF1600, fill:#FF1600
+```
+
 # How many tokens OUDS iOS provides?
 
 With version [0.8.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.8.0), we will provide 1,400 tokens:
