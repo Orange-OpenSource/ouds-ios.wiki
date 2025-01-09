@@ -139,6 +139,11 @@ In addition, all *font semantic tokens* not using composite raw tokens are decla
 
 You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
 
+## Component tokens
+
+Component tokens are provided [by the library](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/).
+They are related to components and are not list here for clarity reasons because will be numerous.
+
 ## Semantic tokens
 
 Semantic tokens below are provided [by the library](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/):
