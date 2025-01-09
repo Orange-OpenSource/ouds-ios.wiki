@@ -73,12 +73,13 @@ flowchart TD
 
 # How many tokens OUDS iOS provides?
 
-With version [0.8.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.8.0), we will provide 1,400 tokens:
-- 429 core raw tokens
+With version [0.9.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.9.0), we will provide 1,520 tokens:
+- 421 core raw tokens
 - 22 Orange brand raw tokens
-- 976 core semantic tokens
+- 965 core semantic tokens
+- 112 core component tokens
 
-Yo can find below a Python script to compute the number of tokens.
+ouo can find below a Python script to compute the number of tokens.
 In few words, here are the outputs:
 ```text
 Core raw tokens:
@@ -94,6 +95,22 @@ Core raw tokens:
 Core raw tokens --> 421
 
 Orange raw tokens:
+	 OrangeTheme+ElevationSemanticTokens.swift: 0
+	 OrangeTheme+SizeSemanticTokens.swift: 0
+	 OrangeTheme+ElevationMultipleSemanticTokens.swift: 0
+	 OrangeTheme+FontCompositeSemanticTokens.swift: 0
+	 OrangeTheme+GridSemanticTokens.swift: 0
+	 OrangeTheme+OpacitySemanticTokens.swift: 0
+	 OrangeTheme+ColorMultipleSemanticTokens.swift: 0
+	 OrangeTheme+FontMultipleSemanticTokens.swift: 0
+	 OrangeTheme+SpaceMultipleSemanticTokens.swift: 0
+	 OrangeTheme+SizeMultipleSemanticTokens.swift: 0
+	 OrangeTheme+FontSemanticTokens.swift: 0
+	 OrangeTheme+SpaceSemanticTokens.swift: 0
+	 OrangeTheme+ElevationCompositeSemanticTokens.swift: 0
+	 OrangeTheme+BorderSemanticTokens.swift: 0
+	 OrangeTheme+ColorSemanticTokens.swift: 0
+	 OrangeTheme+ButtonComponentTokens.swift: 0
 	 OrangeBrandColorRawTokens+Values.swift: 20
 	 OrangeBrandFontRawTokens+Values.swift: 2
 Orange raw tokens --> 22
@@ -102,11 +119,11 @@ Core semantic tokens:
 	GridSemanticTokens.swift: 12
 	BorderSemanticTokens.swift: 15
 	SpaceMultipleSemanticTokens.swift: 13
-	SizeSemanticTokens.swift: 83
+	SizeSemanticTokens.swift: 85
 	ElevationCompositeSemanticTokens.swift: 11
 	OpacitySemanticTokens.swift: 6
-	ColorMultipleSemanticTokens.swift: 174
-	ColorSemanticTokens.swift: 342
+	ColorMultipleSemanticTokens.swift: 176
+	ColorSemanticTokens.swift: 346
 	FontMultipleSemanticTokens.swift: 33
 	FontCompositeSemanticTokens.swift: 24
 	ElevationSemanticTokens.swift: 34
@@ -114,9 +131,13 @@ Core semantic tokens:
 	SizeMultipleSemanticTokens.swift: 34
 	FontSemanticTokens.swift: 85
 	ElevationMultipleSemanticTokens.swift: 11
-Core semantic tokens --> 957
+Core semantic tokens --> 965
 
-Total number of tokens --> 1400
+Core component tokens:
+	ButtonsComponentTokens.swift: 112
+Core component tokens --> 112
+
+Total number of tokens --> 1520
 ```
 
 And the Python code:
@@ -203,6 +224,15 @@ if __name__ == "__main__":
         print(f"\t{file}: {counts}")
         accumulator += counts
     print(f"Core semantic tokens --> {accumulator}")
+    global_accumulator += accumulator
+
+    print("\nCore component tokens:")
+    occurrences = count_patterns_in_directory(project_root + "Tokens/ComponentTOkens/Sources/Values", "var")
+    accumulator = 0
+    for file, counts in occurrences.items():
+        print(f"\t{file}: {counts}")
+        accumulator += counts
+    print(f"Core component tokens --> {accumulator}")
     global_accumulator += accumulator
 
     print(f"\nTotal number of tokens --> {global_accumulator}")
