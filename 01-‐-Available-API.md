@@ -40,7 +40,9 @@ Find below curated lists of tokens, components, modules and themes and OUDS API 
 
 ## Components tokens
 
-No components tokens yet.
+| Name                  | Added since | Last update on | Deprecated since | Removed since |
+|-----------------------|-------------|----------------|------------------|---------------|
+| [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |   < 0.9.0   |                  |               |               |
 
 # ⚛️ Components
 
