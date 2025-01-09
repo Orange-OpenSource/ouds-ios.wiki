@@ -37,13 +37,25 @@ In few words, raw tokens are just universes of raw values.
 ### For semantic tokens
 
 You will find several types of files for semantic tokens you should update:
-* First, the "values files": it contains semantic tokens declarations and definitions as protocols
+* First, the "values files": it contains semantic tokens declarations as protocols
 * Then, the "type aliases" files: they contain type aliases so as to keep consistancy between the design system / Figma grammar and the library
 * And also the "multiple files": they contain definitions of objects wich have pair of semantic tokens (for light and dark color schemes, or compact and regular size classes)
+* And the definitions of the tokens values inside theme modules
 
 Do not forget to update the unit tests. If a token has been renamed, rename the test case and refactor its body. If a token has been removed, remove the associated tests. If a token has been added, add the same tests as the others.
 
 In few words, semantic tokens are just object used in higher levels pointing to lower levels tokens; the raw ones, associated to raw values
+
+### For component tokens
+
+You will find several types of files for component tokens you should update:
+* First, the "values files": it contains component tokens declarations as protocols
+* Then, the "type aliases" files: they contain type aliases so as to keep consistancy between the design system / Figma grammar and the library
+* And the definitions of the tokens values inside theme modules
+
+Do not forget to update the unit tests. If a token has been renamed, rename the test case and refactor its body. If a token has been removed, remove the associated tests. If a token has been added, add the same tests as the others.
+
+In few words, components tokens are just object used in higher levels pointing to lower levels tokens (semantic or raw ones).
 
 # Tokenator updates integration
 
