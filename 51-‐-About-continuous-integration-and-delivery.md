@@ -38,14 +38,14 @@ variables:
     value: "main"
     description: "Mandatory: The name of the branch to build as production version (default: main)"
   PATH_TO_IPA:
-    value: "./tmp/ouds-ios/Showcase/build/Showcase.ipa"
-    description: "Mandatory: The path to get the IPA for artifacts (default: ./tmp/ouds-ios/Showcase/build/Showcase.ipa)"
+    value: "./tmp/ouds-ios/DesignToolbox/build/DesignToolbox.ipa"
+    description: "Mandatory: The path to get the IPA for artifacts (default: ./tmp/ouds-ios/DesignToolbox/build/DesignToolbox.ipa)"
   PATH_TO_ZIP:
-    value: "./tmp/ouds-ios/Showcase/build/oudsApp.zip"
-    description: "Mandatory: The path to get the ZIP for artifacts (default: ./tmp/ouds-ios/Showcase/build/oudsApp.zip)"
+    value: "./tmp/ouds-ios/DesignToolbox/build/oudsApp.zip"
+    description: "Mandatory: The path to get the ZIP for artifacts (default: ./tmp/ouds-ios/DesignToolbox/build/oudsApp.zip)"
   PATH_TO_APP_SOURCES:
-    value: "./Showcase"
-    description: "Mandatory: The path where the sources to build are (default: ./Showcase)"
+    value: "./DesignToolbox"
+    description: "Mandatory: The path where the sources to build are (default: ./DesignToolbox)"
 
 # All stages for alpha, beta, production builds and releases
 stages:
