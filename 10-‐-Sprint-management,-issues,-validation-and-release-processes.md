@@ -10,7 +10,7 @@ Things shown at *sprint demo* should be done things or almost done, but it is po
 
 This is the duty of the development team to define the versions of the releases (using [semantic versioning](https://semver.org/) and to say wether or not something can be shipped or not. We try until now to ship new release each end of sprint (i.e. 3 weeks). When we have a good idea of what will be shipped, i.e. near the end of the sprint, the development team can make [release candidate tags](https://github.com/Orange-OpenSource/ouds-ios/wiki/50-%E2%80%90-About-versions,-releases-and-builds).
 
-Thus, next releases should be at around: 30/01/2025, 20/02/2025, 13/03/2025, 03/04/2025, 24/04/2025, 15/05/2025, 05/06/2025, 26/06/2025, 17/07/2025.
+*Thus, next releases should be at around: 30/01/2025, 20/02/2025, 13/03/2025, 03/04/2025, 24/04/2025, 15/05/2025, 05/06/2025, 26/06/2025, 17/07/2025.*
 
 ## Issues and board
 
