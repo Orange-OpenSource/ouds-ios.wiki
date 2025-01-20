@@ -52,7 +52,7 @@ This library contains all the raw tokens, i.e raw values to apply on components 
 
 This library contains the foundations objects and utils
 
-# The showcase app
+# The DesignToolbox app
 
 Today the project contains a demo application exposing the features provided by the library. In the future this project will be move elsewhere, inside an internal forge so as to be able  to build the application with open source public content (this library) and also private assets which should not be exposed (fonts, resources, brands to not subclass, etc.).
 
