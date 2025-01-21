@@ -1,20 +1,29 @@
 Find below curated lists of tokens, components, modules and themes and OUDS API version providing them.
 
-# 📀 Tokens
-
-## Raw tokens
+# 🎨 Themes
 
 <!-- < 0.8.0 = Exists before version 0.8.0 but not looked for the exact version -->
 
+| Name             | Added since | Deprecated since | Removed since |
+|------------------|-------------|------------------|---------------|
+| [Orange Theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)     |   < 0.8.0   |                  |               |
+| [Inverse Theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesinverse/)    |   < 0.8.0   |                  |               |
+
+# 🎇 Modules
+
+No module yet.
+
+# ⚛️ Components
+
+No component yet.
+
+# 📀 Tokens
+
+## Components tokens
+
 | Name                  | Added since | Last update on | Deprecated since | Removed since |
 |-----------------------|-------------|----------------|------------------|---------------|
-| [Border Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/borderrawtokens)     |   < 0.8.0   |                  |               |               |
-| [Color Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/colorrawtokens)      |   < 0.8.0   |                  |               |               |
-| [Dimension Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/dimensionrawtokens)  |   < 0.8.0   |                  |               |               |
-| [Elevation Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/elevationrawtokens)  |   < 0.8.0   |                  |               |               |
-| [Font Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/fontrawtokens)       |   < 0.8.0   |                  |               |               |
-| [Grid Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/gridrawtokens)       |   < 0.8.0   |                  |               |               |
-| [Opacity Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/opacityrawtokens)    |   < 0.8.0   |                  |               |               |
+| [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |    0.9.0   |                  |               |               |
 
 ## Semantic tokens
 
@@ -38,25 +47,17 @@ Find below curated lists of tokens, components, modules and themes and OUDS API 
 | [Space Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacemultiplesemantictokens/)       |   < 0.8.0   |                  |               |               |
 | [Space Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacesemantictokens)                |   < 0.8.0   |                  |               |               |
 
-## Components tokens
 
-| Name                  | Added since | Last update on | Deprecated since | Removed since |
-|-----------------------|-------------|----------------|------------------|---------------|
-| [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |    0.9.0   |                  |               |               |
-
-# ⚛️ Components
-
-No component yet.
-
-# 🎇 Modules
-
-No module yet.
-
-# 🎨 Themes
+## Raw tokens
 
 <!-- < 0.8.0 = Exists before version 0.8.0 but not looked for the exact version -->
 
-| Name             | Added since | Deprecated since | Removed since |
-|------------------|-------------|------------------|---------------|
-| [Orange Theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)     |   < 0.8.0   |                  |               |
-| [Inverse Theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesinverse/)    |   < 0.8.0   |                  |               |
+| Name                  | Added since | Last update on | Deprecated since | Removed since |
+|-----------------------|-------------|----------------|------------------|---------------|
+| [Border Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/borderrawtokens)     |   < 0.8.0   |                  |               |               |
+| [Color Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/colorrawtokens)      |   < 0.8.0   |                  |               |               |
+| [Dimension Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/dimensionrawtokens)  |   < 0.8.0   |                  |               |               |
+| [Elevation Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/elevationrawtokens)  |   < 0.8.0   |                  |               |               |
+| [Font Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/fontrawtokens)       |   < 0.8.0   |                  |               |               |
+| [Grid Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/gridrawtokens)       |   < 0.8.0   |                  |               |               |
+| [Opacity Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/opacityrawtokens)    |   < 0.8.0   |                  |               |               |
