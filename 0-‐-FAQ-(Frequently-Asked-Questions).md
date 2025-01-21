@@ -197,7 +197,7 @@ if __name__ == "__main__":
     # And define the path to the ouds-ios repository
     project_root = "ouds-ios/OUDS/Core/"
 
-    global_accumulator = 0
+    global_tokens_accumulator = 0
 
     print("Core raw tokens:")
     occurrences = count_patterns_in_directory(project_root + "Tokens/RawTokens/Sources/Values", "public static let")
@@ -206,7 +206,7 @@ if __name__ == "__main__":
         print(f"\t {file}: {counts}")
         accumulator += counts
     print(f"Core raw tokens --> {accumulator}")
-    global_accumulator += accumulator
+    global_tokens_accumulator += accumulator
 
     print("\nOrange raw tokens:")
     occurrences = count_patterns_in_directory(project_root + "Themes/Orange/Sources/Values", "public static let")
@@ -215,7 +215,7 @@ if __name__ == "__main__":
         print(f"\t {file}: {counts}")
         accumulator += counts
     print(f"Orange raw tokens --> {accumulator}")
-    global_accumulator += accumulator
+    global_tokens_accumulator += accumulator
 
     print("\nCore semantic tokens:")
     occurrences = count_patterns_in_directory(project_root + "Tokens/SemanticTokens/Sources/Values", "var")
@@ -224,16 +224,25 @@ if __name__ == "__main__":
         print(f"\t{file}: {counts}")
         accumulator += counts
     print(f"Core semantic tokens --> {accumulator}")
-    global_accumulator += accumulator
+    global_tokens_accumulator += accumulator
 
     print("\nCore component tokens:")
-    occurrences = count_patterns_in_directory(project_root + "Tokens/ComponentTOkens/Sources/Values", "var")
+    occurrences = count_patterns_in_directory(project_root + "Tokens/ComponentTokens/Sources/Values", "var")
     accumulator = 0
     for file, counts in occurrences.items():
         print(f"\t{file}: {counts}")
         accumulator += counts
     print(f"Core component tokens --> {accumulator}")
-    global_accumulator += accumulator
+    global_tokens_accumulator += accumulator
 
-    print(f"\nTotal number of tokens --> {global_accumulator}")
+    print("\nCore components:")
+    occurrences = count_patterns_in_directory(project_root + "Components/Sources", "public struct OUDS")
+    accumulator = 0
+    for file, counts in occurrences.items():
+        print(f"\t{file}: {counts}")
+        accumulator += counts
+    print(f"Core components --> {accumulator}")
+
+    print(f"\nTotal number of tokens --> {global_tokens_accumulator}")
+    print(f"Total number of components --> {accumulator}")
 ```
