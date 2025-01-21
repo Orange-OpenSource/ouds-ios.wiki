@@ -71,76 +71,13 @@ flowchart TD
     style D color:#FFFFFF, stroke:#FF1600, fill:#FF1600
 ```
 
-# How many tokens OUDS iOS provides?
+# How many tokens and components OUDS iOS provides?
 
-With version [0.9.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.9.0), we will provide 1,520 tokens:
-- 421 core raw tokens
-- 22 Orange brand raw tokens
-- 965 core semantic tokens
-- 112 core component tokens
+With version [0.10.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.10.0) we will provide 1,583 tokens:
+- 1,583 tokens (421 core raw tokens, 22 Orange brand raw tokens, 965 core semantic tokens, 175 core component tokens)
+- 1 component
 
-ouo can find below a Python script to compute the number of tokens.
-In few words, here are the outputs:
-```text
-Core raw tokens:
-	 ElevationRawTokens+Values.swift: 16
-	 FontRawTokens+Values.swift: 61
-	 ColorRawTokens+Values.swift: 170
-	 OpacityRawTokens+Values.swift: 25
-	 FontRawTokens+Composites.swift: 21
-	 DimensionRawTokens+Values.swift: 36
-	 GridRawTokens+Values.swift: 30
-	 ElevationRawTokens+Composites.swift: 37
-	 BorderRawTokens+Values.swift: 25
-Core raw tokens --> 421
-
-Orange raw tokens:
-	 OrangeTheme+ElevationSemanticTokens.swift: 0
-	 OrangeTheme+SizeSemanticTokens.swift: 0
-	 OrangeTheme+ElevationMultipleSemanticTokens.swift: 0
-	 OrangeTheme+FontCompositeSemanticTokens.swift: 0
-	 OrangeTheme+GridSemanticTokens.swift: 0
-	 OrangeTheme+OpacitySemanticTokens.swift: 0
-	 OrangeTheme+ColorMultipleSemanticTokens.swift: 0
-	 OrangeTheme+FontMultipleSemanticTokens.swift: 0
-	 OrangeTheme+SpaceMultipleSemanticTokens.swift: 0
-	 OrangeTheme+SizeMultipleSemanticTokens.swift: 0
-	 OrangeTheme+FontSemanticTokens.swift: 0
-	 OrangeTheme+SpaceSemanticTokens.swift: 0
-	 OrangeTheme+ElevationCompositeSemanticTokens.swift: 0
-	 OrangeTheme+BorderSemanticTokens.swift: 0
-	 OrangeTheme+ColorSemanticTokens.swift: 0
-	 OrangeTheme+ButtonComponentTokens.swift: 0
-	 OrangeBrandColorRawTokens+Values.swift: 20
-	 OrangeBrandFontRawTokens+Values.swift: 2
-Orange raw tokens --> 22
-
-Core semantic tokens:
-	GridSemanticTokens.swift: 12
-	BorderSemanticTokens.swift: 15
-	SpaceMultipleSemanticTokens.swift: 13
-	SizeSemanticTokens.swift: 85
-	ElevationCompositeSemanticTokens.swift: 11
-	OpacitySemanticTokens.swift: 6
-	ColorMultipleSemanticTokens.swift: 176
-	ColorSemanticTokens.swift: 346
-	FontMultipleSemanticTokens.swift: 33
-	FontCompositeSemanticTokens.swift: 24
-	ElevationSemanticTokens.swift: 34
-	SpaceSemanticTokens.swift: 80
-	SizeMultipleSemanticTokens.swift: 34
-	FontSemanticTokens.swift: 85
-	ElevationMultipleSemanticTokens.swift: 11
-Core semantic tokens --> 965
-
-Core component tokens:
-	ButtonsComponentTokens.swift: 112
-Core component tokens --> 112
-
-Total number of tokens --> 1520
-```
-
-And the Python code:
+You can find below a Python script to compute the number of tokens and components.
 
 ```python
 #!/usr/bin/env python3
