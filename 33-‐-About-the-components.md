@@ -1,5 +1,5 @@
-Components are the elements provide dby the OUDS library to add in views.
-Their style and behaviours are absed on *component tokens* which refer to *semantic tokens* or *raw tokens*.
+Components are the elements provided by the OUDS library to add in views.
+Their style and behaviours are based on *component tokens* which refer to *semantic tokens* or *raw tokens*.
 
 # Available components
 
