@@ -20,7 +20,7 @@ You can get more details [about API availability here](https://github.com/Orange
 
 # Which components are provided?
 
-Refer to [this page on the wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki/33-%E2%80%90-About-the-components) to have the list or also [the Swift documentation](https://ios.unified-design-system.orange.com/documentation/oudscomponents)
+Refer to [this page on the wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki/33-%E2%80%90-About-the-components) to have the list or also [the Swift documentation](https://ios.unified-design-system.orange.com/documentation/oudscomponents).
 
 You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
 
