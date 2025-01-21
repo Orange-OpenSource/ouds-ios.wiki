@@ -82,13 +82,21 @@ Here are the files _tokenator_ updates:
 
 ### Semantic tokens
 
-- `BorderSemanticTokens` definitions in `OUDSTheme+BorderSemanticTokens.swift`
-- `ColorSemanticTokens` definitions in `OUDSTheme+ColorSemanticTokens.swift`
-- `ElevationSemanticTokens` definitions in `OUDSTheme+ElevationSemanticTokens.swift`
-- `GridSemanticTokens` definitions in `OUDSTheme+GridSemanticTokens.swift`
-- `OpacitySemanticTokens` definitions in `OUDSTheme+OpacitySemanticTokens.swift`
-- `SizeSemanticTokens` definitions in `OUDSTheme+SizeSemanticTokens.swift`
-- `SpaceSemanticTokens` definitions in `OUDSTheme+SpaceSemanticTokens.swift`
-- `FontSemanticTokens` definitions in `OUDSTheme+FontSemanticTokens.swift` (soon)
+- `BorderSemanticTokens` definitions in `OrangeTheme+BorderSemanticTokens.swift`
+- `ColorSemanticTokens` definitions in `OrangeTheme+ColorSemanticTokens.swift`
+- `ElevationSemanticTokens` definitions in `OrangeTheme+ElevationSemanticTokens.swift`
+- `GridSemanticTokens` definitions in `OrangeTheme+GridSemanticTokens.swift`
+- `OpacitySemanticTokens` definitions in `OrangeTheme+OpacitySemanticTokens.swift`
+- `SizeSemanticTokens` definitions in `OrangeTheme+SizeSemanticTokens.swift`
+- `SpaceSemanticTokens` definitions in `OrangeTheme+SpaceSemanticTokens.swift`
+- `FontSemanticTokens` definitions in `OrangeTheme+FontSemanticTokens.swift`
+
+### Component tokens
+
+- `ButtonComponentTokens` definitions in `OrangeTheme+ButtonComponentTokens.swift`
+- `LinkComponentTokens` definitions in `OrangeTheme+LinkComponentTokens.swift`
+- `SelectComponentTokens` definitions in `OrangeThemeSelectComponentTokens.swift`
+- `SkeletonComponentTokens` definitions in `OrangeTheme+SkeletonComponentTokens.swift`
+- `TagComponentTokens` definitions in `OrangeTheme+TagComponentTokens.swift`
 
 Note that not the `InverseTheme` nor the `OrangeTheme` are managed by the *tokenator*, so their files are not updated  (like *InverseTheme+ColorSemanticTokens.swift* and *OrangeTheme+SemanticColorTokens.swift*).
