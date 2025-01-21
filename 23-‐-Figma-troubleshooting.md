@@ -64,7 +64,7 @@ Here are the files the *tokenator* cannot automatically update because cannot gu
 - `FontCompositeSemanticTokens` declarations in `FontCompositeSemanticTokens.swift`
 - `FontMultipleSemanticTokens` declarations in *`ontMultipleSemanticTokens.swift`
 
-Also, the *tokenator* does not update protocols declaring semantic tokens.
+Also, the *tokenator* does not update protocols declaring semantic and components tokens.
 
 ## Generated files
 
