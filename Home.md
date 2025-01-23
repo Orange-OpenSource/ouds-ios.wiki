@@ -53,3 +53,4 @@ If you want the technical details about the Swift Package, feel free to [use the
 * [About continuous integration and delivery](https://github.com/Orange-OpenSource/ouds-ios/wiki/51-%E2%80%90-About-continuous-integration-and-delivery)
 * [About changelog, release notes and hooks](https://github.com/Orange-OpenSource/ouds-ios/wiki/52-%E2%80%90-About-changelog,-release-notes-and-hooks)
 * [About the documentation](https://github.com/Orange-OpenSource/ouds-ios/wiki/53-%E2%80%90-About-the-documentation)
+* [About Apple magic](https://github.com/Orange-OpenSource/ouds-ios/wiki/53-%E2%80%90-About-Apple-magic)
