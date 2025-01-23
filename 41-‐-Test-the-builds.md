@@ -88,3 +88,5 @@ The current build setup is this one:
 There are several Apple team admins, and some of them are OUDS iOS maintainers. Contact them using their Orange email address.
 - Pierre-Yves Lapersonne
 - Ludovic Pinel
+
+[More details here in the wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki/53-%E2%80%90-About-Apple-magic).
