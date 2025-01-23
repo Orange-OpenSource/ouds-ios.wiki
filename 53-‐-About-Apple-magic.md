@@ -43,21 +43,61 @@ We set the capabilities and permissions for this identifier if needed.
 For *alpha* and *beta* builds, we use the *debug mode* of Xcode.
 This mode defines the *signing strategy* to *automatically manage signing*. Thus, if developers want to compile the project, they will only need to be part of the *Apple Team*. If this feature is disabled, it will mean we will have to use each [*developer development certificate*](https://developer.apple.com/account/resources/certificates/list) to forge then a *mobile provisioning profile*. In the end, update the profile each time we onboard a new contributor.
 
+For debug mode, automatic signing can suit your needs overall if you are several developers. Otherwise you can create the provisioning profile with the *App ID* (category *iOS App Development*) and the *develoment certificate* of all contributors.
+
 For *production* builds, we use of course the Xcode release mode with the *automatically manage signing* feature disabled. Indeed we want to build the app for *AppStore* using a *mobile provisioning profile* with all the suitable configuration and signing certificates different to the debug mode.
+
+For release mode, you will need profiles with *distribution certificate* and the *App ID* (category *App Store Connect*).
 
 *Mobile provisioning profiles* are generated using a group of *certificates* for a specific *App ID* which defines the capabilities to use.
 
 *Certificates* are generated from the *Apple Team* (both *.cer* with only public key and *.p12* with public/private keys pair).
 They precise if the *profile* is used for development (_Apple / iOS Development_) or for *App Store* (_Apple / iOS Distribution_).
 A certificate is generated thanks to the *macOS* *Keychain* with a *Certificate Signing Request* (CSR).
+If you wan't to put things in production beware, Apple limits you with three certifcates only for production.
 
 Devices [must be registered](https://developer.apple.com/account/resources/devices/list) in the *Apple team* if we want to compile and debug on devices. We are limited here to 100 devices each year.
+
+
+```mermaid
+flowchart TD
+%% Nodes
+    A("Go to Apple Developer website (developer.apple.com)")
+    B("Create if needed your developer account")
+    C("Register your devices in your Team")
+    D("If you don't have one, create an Apple Development certificate for you.
+    You may need to ask for a Certificate Signing Request associated to your certificate creation request.
+    You will then get the public key only file (.pub) or the file with public and private keys (.p12)")
+    E("Download and install in your keychain your certificate")
+    F("Create a new App ID with the good Apple team and the bundle identifier you want.
+    No need to choose capabilities today for OUDS iOS")
+    G("Create a new provisioning profile for iOS App Development using the App ID, your development certificate and the registered devices")
+    H("Download and install in your keychain the provisioning profile")
+
+%% Edge connections between nodes
+    A --> B --> C --> D --> E --> F --> G --> H
+
+%% Individual node styling.
+    %% Purple
+    style C color:#FFFFFF, fill:#AA00FF, stroke:#AA00FF
+
+    %% Blue
+    style D color:#FFFFFF, stroke:#2962FF, fill:#2962FF
+
+    %% Green
+    style F color:#FFFFFF, stroke:#00C853, fill:#00C853
+    
+    %% Red
+    style G color:#FFFFFF, stroke:#FF1600, fill:#FF1600
+```
 
 # Bundle identifiers
 
 The demo app *App ID* is *com.orange.ouds.demoapp*.
 For debug mode, we defined in Xcode the *bundle identifier* to *com.orange.ouds.demoapp-debug*. It will prevent the debug app to override any existing installed apps with bundle identifier *com.orange.ouds.demoapp*.
 For release mode, we define in Xcode the *bundle identifier* to *com.orange.ouds.demoapp*.
+
+You can create any bundle identifiers you need and any developers certificates. The bundler identifier and the certificates will be used to forge the mobile provisioning profiles. You can use wildcards (*) if you are sure no capabilities or entitlements will be used but that's not the case for OUDS.
 
 In few words: one *app*, one *App ID*, one "nno-local" *bundle identifier*.
 
@@ -75,3 +115,9 @@ Some environment variables are:
 - OUDS_DEVELOPER_BUNDLE_IDENTIFIER = *App ID* of the app to update
 - OUDS_DEVELOPER_PORTAL_TEAM_ID = The *Apple Team* ID use for *TestGlight*, like MG2LSJNJB6
 - OUDS_FASTLANE_APPLE_ID = The Apple identifier user for Fastlane, like the email address of the *Apple Team*
+
+---
+
+There are several Apple team admins, and some of them are OUDS iOS maintainers. Contact them using their Orange email address.
+- Pierre-Yves Lapersonne
+- Ludovic Pinel
