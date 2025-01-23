@@ -113,8 +113,8 @@ Some environment variables are:
 - OUDS_APPLE_KEY_ID = *TestFlight* [integration API](https://appstoreconnect.apple.com/access/integrations/api) key identifier to send things to *TestFlight*
 - OUDS_APPLE_KEY_CONTENT = *TestFlight* [integration API](https://appstoreconnect.apple.com/access/integrations/api) private key to send things to *TestFlight*
 - OUDS_DEVELOPER_BUNDLE_IDENTIFIER = *App ID* of the app to update
-- OUDS_DEVELOPER_PORTAL_TEAM_ID = The *Apple Team* ID use for *TestGlight*, like MG2LSJNJB6
-- OUDS_FASTLANE_APPLE_ID = The Apple identifier user for Fastlane, like the email address of the *Apple Team*
+- OUDS_DEVELOPER_PORTAL_TEAM_ID = The *Apple Team* ID use for *TestFlight*, like _MG2LSJNJB6_
+- OUDS_FASTLANE_APPLE_ID = The Apple identifier user for *Fastlane*, like the email address of the *Apple Team*
 
 ---
 
