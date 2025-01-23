@@ -99,7 +99,7 @@ For release mode, we define in Xcode the *bundle identifier* to *com.orange.ouds
 
 You can create any bundle identifiers you need and any developers certificates. The bundler identifier and the certificates will be used to forge the mobile provisioning profiles. You can use wildcards (*) if you are sure no capabilities or entitlements will be used but that's not the case for OUDS.
 
-In few words: one *app*, one *App ID*, one "nno-local" *bundle identifier*.
+In few words: one *app*, one *App ID*, one "non-local" *bundle identifier*.
 
 # Fastlane for builds
 
