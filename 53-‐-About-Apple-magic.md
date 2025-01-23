@@ -118,6 +118,6 @@ Some environment variables are:
 
 ---
 
-There are several Apple team admins, and some of them are OUDS iOS maintainers. Contact them using their Orange email address.
+There are several Apple team admins, and some of them are OUDS iOS maintainers. Contact them using their Orange email address and yours.
 - Pierre-Yves Lapersonne
 - Ludovic Pinel
