@@ -29,9 +29,11 @@ No module yet.
 | Input Text     |      |                  |               |               |
 | Link     |      |                  |               |               |
 | List Item     |      |                  |               |               |
+| Progress bar    |      |                  |               |               |
+| Radio button     |      |                  |               |               |
 | Select     |      |                  |               |               |
 | Skeleton     |      |                  |               |               |
-| Spinner and progress bar     |      |                  |               |               |
+| Spinner    |      |                  |               |               |
 | Switch     |      |                  |               |               |
 | Tag     |      |                  |               |               |
 
@@ -45,6 +47,7 @@ No module yet.
 | [Breadcrumb Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/breadcrumbcomponenttokens)     |    0.10.0   |                  |               |               |
 | [Bullet List Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/bulletlistcomponenttokens)     |    0.10.0   |                  |               |               |
 | [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |    0.9.0   |                  |               |               |
+| [Check Radio Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/checkradiocomponenttokens)     |    0.10.0   |                  |               |               |
 | [Chip Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/chipcomponenttokens)     |    0.10.0   |                  |               |               |
 | [Input Text Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/inputtextcomponenttokens)     |    0.10.0   |                  |               |               |
 | [Link Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/linkcomponenttokens)     |    0.10.0   |                  |               |               |
