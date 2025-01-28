@@ -86,8 +86,8 @@ No module yet.
 
 | Name                  | Added since | Last updated on | Deprecated since | Removed since |
 |-----------------------|-------------|-----------------|------------------|---------------|
-| [Border Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/borderrawtokens)     |   < 0.8.0   |                  |               |               |
-| [Color Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/colorrawtokens)      |   < 0.8.0   |                  |     0.10.0    |               |
+| [Border Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/borderrawtokens)     |   < 0.8.0   |    0.10.0              |               |               |
+| [Color Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/colorrawtokens)      |   < 0.8.0   |                  |               |               |
 | [Dimension Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/dimensionrawtokens)  |   < 0.8.0   |                  |               |               |
 | [Elevation Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/elevationrawtokens)  |   < 0.8.0   |                  |               |               |
 | [Font Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/fontrawtokens)       |   < 0.8.0   |                  |               |               |
