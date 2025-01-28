@@ -27,10 +27,13 @@ No module yet.
 | Name                  | Added since | Last update on | Deprecated since | Removed since |
 |-----------------------|-------------|----------------|------------------|---------------|
 | [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |    0.9.0   |                  |               |               |
-| [Tag Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/tagcomponenttokens)     |    0.10.0   |                  |               |               |
-| [Skeleton Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/skeletoncomponenttokens)     |    0.10.0   |                  |               |               |
-| [Select Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/selectcomponenttokens)     |    0.10.0   |                  |               |               |
+| [Chip Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/chipcomponenttokens)     |    0.10.0   |                  |               |               |
 | [Link Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/linkcomponenttokens)     |    0.10.0   |                  |               |               |
+| [List Item Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/listitemcomponenttokens)     |    0.10.0   |                  |               |               |
+| [Select Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/selectomponenttokens)     |    0.10.0   |                  |               |               |
+| [Skeleton Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/skeletoncomponenttokens)     |    0.10.0   |                  |               |               |
+| [Switch Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/selectcomponenttokens)     |    0.10.0   |                  |               |               |
+| [Tag Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/tagcomponenttokens)     |    0.10.0   |                  |               |               |
 
 ## Semantic tokens
 
