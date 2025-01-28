@@ -19,8 +19,8 @@ No module yet.
 
 # ⚛️ Components
 
-| Name                  | Added since | Last update on | Deprecated since | Removed since |
-|-----------------------|-------------|----------------|------------------|---------------|
+| Name                  | Added since | Last updated on | Deprecated since | Removed since |
+|-----------------------|-------------|-----------------|------------------|---------------|
 | Breadcrumb     |      |                  |               |               |
 | Bullet List     |      |                  |               |               |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |                  |               |               |
@@ -41,8 +41,8 @@ No module yet.
 
 ## Components tokens
 
-| Name                  | Added since | Last update on | Deprecated since | Removed since |
-|-----------------------|-------------|----------------|------------------|---------------|
+| Name                  | Added since | Last updated on | Deprecated since | Removed since |
+|-----------------------|-------------|-----------------|------------------|---------------|
 | [Badge Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/badgecomponenttokens)     |    0.10.0   |                  |               |               |
 | [Breadcrumb Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/breadcrumbcomponenttokens)     |    0.10.0   |                  |               |               |
 | [Bullet List Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/bulletlistcomponenttokens)     |    0.10.0   |                  |               |               |
@@ -61,8 +61,8 @@ No module yet.
 
 <!-- < 0.8.0 = Exists before version 0.8.0 but not looked for the exact version -->
 
-| Name                                 | Added since | Last update on | Deprecated since | Removed since |
-|--------------------------------------|-------------|----------------|------------------|---------------|
+| Name                                 | Added since | Last updated on | Deprecated since | Removed since |
+|--------------------------------------|-------------|-----------------|------------------|---------------|
 | [Border Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/bordersemantictokens)               |   < 0.8.0   |                  |               |               |
 | [Color Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorsemantictokens)                |   < 0.8.0   |       0.10.0          |               |               |
 | [Color Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormultiplesemantictokens)       |   < 0.8.0   |       0.10.0          |               |               |
@@ -84,8 +84,8 @@ No module yet.
 
 <!-- < 0.8.0 = Exists before version 0.8.0 but not looked for the exact version -->
 
-| Name                  | Added since | Last update on | Deprecated since | Removed since |
-|-----------------------|-------------|----------------|------------------|---------------|
+| Name                  | Added since | Last updated on | Deprecated since | Removed since |
+|-----------------------|-------------|-----------------|------------------|---------------|
 | [Border Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/borderrawtokens)     |   < 0.8.0   |                  |               |               |
 | [Color Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/colorrawtokens)      |   < 0.8.0   |                  |     0.10.0    |               |
 | [Dimension Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/dimensionrawtokens)  |   < 0.8.0   |                  |               |               |
