@@ -1,3 +1,7 @@
+<!--
+To debug markdown: https://markdownlivepreview.com/
+-->
+
 Find below curated lists of tokens, components, modules and themes and OUDS API version providing them.
 
 # 🎨 Themes
@@ -42,8 +46,8 @@ No module yet.
 | Name                                 | Added since | Last update on | Deprecated since | Removed since |
 |--------------------------------------|-------------|----------------|------------------|---------------|
 | [Border Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/bordersemantictokens)               |   < 0.8.0   |                  |               |               |
-| [Color Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorsemantictokens)                |   < 0.8.0   |       0.9.0          |               |               |
-| [Color Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormultiplesemantictokens)       |   < 0.8.0   |       0.9.0          |               |               |
+| [Color Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorsemantictokens)                |   < 0.8.0   |       0.10.0          |               |               |
+| [Color Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormultiplesemantictokens)       |   < 0.8.0   |       0.10.0          |               |               |
 | [Elevation Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationsemantictokens)            |   < 0.8.0   |                  |               |               |
 | [Elevation Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationmultiplesemantictokens)   |   < 0.8.0   |                  |               |               |
 | [Elevation Composite Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationcompositesemantictokens)  |   < 0.8.0   |                  |               |               |
