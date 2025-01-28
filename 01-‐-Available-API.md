@@ -21,19 +21,19 @@ No module yet.
 
 | Name                  | Added since | Last update on | Deprecated since | Removed since |
 |-----------------------|-------------|----------------|------------------|---------------|
-| Breadcrumb     |   N/A   |                  |               |               |
-| Bullet List     |   N/A   |                  |               |               |
+| Breadcrumb     |      |                  |               |               |
+| Bullet List     |      |                  |               |               |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |                  |               |               |
-| Chip     |   N/A   |                  |               |               |
-| Checkbox     |   N/A   |                  |               |               |
-| Input Text     |   N/A   |                  |               |               |
-| Link     |   N/A   |                  |               |               |
-| List Item     |   N/A   |                  |               |               |
-| Select     |   N/A   |                  |               |               |
-| Skeleton     |   N/A   |                  |               |               |
-| Spinner and progress bar     |   N/A   |                  |               |               |
-| Switch     |   N/A   |                  |               |               |
-| Tag     |   N/A   |                  |               |               |
+| Chip     |      |                  |               |               |
+| Checkbox     |      |                  |               |               |
+| Input Text     |      |                  |               |               |
+| Link     |      |                  |               |               |
+| List Item     |      |                  |               |               |
+| Select     |      |                  |               |               |
+| Skeleton     |      |                  |               |               |
+| Spinner and progress bar     |      |                  |               |               |
+| Switch     |      |                  |               |               |
+| Tag     |      |                  |               |               |
 
 # 📀 Tokens
 
