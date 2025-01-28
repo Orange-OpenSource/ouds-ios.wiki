@@ -41,6 +41,7 @@ No module yet.
 
 | Name                  | Added since | Last update on | Deprecated since | Removed since |
 |-----------------------|-------------|----------------|------------------|---------------|
+| [Badge Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/badgecomponenttokens)     |    0.10.0   |                  |               |               |
 | [Breadcrumb Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/breadcrumbcomponenttokens)     |    0.10.0   |                  |               |               |
 | [Bullet List Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/bulletlistcomponenttokens)     |    0.10.0   |                  |               |               |
 | [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |    0.9.0   |                  |               |               |
