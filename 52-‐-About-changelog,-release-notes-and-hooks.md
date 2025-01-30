@@ -94,25 +94,35 @@ You can generate a `RELEASE_NOTE.md` file using your Git history and [git cliff]
 Define first a `cliff.toml` configuration file containing the code below.
 
 ```toml
+#
+# Software Name: OUDS iOS
+# SPDX-FileCopyrightText: Copyright (c) Orange SA
+# SPDX-License-Identifier: MIT
+#
+# This software is distributed under the MIT license,
+# the text of which is available at https://opensource.org/license/MIT/
+# or see the "LICENSE" file for more details.
+#
+# Authors: See CONTRIBUTORS.txt
+# Software description: A SwiftUI components library with code examples for Orange Unified Design System
+#
+
 # git-cliff ~ configuration file
 # https://git-cliff.org/docs/configuration
 
 [changelog]
 # changelog header
 header = """
-# Release Note\n
-All notable changes for this version are here and blablabla.\n
+# What's new\n
+```
+🧱 Tokens version: v.
+```
 """
 # template for the changelog body
 # https://keats.github.io/tera/docs/#introduction
 body = """
-{% if version -%}
-    ## [{{ version | trim_start_matches(pat="v") }}] - {{ timestamp | date(format="%Y-%m-%d") }}
-{% else -%}
-    ## [Unreleased]
-{% endif -%}
 {% for group, commits in commits | group_by(attribute="group") %}
-    ### {{ group | upper_first }}
+    ## {{ group | upper_first }}
     {% for commit in commits %}
         - {{ commit.message | upper_first }} ({{ commit.id }})\
     {% endfor %}
@@ -132,7 +142,7 @@ split_commits = false
 commit_parsers = [
   { message = "^feat:", group = "🚀 Features" },
   { message = "^fix:", group = "🐛 Fixes" },
-  { message = "^doc:", group = "📖 Docs" },
+  { message = "^docs:", group = "📖 Docs" },
   { message = "^chore:", group = "🧰 Chore" },
   { message = "^refactor:", group = "🧰 Chore" },
   { message = "^style:", group = "🧰 Chore" },
@@ -140,7 +150,7 @@ commit_parsers = [
   { message = "^ci:", group = "🧰 Chore" },
   { message = "^feat!:", group = "💥 Breaking changes" },
   { message = "^fix!:", group = "💥 Breaking changes" },
-  { message = "^doc!:", group = "💥 Breaking changes" },
+  { message = "^docs!:", group = "💥 Breaking changes" },
   { message = "^chore!:", group = "💥 Breaking changes" },
   { message = "^refactor!:", group = "💥 Breaking changes" },
   { message = "^style!:", group = "💥 Breaking changes" },
@@ -169,7 +179,12 @@ sort_commits = "oldest"
 
 Then run the following command to build a release note from tag1 to tag2 (or HEAD if tag2 does not exist):
 ```shell
-git cliff --config cliff.toml --output RELEASE_NOTE.md tag1..tag2
+git-cliff --config .github/cliff.toml --output RELEASE_NOTE.md tag1..tag2
+```
+
+For example to build a release not between vesion 0.9 (tag 0.9.0) ad 0.10 (tag 0.10.0):
+```shell
+git-cliff --config .github/cliff.toml --output RELEASE_NOTE.md 0.9.0..0.10.0
 ```
 
 # About changelog
