@@ -42,12 +42,12 @@ Here are the files the *tokenator* cannot automatically update because cannot gu
 
 ### Definitions files
 
-- `ColorMultipleSemanticTokens` definitions in `OUDSTheme+ColorMultipleSemanticTokens.swift`
-- `ElevationCompositeSemanticTokens` definitions in `OUDSTheme+ElevationCompositeSemanticTokens.swift`
-- `ElevationMultipleSemanticTokens` definitions in `OUDSTheme+ElevationMultipleSemanticTokens.swift`
-- `SizeMultipleSemanticTokens` definitions in `OUDSTheme+SizeMultipleSemanticTokens.swift`
-- `SpaceMultipleSemanticTokens` definitions in `OUDSTheme+SpaceMultipleSemanticTokens.swift`
-- `FontCompositeSemanticTokens` definitions in `OUDSTheme+FontCompositeSemanticTokens.swift`
+- `ColorMultipleSemanticTokens` definitions in `OrangeTheme+ColorMultipleSemanticTokens.swift`
+- `ElevationCompositeSemanticTokens` definitions in `OrangeTheme+ElevationCompositeSemanticTokens.swift`
+- `ElevationMultipleSemanticTokens` definitions in `OrangeTheme+ElevationMultipleSemanticTokens.swift`
+- `SizeMultipleSemanticTokens` definitions in `OrangeTheme+SizeMultipleSemanticTokens.swift`
+- `SpaceMultipleSemanticTokens` definitions in `OrangeTheme+SpaceMultipleSemanticTokens.swift`
+- `FontCompositeSemanticTokens` definitions in `OrangeTheme+FontCompositeSemanticTokens.swift`
 - `OrangeTheme+SemanticColorTokens.swift`
 - `ElevationCompositeRawToken` definitions in `ElevationRawTokens+Composites.swift`
 - `FontyRawTokens` definitions in `FontRawTokens+Composites.swift`
@@ -93,10 +93,18 @@ Here are the files _tokenator_ updates:
 
 ### Component tokens
 
+- `BadgeComponentTokens` definitions in `OrangeTheme+BadgeComponentTokens.swift`
+- `BreadcrumbComponentTokens` definitions in `OrangeTheme+BreadcrumbComponentTokens.swift`
+- `BulletListComponentTokens` definitions in `OrangeTheme+BulletListComponentTokens.swift`
 - `ButtonComponentTokens` definitions in `OrangeTheme+ButtonComponentTokens.swift`
+- `CheckRadioComponentTokens` definitions in `OrangeTheme+CheckRadioComponentTokens.swift`
+- `ChipComponentTokens` definitions in `OrangeTheme+ChipComponentTokens.swift`
+- `InputTextComponentTokens` definitions in `OrangeTheme+InputTextComponentTokens.swift`
 - `LinkComponentTokens` definitions in `OrangeTheme+LinkComponentTokens.swift`
+- `ListItemComponentTokens` definitions in `OrangeTheme+ListItemComponentTokens.swift`
 - `SelectComponentTokens` definitions in `OrangeThemeSelectComponentTokens.swift`
 - `SkeletonComponentTokens` definitions in `OrangeTheme+SkeletonComponentTokens.swift`
+- `SwitchComponentTokens` definitions in `OrangeTheme+SwitchComponentTokens.swift`
 - `TagComponentTokens` definitions in `OrangeTheme+TagComponentTokens.swift`
 
 Note that not the `InverseTheme` nor the `OrangeTheme` are managed by the *tokenator*, so their files are not updated  (like *InverseTheme+ColorSemanticTokens.swift* and *OrangeTheme+SemanticColorTokens.swift*).
