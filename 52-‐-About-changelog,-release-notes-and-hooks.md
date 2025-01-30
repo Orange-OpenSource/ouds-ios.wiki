@@ -172,7 +172,7 @@ ignore_tags = ""
 # sort the tags topologically
 topo_order = false
 # sort the commits inside sections by oldest/newest order
-sort_commits = "oldest"
+sort_commits = "newest"
 ```
 
 Then run the following command to build a release note from tag1 to tag2 (or HEAD if tag2 does not exist):
