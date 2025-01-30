@@ -68,13 +68,19 @@ In few words, components tokens are just object used in higher levels pointing t
 
 Need inspiration? Have a look [on that commit](https://github.com/Orange-OpenSource/ouds-ios/commit/c93eb5586a4afb50717f2e526420256bfce711a0) for example.
 
+### Maintain documentation
+
+Do not forget to update the documentation so as to precise the version of the tokens library you used.
+This version is noted in the 3 DocC catalogs files: _OUDSTokensComponent.md_, _OUDSTokensSemantic.md_ and _OUDSTokensRaw.md_.
+Look for the 🧱.
+
 # Tokenator updates integration
 
-### Pull, compile, run, check
+## Pull, compile, run, check
 
 First, pull the branch, compile the project and run the app. No warning must appear, all unit tests must pass.
 
-### Maintain tests
+## Maintain tests
 
 Then, check if tokens have been removed, renamed, updated or added.
 Unit tests for removed tokens must be removed or updated.
@@ -87,7 +93,7 @@ All unit tests must pass lcoally. If raw tokens unit tests don't pass, check why
 
 The GitHub Action CI/CD can help you also for build, linter and tests things (but UI tests fail on the runners so run them locally, see [#305](https://github.com/Orange-OpenSource/ouds-ios/issues/305)).
 
-### Maintain CHANGELOG
+## Maintain CHANGELOG
 
 After that, update the CHANGELOG.
 Add the suitable entries in the version section: renamed and updated tokens must be listed in "Changed" section. Removed tokens must be listed in "Removed" sections. Added tokens must be listed in "Added" sections. In a few words, this is *keep a changelog* best practices.
@@ -97,16 +103,20 @@ For each line of the CHANGELOG dedicated to this udpate, refer the *tokenator* t
 - [Library] Update `OpacityRawTokens` (tokenator *20241021134644*)
 ```
 
-### Maintain documentation
+## Maintain documentation
 
 Check if the source code documentation needs to be updated: do not refer to removed tokens, update names of renamed ones.
 Update DocC catalogs, Swift doc, README, etc.
 
-### Build alpha version or check locally
+Do not forget to update the documentation so as to precise the version of the tokens library you used.
+This version is noted in the 3 DocC catalogs files: _OUDSTokensComponent.md_, _OUDSTokensSemantic.md_ and _OUDSTokensRaw.md_.
+Look for the 🧱.
+
+## Build alpha version or check locally
 
 If needed, build an alpha release using the CI/CD pipeline job, or at least build locally the app with the update tokens and check modifications.
 
-### Merge with a nice commit
+## Merge with a nice commit
 
 Finaly, merge the things into *develop* with the _squash and merge commit_ mode, using *conventional commit messages* rules. If you bring breaking changes (i.e. remove or rename tokens thus breaking public API and retrocompatiblity), use the **!** symbol.
 You should prefer *chore* keyword (quite global meaning, maybe most suitable compared to "feat" or "refactor"). If you add only new tokens, use "feat". If you renamed or removed only use "refactor". If you change value, use "chore". If you don't mind, prefer "chore".
@@ -126,12 +136,12 @@ If you know what is the design kit revision, add it in the commit body, like:
 ```text
 chore(🤖): update `OpacityRawTokens` (tokenator generation 20241021134644) (#225)
 
-Design kit token library V.24.12.18
+Tokens library v0.4.1
 ``` 
 
 The 🤖 is just to have fancy Git history.
 
-### Danger zone
+## Danger zone
 
 **Keep in mind there are limitations because of _Figma_ and some operations cannot be automated. For further details [go to this wiki section](https://github.com/Orange-OpenSource/ouds-ios/wiki/23-%E2%80%90-Figma-troubleshooting)**.
 _Multiple_ or _composite_ tokens may need to be updated manually.
