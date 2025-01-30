@@ -114,9 +114,7 @@ Define first a `cliff.toml` configuration file containing the code below.
 # changelog header
 header = """
 # What's new\n
-```
 🧱 Tokens version: v.
-```
 """
 # template for the changelog body
 # https://keats.github.io/tera/docs/#introduction
