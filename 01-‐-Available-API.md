@@ -27,7 +27,7 @@ No module yet.
 | Chip     |      |                  |               |               |
 | Checkbox     |      |                  |               |               |
 | Input Text     |      |                  |               |               |
-| Link     |      |                  |               |               |
+| [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |                  |               |               |
 | List Item     |      |                  |               |               |
 | Progress bar    |      |                  |               |               |
 | Radio button     |      |                  |               |               |
