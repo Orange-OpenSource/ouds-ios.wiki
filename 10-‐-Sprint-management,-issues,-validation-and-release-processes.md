@@ -58,7 +58,7 @@ Labels must be used to bring clarity, here are some you should use:
 - [👌 OK PO](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%91%8C%20OK%20PO) if the product owner validated the issue implementation
 - [👌 OK Accessibility](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%91%8C%20OK%20Accessibility) if the a11y team validated the issue implementation
 - [👌 OK Design](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%91%8C%20OK%20Design) if the design team validated the issue implementation
-- [⌛ Waiting for validations](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%8C%9B%20Waiting%20for%20validations) if a pull request has beenr eviwed by the development team and the associated issue (which should be in *in review¨norad column) must be validated by the product owner, the a11y team and the design team
+- [⌛ Waiting for validations](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%8C%9B%20Waiting%20for%20validations) if a pull request has been reviewed by the development team and the associated issue (which should be in *in review* board column) must be validated by the product owner, the a11y team and the design team
 - [👂 acessibility](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%91%82%20acessibility) for issues related to accessibility
 - [🐞bug](https://github.com/Orange-OpenSource/ouds-ios/labels/🐞%20bug) for issues related to bugs
 - [📀 token](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%80%20token) for any issue related to tokens
