@@ -25,7 +25,8 @@ No module yet.
 | Bullet List     |      |                  |               |               |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |                  |               |               |
 | Chip     |      |                  |               |               |
-| Checkbox     |      |                  |               |               |
+| [Checkbox only](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxonly)     |   0.11.0   |                  |               |               |
+| [Checkbox control item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxcontrolitem)    |   0.11.0   |                  |               |               |
 | Input Text     |      |                  |               |               |
 | [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |                  |               |               |
 | List Item     |      |                  |               |               |
