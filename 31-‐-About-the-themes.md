@@ -21,6 +21,12 @@ Here is chart focused on `OrangeTheme`:
 <img width="1476" alt="OUDS - iOS - Chart - Orange Theme (v1)" src="https://github.com/user-attachments/assets/42986005-daf2-49f7-813b-6fb44eb15116" />
 </a>
 
+Here is a chart explaining about a component through a theme can use tokens of components (and in the end raw tokens)
+
+<a href="https://github.com/user-attachments/assets/a8a4b082-f289-482f-ada3-22f28e4dad1d" title="Click to open the chart">
+<img width="882" alt="OUDS - iOS - Chart - Themes and components classes diagram (v1)" src="https://github.com/user-attachments/assets/a8a4b082-f289-482f-ada3-22f28e4dad1d" />
+</a>
+
 # Available themes
 
 Today two themes are avaialble but their definitions are still in progress:
