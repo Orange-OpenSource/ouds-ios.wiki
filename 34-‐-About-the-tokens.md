@@ -6,8 +6,8 @@ Tokens can be seen as atomic elements (but not with the same definition as in at
 
 A *component token* can be defined so as to be used in components and make the glue with semantic tokens or raw tokens. They must be overridable by themes. For example, a component token "button background" can point to a "danger information color" semantic token, pointing finaly to a "red color" raw tokens with a "#FF0000FF" String raw value.
 
-<a href="https://github.com/user-attachments/assets/b810193c-3b7e-42d6-892d-eeb9f43d24e5" title="Click to open the chart">
-<img width="1170" alt="OUDS - iOS - Chart - Component token classes diagram (v1)" src="https://github.com/user-attachments/assets/b810193c-3b7e-42d6-892d-eeb9f43d24e5" /></a>
+<a href="https://github.com/user-attachments/assets/b6f29f4e-f1da-46a4-86b1-297ac1b43a82" title="Click to open the chart">
+<img width="1170" alt="OUDS - iOS - Chart - Component token classes diagram (v2)" src="https://github.com/user-attachments/assets/b6f29f4e-f1da-46a4-86b1-297ac1b43a82" /></a>
 
 ## Semantic tokens
 
