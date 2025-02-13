@@ -25,8 +25,8 @@ No module yet.
 | Bullet List     |      |                  |               |               |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |                  |               |               |
 | Chip     |      |                  |               |               |
-| Checkbox only     |   soon   |                  |               |               |
-| Checkbox control item    |   soon   |                  |               |               |
+| Checkbox only     |     |                  |               |               |
+| Checkbox control item    |     |                  |               |               |
 | Input Text     |      |                  |               |               |
 | [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |                  |               |               |
 | List Item     |      |                  |               |               |
@@ -35,7 +35,7 @@ No module yet.
 | Select     |      |                  |               |               |
 | Skeleton     |      |                  |               |               |
 | Spinner    |      |                  |               |               |
-| Switch     |  soon    |                  |               |               |
+| Switch     |     |                  |               |               |
 | Tag     |      |                  |               |               |
 
 # 📀 Tokens
