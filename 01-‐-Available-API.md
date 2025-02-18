@@ -49,7 +49,7 @@ No module yet.
 | [Bullet List Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/bulletlistcomponenttokens)     |    0.10.0   |        0.11.0          |               |               |
 | [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |    0.9.0   |                  |               |               |
 | [Checkbox Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/checkboxcomponenttokens)     |    0.10.0   |      0.11.0      |               |               |
-| [Chip Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/chipcomponenttokens)     |    0.10.0   |      0.11.0      |     0.11.0          |               |
+| [Chip Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/chipcomponenttokens)     |    0.10.0   |      0.11.0      |               |               |
 | [Control Item Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/controlitemcomponenttokens)     |    0.11.0   |            |               |               |
 | [Input Text Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/inputtextcomponenttokens)     |    0.10.0   |                  |               |               |
 | [Link Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/linkcomponenttokens)     |    0.10.0   |       0.11.0           |               |               |
