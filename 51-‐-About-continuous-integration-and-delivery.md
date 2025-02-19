@@ -108,7 +108,6 @@ build_alpha:
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
-    - bundle exec fastlane check_missing_translations
     - bundle exec fastlane alpha commitHash:$IOS_APP_COMMIT_SHA issueNumber:"$IOS_ISSUE_NUMBER" # IOS_APP_COMMIT_SHA defined in prepare_alpha_environment phase script
   artifacts:
     expire_in: 1 week
@@ -166,7 +165,6 @@ build_beta_ios:
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
-    - bundle exec fastlane check_missing_translations
     - bundle exec fastlane beta commitHash:$IOS_APP_COMMIT_SHA
     # Creates tags dedicated to the CI/CD builds and TestFlight uploads using some commit hash, e.g. the last commit hash.
     # Will use first characters of the hash, but it might not be enough accurate because some commits may start with same value.
@@ -213,7 +211,6 @@ build_production:
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install
-    - bundle exec fastlane check_missing_translations
     - bundle exec fastlane prod upload:true
   artifacts:
     expire_in: 1 week
