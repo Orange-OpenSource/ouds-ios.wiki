@@ -25,7 +25,6 @@ No module yet.
 | Breadcrumb     |      |                  |               |               |
 | Bullet List     |      |                  |               |               |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |                  |               |               |
-
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |                  |               |               |
 | [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |                  |               |               |
 | Chip     |      |                  |               |               |
