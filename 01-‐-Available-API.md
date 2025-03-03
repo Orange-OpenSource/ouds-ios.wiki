@@ -21,12 +21,14 @@ No module yet.
 
 | Name                  | Added since | Last updated on | Deprecated since | Removed since |
 |-----------------------|-------------|-----------------|------------------|---------------|
+| Badge     |      |                  |               |               |
 | Breadcrumb     |      |                  |               |               |
 | Bullet List     |      |                  |               |               |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |                  |               |               |
-| Chip     |      |                  |               |               |
+
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |                  |               |               |
 | [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |                  |               |               |
+| Chip     |      |                  |               |               |
 | Input Text     |      |                  |               |               |
 | [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |                  |               |               |
 | List Item     |      |                  |               |               |
