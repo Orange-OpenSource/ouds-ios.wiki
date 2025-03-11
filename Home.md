@@ -43,6 +43,7 @@ If you want the technical details about the Swift Package, feel free to [use the
 * [About the components](https://github.com/Orange-OpenSource/ouds-ios/wiki/33-%E2%80%90-About-the-components)
 * [About the tokens](https://github.com/Orange-OpenSource/ouds-ios/wiki/34-%E2%80%90-About-the-tokens)
 * [About the rules for objects](https://github.com/Orange-OpenSource/ouds-ios/wiki/35-%E2%80%90-Rules-about-tokens,-themes,-components-and-modules)
+* [About the naming conventions of localizables](https://github.com/Orange-OpenSource/ouds-ios/wiki/36-%E2%80%90-Rules-about-wording-keys)
 
 #### 4 - Tests 🧪
 
