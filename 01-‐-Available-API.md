@@ -26,13 +26,16 @@ No module yet.
 | Bullet List     |      |                  |               |               |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |                  |               |               |
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |                  |               |               |
+| [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxindeterminate)    |   0.12.0  |                  |               |               |
 | [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |                  |               |               |
+| [Checkbox Item Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate)   |  0.12.0   |                  |               |               |
 | Chip     |      |                  |               |               |
 | Input Text     |      |                  |               |               |
 | [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |                  |               |               |
 | List Item     |      |                  |               |               |
 | Progress bar    |      |                  |               |               |
-| Radio button     |      |                  |               |               |
+| [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio     |  0.12.0    |                  |               |               |
+| [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem     |  0.12.0    |                  |               |               |
 | Select     |      |                  |               |               |
 | Skeleton     |      |                  |               |               |
 | Spinner    |      |                  |               |               |
