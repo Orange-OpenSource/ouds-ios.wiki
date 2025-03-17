@@ -50,7 +50,7 @@ Here are the files the *tokenator* cannot automatically update because cannot gu
 - `FontCompositeSemanticTokens` definitions in `OrangeTheme+FontCompositeSemanticTokens.swift`
 - `OrangeTheme+SemanticColorTokens.swift`
 - `ElevationCompositeRawToken` definitions in `ElevationRawTokens+Composites.swift`
-- `FontyRawTokens` definitions in `FontRawTokens+Composites.swift`
+- `FontRawTokens` definitions in `FontRawTokens+Composites.swift`
 - `ElevationRawTokens` composites definitions in `ElevationRawTokens+Composites.swift`
 - `FontRawTokens` composites definitions in `FontRawTokens+Composites.swift`
 
@@ -97,11 +97,13 @@ Here are the files _tokenator_ updates:
 - `BreadcrumbComponentTokens` definitions in `OrangeTheme+BreadcrumbComponentTokens.swift`
 - `BulletListComponentTokens` definitions in `OrangeTheme+BulletListComponentTokens.swift`
 - `ButtonComponentTokens` definitions in `OrangeTheme+ButtonComponentTokens.swift`
-- `CheckRadioComponentTokens` definitions in `OrangeTheme+CheckRadioComponentTokens.swift`
+- `CheckboxComponentTokens` definitions in `OrangeTheme+CheckboxComponentTokens.swift`
 - `ChipComponentTokens` definitions in `OrangeTheme+ChipComponentTokens.swift`
+- `ControlItemComponentTokens` definitions in `OrangeTheme+ControlItemComponentTokens.swift`
 - `InputTextComponentTokens` definitions in `OrangeTheme+InputTextComponentTokens.swift`
 - `LinkComponentTokens` definitions in `OrangeTheme+LinkComponentTokens.swift`
 - `ListItemComponentTokens` definitions in `OrangeTheme+ListItemComponentTokens.swift`
+- `RadioComponentTokens` definitions in `OrangeTheme+RadioComponentTokens.swift`
 - `SelectComponentTokens` definitions in `OrangeThemeSelectComponentTokens.swift`
 - `SkeletonComponentTokens` definitions in `OrangeTheme+SkeletonComponentTokens.swift`
 - `SwitchComponentTokens` definitions in `OrangeTheme+SwitchComponentTokens.swift`
