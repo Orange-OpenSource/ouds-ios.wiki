@@ -34,8 +34,8 @@ No module yet.
 | [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |                  |               |               |
 | List Item     |      |                  |               |               |
 | Progress bar    |      |                  |               |               |
-| [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio     |  0.12.0    |                  |               |               |
-| [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem     |  0.12.0    |                  |               |               |
+| [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio)     |  0.12.0    |                  |               |               |
+| [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem)     |  0.12.0    |                  |               |               |
 | Select     |      |                  |               |               |
 | Skeleton     |      |                  |               |               |
 | Spinner    |      |                  |               |               |
