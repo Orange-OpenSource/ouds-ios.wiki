@@ -8,7 +8,10 @@ Components are also explained [in the design system website](https://unified-des
 
 Available components are:
 - [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton/)
-<!--
-- [Checkbox control item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxcontrolitem/)
-- [Checkbox only](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxonly/) -->
+- [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem/)
+- [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate/)
+- [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem/)
+- [Checkbox Item Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate/)
 - [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink/)
+- [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio/)
+- [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem/)
