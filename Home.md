@@ -17,6 +17,8 @@ Maybe you were looking for some particular files or references:
 
 If you want the technical details about the Swift Package, feel free to [use the online web DocC documentation](https://ios.unified-design-system.orange.com/).
 
+You may also need to refer to [some ongoing discussions](https://github.com/Orange-OpenSource/ouds-ios/discussions).
+
 # Wiki sections
 
 #### 0 - FAQ ❓ and API 🆕
