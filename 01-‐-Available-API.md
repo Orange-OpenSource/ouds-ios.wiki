@@ -22,7 +22,6 @@ No module yet.
 | Name                  | Added since | Last updated on | Deprecated since | Removed since |
 |-----------------------|-------------|-----------------|------------------|---------------|
 | Badge     |      |                  |               |               |
-| Breadcrumb     |      |                  |               |               |
 | Bullet List     |      |                  |               |               |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       0.12.0           |               |               |
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |                  |               |               |
@@ -49,7 +48,7 @@ No module yet.
 | Name                  | Added since | Last updated on | Deprecated since | Removed since |
 |-----------------------|-------------|-----------------|------------------|---------------|
 | [Badge Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/badgecomponenttokens)     |    0.10.0   |       0.12.0           |               |               |
-| [Breadcrumb Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/breadcrumbcomponenttokens)     |    0.10.0   |        0.11.0          |               |               |
+| Breadcrumb Component Tokens    |    0.10.0   |        0.11.0          |               |        0.12.0       |
 | [Bullet List Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/bulletlistcomponenttokens)     |    0.10.0   |        0.11.0          |               |               |
 | [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |    0.9.0   |        0.11.0          |               |               |
 | [Checkbox Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/checkboxcomponenttokens)     |    0.10.0   |      0.12.0      |               |               |
