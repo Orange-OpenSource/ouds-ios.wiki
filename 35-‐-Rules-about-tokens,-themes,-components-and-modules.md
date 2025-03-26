@@ -17,6 +17,7 @@
 6. Semantic tokens can not be created (but technicaly possible if context outside OUDS Swift Package)
 7. Semantic tokens can be defined with raw tokens 
 8. Semantic tokens can be defined with semantic tokens
+9. Semantic tokens of colors for **repository** group must not be overridable
 
 # 3. Rules for component tokens
 
