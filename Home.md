@@ -45,7 +45,7 @@ You may also need to refer to [some ongoing discussions](https://github.com/Oran
 * [About the components](https://github.com/Orange-OpenSource/ouds-ios/wiki/33-%E2%80%90-About-the-components)
 * [About the tokens](https://github.com/Orange-OpenSource/ouds-ios/wiki/34-%E2%80%90-About-the-tokens)
 * [About the rules for objects](https://github.com/Orange-OpenSource/ouds-ios/wiki/35-%E2%80%90-Rules-about-tokens,-themes,-components-and-modules)
-* [About the naming conventions of localizables](https://github.com/Orange-OpenSource/ouds-ios/wiki/36-%E2%80%90-Rules-about-wording-keys)
+* [About the naming conventions](https://github.com/Orange-OpenSource/ouds-ios/wiki/36-%E2%80%90-Rules-about-naming-conventions)
 
 #### 4 - Tests 🧪
 
