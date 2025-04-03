@@ -24,7 +24,7 @@ We defined an *app*, named *Design System Toolbox (Swift)*. These are other apps
 
 # TestFlight
 
-The *Apple app* is used only for *TestFLight*, no production app will be shipped from there.
+The *Apple app* is used only for *TestFlight*, no production app will be shipped from there.
 This app is strongly related to an *App ID* used as *bundle identifier* in Xcode side: *com.orange.ouds.demoapp*.
 
 Teams for external tests have been defined so as to send alpha, beta or pseudo-production builds: *alpha-team*, *beta-team* and *public-access*. Contact us if you want to join the party!
@@ -41,9 +41,10 @@ We set the capabilities and permissions for this identifier if needed.
 # Certificates, devices and profiles
 
 For *alpha* and *beta* builds, we use the *debug mode* of Xcode.
-This mode defines the *signing strategy* to *automatically manage signing*. Thus, if developers want to compile the project, they will only need to be part of the *Apple Team*. If this feature is disabled, it will mean we will have to use each [*developer development certificate*](https://developer.apple.com/account/resources/certificates/list) to forge then a *mobile provisioning profile*. In the end, update the profile each time we onboard a new contributor.
+This mode defines the *signing strategy* to *automatically manage signing*. Thus, if developers want to compile the project, they will only need to be part of the *Apple Team*. If this feature is disabled, it will mean we will have to use each [*developer development certificate*](https://developer.apple.com/account/resources/certificates/list) to forge then a *mobile provisioning profile*. In the end, update the profile each time we onboard a new contributor. If people want to compile and anre not aprt of our *team* they are still able to use their own.
 
-For debug mode, automatic signing can suit your needs overall if you are several developers. Otherwise you can create the provisioning profile with the *App ID* (category *iOS App Development*) and the *develoment certificate* of all contributors.
+For debug mode, automatic signing can suit your needs overall if you are several developers.
+Otherwise you can create the provisioning profile with the *App ID* (category *iOS App Development*) and the *develoment certificate* of all contributors.
 
 For *production* builds, we use of course the Xcode release mode with the *automatically manage signing* feature disabled. Indeed we want to build the app for *AppStore* using a *mobile provisioning profile* with all the suitable configuration and signing certificates different to the debug mode.
 
