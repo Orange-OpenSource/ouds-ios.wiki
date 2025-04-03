@@ -110,13 +110,21 @@ It uses several environment variables which are defined in the *CI/CD* side (her
 # GiLab and settings
 
 Some environment variables are:
+- GITHUB_ACCESS_TOKEN = To use GitHub API for comments, source downloads
 - OUDS_APPLE_ISSUER_ID = Apple issuer identifier for TestFlight , unique to the *Apple Team*
 - OUDS_APPLE_KEY_ID = *TestFlight* [integration API](https://appstoreconnect.apple.com/access/integrations/api) key identifier to send things to *TestFlight*
 - OUDS_APPLE_KEY_CONTENT = *TestFlight* [integration API](https://appstoreconnect.apple.com/access/integrations/api) private key to send things to *TestFlight*
+- OUDS_BUILD_CERTIFICATE_BASE64 = base 64 encoded content of P12 certificate (i.e. containing private key), distribution certificate, from which mobile provisioning profile is generated
+- OUDS_BUILD_PROVISIONING_PROFILE_BASE64 = base 64 encoded content of mobile provisioning profile
+- OUDS_P12_PASSWORD = password of the P12 file
 - OUDS_DEVELOPER_BUNDLE_IDENTIFIER = *App ID* of the app to update
 - OUDS_DEVELOPER_PORTAL_TEAM_ID = The *Apple Team* ID use for *TestFlight*, like _MG2LSJNJB6_
 - OUDS_FASTLANE_APPLE_ID = The Apple identifier user for *Fastlane*, like the email address of the *Apple Team*
-
+- OUDS_KEYCHAIN_PASSWORD = Some random password for keychain defined then destroyed in pipeline
+- OUDS_MATTERMOST_HOOK_BOT_ICON_URL = Some URL of icon for Mattermost hook
+- OUDS_MATTERMOST_HOOK_BOT_NAME = Some name for Mattermost hook bot
+- OUDS_MATTERMOST_HOOK_URL = URL of the Mattermost hook to use for notification
+- OUDS_UPLOAD_STORE_URL = URL of internal API to submit app to AppStore
 ---
 
 There are several Apple team admins, and some of them are OUDS iOS maintainers. Contact them using their Orange email address and yours.
