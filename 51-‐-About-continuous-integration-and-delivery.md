@@ -466,13 +466,15 @@ The *production* builds are created with manual trigger of pipeline. It will be 
 
 # About CI/CD with GitHub Actions
 
-Because we host our library and demo app on GitHub, we need to be sure the code compiles and the tests pass befoire merging for example. We want also to be sure DCO is applied (even if not mandatory today) and if no secrets are leaked.
+Because we host our library and demo app on GitHub, we need to be sure the code compiles and the tests pass before merging for example. We want also to be sure DCO is applied (even if not mandatory today) and if no secrets are leaked.
 
-We use a *GitHub Actions* so as to define a workflow with some actions to build demo application and test the library.
-It will help use to ensure code on pull requests or being merged compiles and has all tests green.
-This workflow is defined in [this YAML](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/workflows/build-and-test.yml), and makes build, unit tests and UI tests. Keep in mind we may have [some troubles with UI tests](https://github.com/Orange-OpenSource/ouds-ios/issues/305).
+We use *GitHub Actions* so as to define a workflow with some actions to build demo application and test the library.
+It will help us to ensure code on pull requests or being merged compiles and has all tests green.
+This workflow is defined in [this YAML](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/workflows/build-and-test.yml), and makes build, unit tests and UI tests.
 
-We have also a *gitleaks* workflow making some scans on the code to loook fo secrets leaks, defined in [this YAML](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/workflows/gitleaks-action.yml).
+We have also a *gitleaks* workflow making some scans on the code to look fo secrets leaks, defined in [this YAML](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/workflows/gitleaks-action.yml).
+
+*SwiftLint* has its [own GitHub Actions workflow](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/workflows/swiftlint.yml) and also *Swift Polyglot* which look [for missing translations](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/workflows/check-localizables.yml).
 
 We use also two GitHub apps making controls on pull requests and defining wether or not prerequisites are filled or not.
 There is on control to check if [PR template are all defined ](https://github.com/stilliard/github-task-list-completed), and one if [DCO is applied](https://probot.github.io/apps/dco/).
