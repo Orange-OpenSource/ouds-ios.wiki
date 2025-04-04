@@ -551,3 +551,5 @@ We use also two GitHub apps making controls on pull requests and defining wether
 There is on control to check if [PR template are all defined ](https://github.com/stilliard/github-task-list-completed), and one if [DCO is applied](https://probot.github.io/apps/dco/).
 
 We do not use *GitHub Actions* for app building and shipping as their runers are too much volatile.
+
+You can get [details about certificate management on GitHub online in their documentation](https://docs.github.com/en/actions/use-cases-and-examples/deploying/installing-an-apple-certificate-on-macos-runners-for-xcode-development).
