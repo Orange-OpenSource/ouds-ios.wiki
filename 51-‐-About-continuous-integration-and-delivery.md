@@ -1,12 +1,10 @@
-Today we host the project fully in this GitHub repository. However, because we do not want to leave outside certificates and provisioning profiles, we keep these sensitive files in our own GitLab CI runners and use a dedicated project to make the alpha, beta and production builds.
-
-In the future, the demo app will be moved there so as to build it using both this public and open source repository (converted to a full Swift Package project) and internal private resources (like assets or brand elements).
+Today we host the project fully in this GitHub repository. However, because we do not want to leave outside certificates and provisioning profiles, we keep these sensitive files in our own mutualized GitLab CI runners and use a dedicated project to make the alpha, beta and production builds.
 
 # About CI/CD with GitLabCI
 
 You can setup in your side a _GitLab CI_ runner which can trigger some _Fastlane_ actions for example each night.
 However of course you will need _distribution certificate_ (in .p12 format with private key) and the _release provisioning profile_ in your runner keychain.
-Of course you will need also to fill secrets and environement variables. Do not expect use to share these secrets.
+Of course you will need also to fill secrets and environement variables. Do not expect us to share these secrets.
 
 ## GitLab CI pipeline
 
@@ -37,189 +35,249 @@ variables:
   PRODUCTION_BRANCH_TO_BUILD:
     value: "main"
     description: "Mandatory: The name of the branch to build as production version (default: main)"
+  PATH_TO_TMP:
+    value: "./tmp/ouds"
+    description: "Mandatory: The path to the temporary folder where sources and artefacts can be found (default : ./tmp/ouds)"
   PATH_TO_IPA:
-    value: "./tmp/ouds-ios/DesignToolbox/build/DesignToolbox.ipa"
-    description: "Mandatory: The path to get the IPA for artifacts (default: ./tmp/ouds-ios/DesignToolbox/build/DesignToolbox.ipa)"
+    value: "ouds-ios/DesignToolbox/build/Design System Toolbox.ipa"
+    description: "Mandatory: The path relative to $PATH_TO_TMP to get the IPA for artifacts (default: ouds-ios/DesignToolbox/build/Design System Toolbox.ipa)"
   PATH_TO_ZIP:
-    value: "./tmp/ouds-ios/DesignToolbox/build/oudsApp.zip"
-    description: "Mandatory: The path to get the ZIP for artifacts (default: ./tmp/ouds-ios/DesignToolbox/build/oudsApp.zip)"
+    value: "ouds-ios/DesignToolbox/build/oudsApp.zip"
+    description: "Mandatory: The path relative to $PATH_TO_TMP to get the ZIP for artifacts (default: ouds-ios/DesignToolbox/build/oudsApp.zip"
+  PATH_TO_DSYM:
+    value: "ouds-ios/DesignToolbox/build/Design System Toolbox.app.dSYM.zip"
+    description: "Mandatory: The path relative to $PATH_TO_TMP to get the dSYM ZIP (default: ouds-ios/DesignToolbox/build/Design System Toolbox.app.dSYM.zip"
   PATH_TO_APP_SOURCES:
-    value: "./DesignToolbox"
-    description: "Mandatory: The path where the sources to build are (default: ./DesignToolbox)"
+    value: "DesignToolbox"
+    description: "Mandatory: The path relative to $PATH_TO_TMP/$GITHUB_REPOSITORY_NAME where the sources to build are (default: DesignToolbox)"
 
 # All stages for alpha, beta, production builds and releases
 stages:
-  - prepare-alpha
   - test-alpha
   - build-alpha
-  - prepare-beta
   - test-beta
   - build-beta
-  - prepare-production
   - build-production
+
+# Common to all builds
+# Use shared runner exposed internally (IMAGE_OF_INTERNAL_MACOS_RUNNER)
+# Use if needed your own image if relevant or tag
+.common:
+  image: $IMAGE_OF_INTERNAL_MACOS_RUNNER
+  tags:
+    - graas-macos
+
+# Prepares environment with provisioning profiles and certificates
+# You might not use this common job if you are on a local computer or not on SaaS like cloud, Tart, etc.
+.setup_keychain:
+  variables:
+    TART_EXECUTOR_HOST_DIR: "true"
+  before_script:
+    # Prepare keychain
+    - echo "🍊📜 Begin install certificate and provisioning profile"
+    - CERTIFICATE_PATH=$TMPDIR/certificate.p12
+    - echo -n "$OUDS_BUILD_CERTIFICATE_BASE64" | base64 --decode -o $CERTIFICATE_PATH
+    - PROVISIONING_PROFILE_PATH=$TMPDIR/provisioning_profile.mobileprovision
+    - KEYCHAIN_PATH=$TMPDIR/app-signing.keychain-db
+    # Create certificate and provisioning profile into files from base 64
+    - echo -n "$OUDS_BUILD_CERTIFICATE_BASE64" | base64 --decode -o $CERTIFICATE_PATH
+    - echo -n "$OUDS_BUILD_PROVISIONING_PROFILE_BASE64" | base64 --decode -o $PROVISIONING_PROFILE_PATH
+    # Create keychain
+    - security create-keychain -p "$OUDS_KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+    - security set-keychain-settings -lut 21600 $KEYCHAIN_PATH
+    - security unlock-keychain -p "$OUDS_KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+    # Import certificate to keychain
+    - security import $CERTIFICATE_PATH -P "$OUDS_P12_PASSWORD" -A -t cert -f pkcs12 -k $KEYCHAIN_PATH
+    - 'security set-key-partition-list -S apple-tool:,apple: -k "$OUDS_KEYCHAIN_PASSWORD" $KEYCHAIN_PATH'
+    - security list-keychain -d user -s $KEYCHAIN_PATH
+    # Install provisioning profile
+    - mkdir -p ~/Library/MobileDevice/Provisioning\ Profiles
+    - cp $PROVISIONING_PROFILE_PATH ~/Library/MobileDevice/Provisioning\ Profiles
+    - echo "🍊📜 End install certificate and provisioning profile"
+
+# All jobs bellow for alpha, beta and production
+# TODO: Factorize jobs because scripts contain the same prerequisites (Shell scripts, etc)
 
 # -------------------
 # Alpha releases
 # Dedicated branch to build on ask, triggered manualy, without Git tags
 
-.common_alpha:
-  tags:
-    - xcode16 # Must match of course a registered and enabled runner with this label and Xcode 16 installed
-
-.common_alpha_ios:
-  extends: .common_alpha
-  before_script:
-    # Job fails with allowed error code if IOS_APP_COMMIT_SHA environment variable does not exist.
-    # This IOS_APP_COMMIT_SHA variable is defined as environement variable in prepare-build-environment.sh
-    - if [[ -z "$IOS_APP_COMMIT_SHA" ]]; then exit 81680085; fi
-    - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA 
-    - cd tmp/$GITHUB_REPOSITORY_NAME
-  allow_failure:
-    exit_codes: 81680085
-
-prepare_alpha_environment:
-  extends: .common_alpha
-  stage: prepare-alpha
-  script: ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $ALPHA_BRANCH_TO_BUILD
-  artifacts:
-    reports:
-      dotenv: .env
-  when: manual    
-
-test_alpha_ios:
-  extends: .common_alpha_ios
+test_alpha:
+  extends: 
+    - .common
   stage: test-alpha
-  needs: [prepare_alpha_environment]  
   script:
+    # Check environment variabmes
+    - echo "🍊🔨 Preparing environment"
+    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $ALPHA_BRANCH_TO_BUILD
+    - echo "🍊🔨 Environment prepared"
+    # Download sources
+    - echo "🍊🔨 Downloading sources from GitHub repository"
+    - ENV_FILE_PATH=`realpath .env`
+    - IOS_APP_COMMIT_SHA=`grep 'IOS_APP_COMMIT_SHA' $ENV_FILE_PATH | cut -d '=' -f2` 
+    - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA
+    - echo "🍊🔨 Things downloaded"  
+    # Build and test
+    - echo "🍊🔨 Testing alpha"  
+    - cd "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME"
     - bundle install
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
     - bundle exec fastlane ios test
     - bundle exec fastlane test_ui
-
+    - echo "🍊🔨 Testing alpha completed"
+  when: manual    
+  
 build_alpha:
-  extends: .common_alpha_ios
+  extends: 
+    - .common
+    - .setup_keychain
   stage: build-alpha
-  needs: [prepare_alpha_environment]  
+  needs: [test_alpha]
   script:
-    - pwd
+    # Check environment variabmes
+    - echo "🍊🔨 Preparing environment"
+    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $ALPHA_BRANCH_TO_BUILD
+    - echo "🍊🔨 Environment prepared"
+    # Download sources
+    - echo "🍊🔨 Downloading sources from GitHub repository"
+    - ENV_FILE_PATH=`realpath .env`
+    - IOS_APP_COMMIT_SHA=`grep 'IOS_APP_COMMIT_SHA' $ENV_FILE_PATH | cut -d '=' -f2` 
+    - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA
+    - echo "🍊🔨 Things downloaded"  
+    # Build and upload  
+    - echo "🍊🔨 Building alpha"
+    - cd "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME"
     - bundle install
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
-    - bundle exec fastlane alpha commitHash:$IOS_APP_COMMIT_SHA issueNumber:"$IOS_ISSUE_NUMBER" # IOS_APP_COMMIT_SHA defined in prepare_alpha_environment phase script
+    - bundle exec fastlane alpha commitHash:$IOS_APP_COMMIT_SHA issueNumber:"$ALPHA_ISSUES_NUMBERS"
+    - echo "🍊🔨 Building alpha done"
   artifacts:
     expire_in: 1 week
+    when: always
     paths:
-      - $PATH_TO_IPA
-      - $PATH_TO_ZIP
-
+      - $PATH_TO_TMP/$PATH_TO_IPA
+      - $PATH_TO_TMP/$PATH_TO_DSYM
+      - $PATH_TO_TMP/$PATH_TO_ZIP    
+  
 # -------------------
 # Beta releases
 # develop branch to build nightly with dedicated tags
 
 .common_beta:
+  image: ospc-graas-virt-oci-stable.repos.tech.orange/macos-sequoia-xcode:16.2
   tags:
-    - xcode16 # Must match of course a registered and enabled runner with this label and Xcode 16 installed
+    - graas-macos
   rules:
     - if: $CI_PIPELINE_SOURCE == "schedule" # Only scheduled pipeline needed
 
-.common_beta_ios:
-  extends: .common_beta
-  before_script:
-    # Job fails with allowed error code if IOS_APP_COMMIT_SHA environment variable does not exist.
-    # This IOS_APP_COMMIT_SHA variable is defined as environement variable in prepare-build-environment.sh
-    - if [[ -z "$IOS_APP_COMMIT_SHA" ]]; then exit 81680085; fi
-    - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA 
-    - cd tmp/$GITHUB_REPOSITORY_NAME
-  allow_failure:
-    exit_codes: 81680085
-
-prepare_beta_environment:
-  extends: .common_beta
-  stage: prepare-beta
-  script: ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $BETA_BRANCH_TO_BUILD
-  artifacts:
-    reports:
-      dotenv: .env
-  
-test_beta_ios:
-  extends: .common_beta_ios
+test_beta:
+  extends: 
+    - .common_beta
+    - .setup_keychain
   stage: test-beta
-  needs: [prepare_beta_environment]  
   script:
+    # Check environment variabmes
+    - echo "🍊🔨 Preparing environment"
+    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME develop
+    - echo "🍊🔨 Environment prepared"
+    # Download sources
+    - echo "🍊🔨 Downloading sources from GitHub repository"
+    - ENV_FILE_PATH=`realpath .env`
+    - IOS_APP_COMMIT_SHA=`grep 'IOS_APP_COMMIT_SHA' $ENV_FILE_PATH | cut -d '=' -f2` 
+    - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA
+    - echo "🍊🔨 Things downloaded"  
+    # Build and test
+    - echo "🍊🔨 Testing beta"
+    - cd "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME"
     - bundle install
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
     - bundle exec fastlane ios test
     - bundle exec fastlane test_ui
+    - echo "🍊🔨 Testing completed"   
 
-build_beta_ios:
-  extends: .common_beta_ios
+build_beta:
+  extends: 
+    - .common_beta
+    - .setup_keychain
   stage: build-beta
-  needs: [prepare_beta_environment]  
+  needs: [test_beta]  
   script:
+    # Check environment variabmes
+    - echo "🍊🔨 Preparing environment"
+    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME develop
+    - echo "🍊🔨 Environment prepared"
+    # Download sources
+    - echo "🍊🔨 Downloading sources from GitHub repository"
+    - ENV_FILE_PATH=`realpath .env`
+    - IOS_APP_COMMIT_SHA=`grep 'IOS_APP_COMMIT_SHA' $ENV_FILE_PATH | cut -d '=' -f2` 
+    - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA
+    - echo "🍊🔨 Things downloaded"  
+    # Build and upload
+    - echo "🍊🔨 Building beta"  
+    - cd "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME"
     - bundle install
+    - brew install peripheryapp/periphery/periphery
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
     - bundle exec fastlane ios check_dead_code
     - bundle exec fastlane beta commitHash:$IOS_APP_COMMIT_SHA
+    - echo "🍊🔨 Building beta done"
     # Creates tags dedicated to the CI/CD builds and TestFlight uploads using some commit hash, e.g. the last commit hash.
     # Will use first characters of the hash, but it might not be enough accurate because some commits may start with same value.
   artifacts:
     expire_in: 1 week
+    when: always
     paths:
-      - $PATH_TO_IPA
-      - $PATH_TO_ZIP
+      - $PATH_TO_TMP/$PATH_TO_IPA
+      - $PATH_TO_TMP/$PATH_TO_DSYM
+      - $PATH_TO_TMP/$PATH_TO_ZIP            
 
 # -------------------
 # Production releases
 # main branch to build on ask
 
-.common_prod:
-  tags:
-    - xcode16 # Must match of course a registered and enabled runner with this label and Xcode 16 installed
-
-.common_prod_ios:
-  extends: .common_prod
-  before_script:
-    # Job fails with allowed error code if IOS_APP_COMMIT_SHA environment variable does not exist.
-    # This IOS_APP_COMMIT_SHA variable is defined as environement variable in prepare-build-environment.sh
-    - if [[ -z "$IOS_APP_COMMIT_SHA" ]]; then exit 81680085; fi
-    - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA 
-    - cd tmp/$GITHUB_REPOSITORY_NAME
-  allow_failure:
-    exit_codes: 81680085
-
-prepare_production_environment:
-  extends: .common_prod
-  stage: prepare-production
-  script: ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $PRODUCTION_BRANCH_TO_BUILD
-  artifacts:
-    reports:
-      dotenv: .env
-  when: manual      
-  
 build_production:
-  extends: .common_prod_ios
+  extends: 
+    - .common
+    - .setup_keychain
   stage: build-production
-  needs: [prepare_production_environment]
   script:
+    # Check environment variabmes
+    - echo "🍊🔨 Preparing environment"
+    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME main
+    - echo "🍊🔨 Environment prepared"
+    # Download sources
+    - echo "🍊🔨 Downloading sources from GitHub repository"
+    - ENV_FILE_PATH=`realpath .env`
+    - IOS_APP_COMMIT_SHA=`grep 'IOS_APP_COMMIT_SHA' $ENV_FILE_PATH | cut -d '=' -f2` 
+    - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA 
+    - echo "🍊🔨 Things downloaded"  
+    # Build and upload
+    - echo "🍊🔨 Building production"
+    - cd "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME"
     - bundle install
+    - brew install peripheryapp/periphery/periphery
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install
     - bundle exec fastlane ios check_dead_code
     - bundle exec fastlane prod upload:true
-  artifacts:
-    expire_in: 1 week
-    paths:
-      - $PATH_TO_IPA
-      - $PATH_TO_ZIP
+    - echo "🍊🔨 Building production done"
   when: manual
+  artifacts:
+    expire_in: 3 weeks
+    when: always
+    paths:
+      - $PATH_TO_TMP/$PATH_TO_IPA
+      - $PATH_TO_TMP/$PATH_TO_DSYM
+      - $PATH_TO_TMP/$PATH_TO_ZIP    
 ```
 
 ## Prepare environement build Shell script
@@ -310,19 +368,31 @@ fi
 # Check main environment variables (defined in GitLab project settings)
 # ---------------------------------------------------------------------
 
+# Apple glue
 Assert "OUDS_APPLE_ISSUER_ID" "$OUDS_APPLE_ISSUER_ID"
+Assert "OUDS_APPLE_KEY_ID" "$OUDS_APPLE_KEY_ID"
 Assert "OUDS_APPLE_KEY_CONTENT" "$OUDS_APPLE_KEY_CONTENT"
+Assert "OUDS_FASTLANE_APPLE_ID" "$OUDS_FASTLANE_APPLE_ID"
+Assert "OUDS_DEVELOPER_PORTAL_TEAM_ID" "$OUDS_DEVELOPER_PORTAL_TEAM_ID"
 Assert "OUDS_DEVELOPER_BUNDLE_IDENTIFIER" "$OUDS_DEVELOPER_BUNDLE_IDENTIFIER"
+Assert "OUDS_BUILD_CERTIFICATE_BASE64" "$OUDS_BUILD_CERTIFICATE_BASE64"
+Assert "OUDS_BUILD_PROVISIONING_PROFILE_BASE64" "$OUDS_BUILD_PROVISIONING_PROFILE_BASE64"
+Assert "OUDS_P12_PASSWORD" "$OUDS_P12_PASSWORD"
+Assert "OUDS_KEYCHAIN_PASSWORD" "$OUDS_KEYCHAIN_PASSWORD"
+
+# Mattermost hook
 Assert "OUDS_MATTERMOST_HOOK_URL" "$OUDS_MATTERMOST_HOOK_URL"
 Assert "OUDS_MATTERMOST_HOOK_BOT_NAME" "$OUDS_MATTERMOST_HOOK_BOT_NAME"
 Assert "OUDS_MATTERMOST_HOOK_BOT_ICON_URL" "$OUDS_MATTERMOST_HOOK_BOT_ICON_URL"
-Assert "OUDS_FASTLANE_APPLE_ID" "$OUDS_FASTLANE_APPLE_ID"
-Assert "OUDS_DEVELOPER_PORTAL_TEAM_ID" "$OUDS_DEVELOPER_PORTAL_TEAM_ID"
-Assert "OUDS_APPLE_KEY_ID" "$OUDS_APPLE_KEY_ID"
+
+# For comments, tags, etc.
 Assert "GITHUB_ACCESS_TOKEN" "$GITHUB_ACCESS_TOKEN"
+
+# OMA upload
 Assert "OUDS_UPLOAD_STORE_URL" "$OUDS_UPLOAD_STORE_URL"
 
-Check "IOS_ISSUE_NUMBER" "$IOS_ISSUE_NUMBER"
+# Non mandatory checks
+Check "ALPHA_ISSUES_NUMBERS" "$ALPHA_ISSUES_NUMBERS"
 
 # Get last commit hash
 # --------------------
@@ -344,15 +414,13 @@ else
 fi
 
 echo "IOS_APP_COMMIT_SHA=$release_commit_sha" >> .env # Store environment variables for GitLab jobs
-IOS_APP_COMMIT_SHA="$release_commit_sha"
-export IOS_APP_COMMIT_SHA
 
 echo "✅ It seems all environment variables are defined, let's continue"
 ```
 
 ## GitHub download Shell script
 
-The fllowing script will download the source from GitHub with the workspace prepared by the previous script.
+The following script will download the source from GitHub with the workspace prepared by the previous script.
 
 ```shell
 #!/usr/bin/env bash
@@ -403,19 +471,22 @@ fi
 
 echo "Downloading $GITHUB_ORGA_NAME/$GITHUB_REPO_NAME repository at $COMMIT_SHA"
 
-TMP_DIR_PATH="tmp"
+TMP_DIR_PATH="tmp/ouds"
 if [ -d $TMP_DIR_PATH ]; then
     echo "Delete old temp directory"
     rm -rf $TMP_DIR_PATH
 fi
 
+echo "Sources will be downloaded at: '$TMP_DIR_PATH'"
+
 # No need to clone the Git repository which can be quite heavy.
 # Using also SSH implies to have proxy settings allowing this protocol and to use private key
 # but some developers of OUDS iOS are GitHub organization admins, thus their private key are much to powerfull
-# and their use is too hazardous
+# and their use is too hazardous.
+# Script can be used in runners and VM in the cloud, so HTTP API is enough and reliable.
 
 echo "Create new temp directory"
-mkdir "$TMP_DIR_PATH"
+mkdir -p "$TMP_DIR_PATH"
 
 ZIP_FILE_PATH="$TMP_DIR_PATH/$GITHUB_REPO_NAME.zip"
 HEADERS=(-L -H "Accept: application/vnd.github+json" -H "Authorization: Bearer $GITHUB_ACCESS_TOKEN" -H "X-GitHub-Api-Version: 2022-11-28")
@@ -478,3 +549,5 @@ We have also a *gitleaks* workflow making some scans on the code to look fo secr
 
 We use also two GitHub apps making controls on pull requests and defining wether or not prerequisites are filled or not.
 There is on control to check if [PR template are all defined ](https://github.com/stilliard/github-task-list-completed), and one if [DCO is applied](https://probot.github.io/apps/dco/).
+
+We do not use *GitHub Actions* for app building and shipping as their runers are too much volatile.
