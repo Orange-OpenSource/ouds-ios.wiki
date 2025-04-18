@@ -40,6 +40,10 @@
 7. A theme can be not overridable to prevent to have subthemes
 8. A theme can be defined outside OUDS Swift Package, open source or not
 
+# 4. Rules for demo application
+
+1. The demo application must reflect what the library provides without additional features (except legals)
+
 <!--
 - Rajouter des règles sur les assets propres aux thèmes
 - Rajouter des règles sur les composants
