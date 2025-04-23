@@ -147,7 +147,7 @@ Accessibility of icon button in top bar:
 
 Because UIKit is not available on macOS, the `swift package generate-documentation` command from *swift-docc-plugin* fail to build the documentation.
 Thus, to still be able to build the documentation, any import and use of UIKit must be on-build-time conditioned.
-See discussion #626
+See discussion [#626](https://github.com/Orange-OpenSource/ouds-ios/discussions/626)
 
 ```swift
 // Don't
