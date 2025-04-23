@@ -142,3 +142,19 @@ CGU menu in the about screen of the app:
 Accessibility of icon button in top bar:
 - "app_topBar" + "palette" + "button" + "a11y"
 - *app_topBar_palette_button_a11y*
+
+# Use of UIKit
+
+Because UIKit is not available on macOS, the `swift package generate-documentation` command from *swift-docc-plugin* fail to build the documentation.
+Thus, to still be able to build the documentation, any import and use of UIKit must be on-build-time conditioned.
+See discussion #626
+
+```swift
+// Don't
+import UIKit
+
+// Do
+#if canImport(UIKit)
+    import UIKit
+#endif
+```
