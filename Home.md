@@ -57,5 +57,5 @@ You may also need to refer to [some ongoing discussions](https://github.com/Oran
 * [About versions, releases and builds](https://github.com/Orange-OpenSource/ouds-ios/wiki/50-%E2%80%90-About-versions,-releases-and-builds)
 * [About continuous integration and delivery](https://github.com/Orange-OpenSource/ouds-ios/wiki/51-%E2%80%90-About-continuous-integration-and-delivery)
 * [About changelog, release notes and hooks](https://github.com/Orange-OpenSource/ouds-ios/wiki/52-%E2%80%90-About-changelog,-release-notes-and-hooks)
-* [About the documentation](https://github.com/Orange-OpenSource/ouds-ios/wiki/53-%E2%80%90-About-the-documentation)
+* [About the documentation](https://github.com/Orange-OpenSource/ouds-ios/wiki/54-%E2%80%90-About-the-documentation)
 * [About Apple magic](https://github.com/Orange-OpenSource/ouds-ios/wiki/53-%E2%80%90-About-Apple-magic)
