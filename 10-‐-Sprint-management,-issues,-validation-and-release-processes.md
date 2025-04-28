@@ -14,6 +14,11 @@ The release consists of defining a GitHub release and an associated tag. The dem
 
 ## Issues and board
 
+An issue clsoed you not have new comments furthermore if its associateds pull request has been merged.
+If a bug occured after the merge and beta or prod release, another issue must be created.
+If there are questions about the issue or discussions about how ti can be improved, a discussion must be opened in [ideas](https://github.com/Orange-OpenSource/ouds-ios/discussions/categories/ideas) or[Q/A](https://github.com/Orange-OpenSource/ouds-ios/discussions/categories/q-a).
+In other words: do not flood or spam closed issues.
+
 A [GitHub project](https://github.com/orgs/Orange-OpenSource/projects/40) exists at the organization level with also a focus on [the iOS project](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
 In that board, you will find several columns:
 - **No status** for issues without statuses, we did not check them yet
