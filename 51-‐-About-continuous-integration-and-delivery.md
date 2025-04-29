@@ -126,6 +126,7 @@ test_alpha:
     - bundle exec pod install --repo-update
     - bundle exec fastlane ios test
     - bundle exec fastlane test_ui
+    - bundle exec fastlane test_snapshots
     - echo "🍊🔨 Testing alpha completed"
   when: manual    
   
@@ -199,6 +200,7 @@ test_beta:
     - bundle exec pod install --repo-update
     - bundle exec fastlane ios test
     - bundle exec fastlane test_ui
+    - bundle exec fastlane test_snapshots
     - echo "🍊🔨 Testing completed"   
 
 build_beta:
