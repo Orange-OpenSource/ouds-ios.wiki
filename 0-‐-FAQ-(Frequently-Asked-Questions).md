@@ -75,7 +75,7 @@ flowchart TD
 
 With version [0.13.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.13.0) we provide:
 - 1,883 tokens (430 core raw tokens, 22 Orange brand raw tokens, 1064 core semantic tokens, 367 core component tokens)
-- 10 components
+- 18 components
 
 You can find below a Python script to compute the number of tokens and components.
 
