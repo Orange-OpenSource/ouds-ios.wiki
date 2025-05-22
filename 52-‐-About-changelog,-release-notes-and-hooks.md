@@ -50,7 +50,9 @@ You can also, if you want and are used to hooks, add commit hook for conventiona
 We try also to apply [keep a changelog](https://keepachangelog.com/en/1.0.0/), and [semantic versioning](https://semver.org/spec/v2.0.0.html) both with [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
 You can generate a `RELEASE_NOTE.md` file using your Git history and [git cliff](https://git-cliff.org/) tool.
-A [template is available in the repo](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/cliff.toml).
+
+> [!TIP]
+> A [template is available in the repo](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/cliff.toml).
 
 Then run the following command to build a release note from tag1 to tag2 (or HEAD if tag2 does not exist):
 ```shell
