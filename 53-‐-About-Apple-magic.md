@@ -20,7 +20,7 @@ Want to manage that? Go to [developer.apple.com](https://developer.apple.com/acc
 
 # The Design System Toolbox app
 
-We defined an *app*, named *Design System Toolbox (Swift)*. These are other apps named _Design Toolbox Flutter *_ related to the OUDS [Flutter library](https://github.com/Orange-OpenSource/ouds-flutter).
+We defined an *app*, named *Design System Toolbox (Swift)*. These are other apps named _Design Toolbox Flutter_ related to the OUDS [Flutter library](https://github.com/Orange-OpenSource/ouds-flutter).
 
 # TestFlight
 
@@ -41,10 +41,10 @@ We set the capabilities and permissions for this identifier if needed.
 # Certificates, devices and profiles
 
 For *alpha* and *beta* builds, we use the *debug mode* of Xcode.
-This mode defines the *signing strategy* to *automatically manage signing*. Thus, if developers want to compile the project, they will only need to be part of the *Apple Team*. If this feature is disabled, it will mean we will have to use each [*developer development certificate*](https://developer.apple.com/account/resources/certificates/list) to forge then a *mobile provisioning profile*. In the end, update the profile each time we onboard a new contributor. If people want to compile and anre not aprt of our *team* they are still able to use their own.
+This mode defines the *signing strategy* to *automatically manage signing*. Thus, if developers want to compile the project, they will only need to be part of the *Apple Team*. If this feature is disabled, it will mean we will have to use each [*developer development certificate*](https://developer.apple.com/account/resources/certificates/list) to forge then a *mobile provisioning profile*. In the end, update the profile each time we onboard a new contributor. If people want to compile and are not part of our *team* they are still able to use their own.
 
 For debug mode, automatic signing can suit your needs overall if you are several developers.
-Otherwise you can create the provisioning profile with the *App ID* (category *iOS App Development*) and the *develoment certificate* of all contributors.
+Otherwise you can create the provisioning profile with the *App ID* (category *iOS App Development*) and the *development certificate* of all contributors.
 
 For *production* builds, we use of course the Xcode release mode with the *automatically manage signing* feature disabled. Indeed we want to build the app for *AppStore* using a *mobile provisioning profile* with all the suitable configuration and signing certificates different to the debug mode.
 
@@ -110,7 +110,6 @@ It uses several environment variables which are defined in the *CI/CD* side (her
 # GiLab and settings
 
 Some environment variables are:
-- GITHUB_ACCESS_TOKEN = To use GitHub API for comments, source downloads
 - OUDS_APPLE_ISSUER_ID = Apple issuer identifier for TestFlight , unique to the *Apple Team*
 - OUDS_APPLE_KEY_ID = *TestFlight* [integration API](https://appstoreconnect.apple.com/access/integrations/api) key identifier to send things to *TestFlight*
 - OUDS_APPLE_KEY_CONTENT = *TestFlight* [integration API](https://appstoreconnect.apple.com/access/integrations/api) private key to send things to *TestFlight*
@@ -121,9 +120,6 @@ Some environment variables are:
 - OUDS_DEVELOPER_PORTAL_TEAM_ID = The *Apple Team* ID use for *TestFlight*, like _MG2LSJNJB6_
 - OUDS_FASTLANE_APPLE_ID = The Apple identifier user for *Fastlane*, like the email address of the *Apple Team*
 - OUDS_KEYCHAIN_PASSWORD = Some random password for keychain defined then destroyed in pipeline
-- OUDS_MATTERMOST_HOOK_BOT_ICON_URL = Some URL of icon for Mattermost hook
-- OUDS_MATTERMOST_HOOK_BOT_NAME = Some name for Mattermost hook bot
-- OUDS_MATTERMOST_HOOK_URL = URL of the Mattermost hook to use for notification
 - OUDS_UPLOAD_STORE_URL = URL of internal API to submit app to AppStore
 ---
 
