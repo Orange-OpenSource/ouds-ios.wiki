@@ -10,7 +10,8 @@ Of course you will need also to fill secrets and environement variables. Do not 
 
 You can copy/paste this file to define your YAML for GitLab CI.
 
-```yaml# Software Name: OUDS iOS
+```yaml
+# Software Name: OUDS iOS
 # SPDX-FileCopyrightText: Copyright (c) Orange SA
 # SPDX-License-Identifier: MIT
 #
