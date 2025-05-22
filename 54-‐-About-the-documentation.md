@@ -9,5 +9,7 @@ To run the script:
 ./generateWebDocumentation.sh --libversion=X.Y.Z --usegit
 ```
 
-Use of UIKit must be on-build-time conditioned. The possibility to merge all targets is still experimental.
-More details at [#626](https://github.com/Orange-OpenSource/ouds-ios/discussions/626).
+> [!CAUTION]
+> Use of UIKit must be on-build-time conditioned.
+> The possibility to merge all targets is still experimental.
+> More details at [#626](https://github.com/Orange-OpenSource/ouds-ios/discussions/626).
