@@ -66,7 +66,6 @@ stages:
   - build-production
 
 # Common to all builds
-# Use runner exposed at GitLab DIOD
 # Use if needed your own image if relevant or tag
 # -----------------------------------------------
 
@@ -81,22 +80,6 @@ stages:
     - $TAGS_FOR_YOUR_RUNNERS
   rules:
     - if: $CI_PIPELINE_SOURCE == "schedule" # Only scheduled pipeline needed
-
-# Common to all builds
-# Local runners in Blagnac
-# ------------------------
-
-#.common:
-#  tags:
-#    - xcode16
-
-# Common to all builds
-# Local runners in Blagnac
-#common_beta:
-#  tags:
-#    - xcode16
-#  rules:
-#    - if: $CI_PIPELINE_SOURCE == "schedule"
 
 # Prepares environment with provisioning profiles and certificates
 # You should not use this common job if you are on a local computer or not on SaaS like cloud, Tart, etc.
