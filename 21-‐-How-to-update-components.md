@@ -2,11 +2,17 @@ Before all, if you plan to add new components, contact the design team before so
 
 ## Create an issue
 
-We need to trace any modifications, that is the reason why we need issues. You should [use the dedicated issue template](https://github.com/Orange-OpenSource/ouds-ios/issues/new?template=component_update.yml).
+We need to trace any modifications, that is the reason why we need issues.
+
+> [!NOTE]
+> You should [use the dedicated issue template](https://github.com/Orange-OpenSource/ouds-ios/issues/new?template=component_update.yml).
 
 ## Submit a clean pull request
 
-You may have to update several parts of the library to have a good implementation of the components. Please, refer to [CONTRIBUTING](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/CONTRIBUTING.md) and [DEVELOP](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md).
+You may have to update several parts of the library to have a good implementation of the components. 
+
+> [!NOTE]
+> Please, refer to [CONTRIBUTING](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/CONTRIBUTING.md) and [DEVELOP](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md).
 
 ## Things to not forget
 
