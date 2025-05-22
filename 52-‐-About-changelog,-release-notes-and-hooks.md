@@ -40,149 +40,24 @@ Signed-off-by: Second author firstname and lastname <second author email>
 
 ## Git hooks
 
-You can also, if you want and are used to hooks, add a commit hook locally on your computer to check commit messages before saving them.
-To do that create first a hook and give to it execution grant:
-
-```shell
-touch .git/hooks/commit-msg
-chmod u+x .git/hooks/commit-msg
-```
-
-Then add the following code in `commit-msg`:
-
-```shell
-#!/bin/bash
-
-# Define patterns for commit message prefixes
-# All these prefixes must of course match the rules define for commits parsers in some the cliff.toml files
-# for CHANGELOG / RELEASE NOTE generation
-# See https://www.conventionalcommits.org/en/v1.0.0/
-PATTERN_SECTION_ADDED="feat:|chore: add"
-PATTERN_SECTION_REMOVED="refactor: remove|refactor: delete|chore: remove|chore: delete"
-PATTERN_SECTION_DEPRECATED="refactor\(deprecated\):|chore\(deprecated\)"
-PATTERN_SECTION_FIXED="fix:"
-PATTERN_SECTION_SECURITY="fix\(security\):"
-PATTERN_SECTION_BREAKING="feat!:|chore!:|refactor!:|fix!:"
-PATTERN_SECTION_CHANGED="build:|chore:|ci:|docs:|style:|refactor:|perf:|test:"
-
-# All acceptable patterns
-COMMIT_PREFIX_PATTERN="^($PATTERN_SECTION_ADDED|$PATTERN_SECTION_REMOVED|$PATTERN_SECTION_DEPRECATED|$PATTERN_SECTION_FIXED|$PATTERN_SECTION_SECURITY|$PATTERN_SECTION_BREAKING|$PATTERN_SECTION_CHANGED)"
-
-INPUT_FILE=$1
-COMMIT_MESSAGE=`head -n1 $INPUT_FILE`
-if ! [[ "$COMMIT_MESSAGE" =~ $COMMIT_PREFIX_PATTERN ]]; then
-    echo "Bad commit message, it must match one of the following patterns:"
-    echo -e "\tTo add things............: 'feat:' \t \t  \t 'chore: add'"
-    echo -e "\tTo remove things.........: 'refactor: remove' \t \t 'refactor: delete' \t 'chore: remove' \t 'chore: delete'"
-    echo -e "\tTo deprecate things......: 'refactor(deprecated)' \t 'chore(deprecated)'"
-    echo -e "\tTo fix things............: 'fix:"
-    echo -e "\tFor security fixes.......: 'fix(security)'"
-    echo -e "\tFor breaking changes.....: 'feat!:' \t 'chore!:' \t 'refactor!:' \t \t 'fix!:'"
-    echo -e "\tFor any other changes....: 'build:' \t 'chore:' \t 'ci:' \t \t \t 'docs:' \t \t 'style:' \t 'refactor:' \t 'perf:' \t 'test:'"
-    echo "Your commit message: '$COMMIT_MESSAGE'"
-    exit 1
-fi
-
-exit 0
-```
+You can also, if you want and are used to hooks, add commit hook for conventional commit message.
+Please refer [to the DEVELOP dedicated section](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#convention-commits-rules).
 
 # About release note
 
 We try also to apply [keep a changelog](https://keepachangelog.com/en/1.0.0/), and [semantic versioning](https://semver.org/spec/v2.0.0.html) both with [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
 You can generate a `RELEASE_NOTE.md` file using your Git history and [git cliff](https://git-cliff.org/) tool.
-Define first a `cliff.toml` configuration file containing the code below.
-
-```toml
-#
-# Software Name: OUDS iOS
-# SPDX-FileCopyrightText: Copyright (c) Orange SA
-# SPDX-License-Identifier: MIT
-#
-# This software is distributed under the MIT license,
-# the text of which is available at https://opensource.org/license/MIT/
-# or see the "LICENSE" file for more details.
-#
-# Authors: See CONTRIBUTORS.txt
-# Software description: A SwiftUI components library with code examples for Orange Unified Design System
-#
-
-# git-cliff ~ configuration file
-# https://git-cliff.org/docs/configuration
-
-[changelog]
-# changelog header
-header = """
-# What's new\n
-🧱 Tokens version: v.
-"""
-# template for the changelog body
-# https://keats.github.io/tera/docs/#introduction
-body = """
-{% for group, commits in commits | group_by(attribute="group") %}
-    ## {{ group | upper_first }}
-    {% for commit in commits %}
-        - {{ commit.message | upper_first }} ({{ commit.id }})\
-    {% endfor %}
-{% endfor %}\n
-"""
-# remove the leading and trailing whitespace from the templates
-trim = true
-
-[git]
-# parse the commits based on https://www.conventionalcommits.org
-conventional_commits = true
-# filter out the commits that are not conventional
-filter_unconventional = true
-# process each line of a commit as an individual commit
-split_commits = false
-# regex for parsing and grouping commits
-commit_parsers = [
-  { message = "^feat:", group = "🚀 Features" },
-  { message = "^fix:", group = "🐛 Fixes" },
-  { message = "^docs:", group = "📖 Docs" },
-  { message = "^chore:", group = "🧰 Chore" },
-  { message = "^refactor:", group = "🧰 Chore" },
-  { message = "^style:", group = "🧰 Chore" },
-  { message = "^test:", group = "🧰 Chore" },
-  { message = "^ci:", group = "🧰 Chore" },
-  { message = "^feat!:", group = "💥 Breaking changes" },
-  { message = "^fix!:", group = "💥 Breaking changes" },
-  { message = "^docs!:", group = "💥 Breaking changes" },
-  { message = "^chore!:", group = "💥 Breaking changes" },
-  { message = "^refactor!:", group = "💥 Breaking changes" },
-  { message = "^style!:", group = "💥 Breaking changes" },
-  { message = "^test!:", group = "💥 Breaking changes" },
-  { message = "^ci!:", group = "💥 Breaking changes" },
-  { message = "^.*", group = "🧰 Chore" },
-]
-commit_preprocessors = [
-    { pattern = '.*', replace_command = 'git show -s --format=%B $COMMIT_SHA' }
-]
-# protect breaking changes from being skipped due to matching a skipping commit_parser
-protect_breaking_commits = false
-# filter out the commits that are not matched by commit parsers
-filter_commits = true
-# regex for matching git tags
-tag_pattern = "v[0-9].*"
-# regex for skipping tags
-skip_tags = "v0.1.0-beta.1"
-# regex for ignoring tags
-ignore_tags = ""
-# sort the tags topologically
-topo_order = false
-# sort the commits inside sections by oldest/newest order
-sort_commits = "newest"
-```
+A [template is available in the repo](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/cliff.toml).
 
 Then run the following command to build a release note from tag1 to tag2 (or HEAD if tag2 does not exist):
 ```shell
 git-cliff --config .github/cliff.toml --output RELEASE_NOTE.md tag1..tag2
 ```
 
-For example to build a release not between vesion 0.9 (tag 0.9.0) ad 0.10 (tag 0.10.0):
+For example to build a release note between version 0.14.0 (tag 0.4.0) and HEAD
 ```shell
-git-cliff --config .github/cliff.toml --output RELEASE_NOTE.md 0.9.0..0.10.0
+git-cliff --config .github/cliff.toml --output RELEASE_NOTE.md 0.14.0..HEAD
 ```
 
 # About changelog
