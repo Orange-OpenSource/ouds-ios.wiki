@@ -6,7 +6,7 @@ OUDS means "Orange Unified Design System". This is a new design system, again, b
 
 Today OUDS provides libraries for:
 - [Android](https://github.com/Orange-OpenSource/ouds-android)
-- [iOS (this project](https://github.com/Orange-OpenSource/ouds-ios) 
+- [iOS (this project)](https://github.com/Orange-OpenSource/ouds-ios) 
 - [web](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap)
 - [Flutter](https://github.com/Orange-OpenSource/ouds-flutter)
 
