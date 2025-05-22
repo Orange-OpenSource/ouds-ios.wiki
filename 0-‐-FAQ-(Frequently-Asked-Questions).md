@@ -4,17 +4,16 @@ OUDS means "Orange Unified Design System". This is a new design system, again, b
 
 # For which platform OUDS is available?
 
-Today OUDS provides an [Android library](https://github.com/Orange-OpenSource/ouds-android), this [iOS library](https://github.com/Orange-OpenSource/ouds-ios) and a [web library](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap). A [Flutter version](https://github.com/Orange-OpenSource/ouds-flutter) is in progress also.
-
-<!-- Pour le fun je garde en commentaire ces explications du merdier Flutter -->
-<!-- À un moment il faut assumer les décisions merdeuses et être transparent avec les utilisateurs, ces questions vont arriver -->
-<!--
-Some work was done on *Flutter*, but this environment has been deprecated and the repository destroyed. In fact, *Flutter* was expected to be used for AMEA (Africa, Middle-East and Asia) area for all apps, but *Orange MEA* decided to choose another solution. Because *Flutter* is not recommended in the Orange guidelines, only *Android (Kotlin)*, *iOS (Swift*) and *Web (Boosted)* are managed.
--->
+Today OUDS provides libraries for:
+- [Android](https://github.com/Orange-OpenSource/ouds-android)
+- [iOS (this project](https://github.com/Orange-OpenSource/ouds-ios) 
+- [web](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap)
+- [Flutter](https://github.com/Orange-OpenSource/ouds-flutter)
 
 # Which themes are provided?
 
-The [*Orange theme*](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) is provided, as the default theme. There is also an [*inverse theme*](https://ios.unified-design-system.orange.com/documentation/oudsthemesinverse/) for particular use cases. Brands themes like *Sosh* are not managed yet, but are planned to be, and will be defined in our internal repository so as to not allow users to subclass it and use it except if allowed.
+The [*Orange theme*](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) is provided, as the default theme.
+Brands themes like *Sosh* are not managed yet, but are planned to be.
 
 You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
 
