@@ -32,10 +32,6 @@ This library contains the components exposed by the OUDS package, i.e. buttons, 
 
 This library may contain tokens of components, nothing yet.
 
-## OUDSThemesInverse
-
-This library contains the inverse theme, i.e. a kind of dark mdoe theme for specific use cases and apps.
-
 ## OUDSThemesOrange
 
 This library exposes the Orange brand theme, as a default theme for subtheme.
