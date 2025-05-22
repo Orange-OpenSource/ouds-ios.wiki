@@ -71,7 +71,12 @@ Labels must be used to bring clarity, here are some you should use:
 - [⚛ component](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%9A%9B%EF%B8%8F%20component) for issues related to components
 - [🎇 module](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%8E%87%20module) for issues related to modules
 - [📘 library](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%98%20library) for issues related to the Swift Package library and not the demo app
+- [🖌 theme](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%96%8C%EF%B8%8F%20theme) for issues related to themes
+- [🌱 ecodesign](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%8C%B1%20ecodesign) for ecodesign related topics
 - [📖 documentation](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%96%20documentation) for issues related to documentation
+
+> [!NOTE]
+> Here are the main labels, [find here the curated list](https://github.com/Orange-OpenSource/ouds-ios/labels)
 
 # Use of pull requests
 
