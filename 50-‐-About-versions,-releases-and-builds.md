@@ -4,14 +4,21 @@ The production releases are tagged with semantic release / versioning notions. Y
 These tags are defined using the [GitHub releases](https://github.com/Orange-OpenSource/ouds-ios/releases).
 
 The production builds are made using our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD).
-The builds are available through TestFlight.
+The builds of the [design system toolbox app](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/) are available through the [AppStore (unlisted app)](https://apps.apple.com/fr/app/design-system-toolbox/id6743708286).
 
 ```text
-For example a production release of version v0.4.0 
-will have a tag 0.4.0 and a release on GitHub
+For example a production release of version v0.15.0 
+will have a tag 0.15.0 for the Swift package
+and if possible a tag 0.15.0 for the design ssytem toolbox app
+with associated releases
 ```
 
 In fact, the demo app has production releases, as an image of the library production release. The most interesting thing is the library version ; any production build is tagged and considered frozen.
+
+> [!NOTE]
+> This operation is partialy automatic.
+> Releases are done in both Swift package and demo app repos.
+
 
 # Release candidates tags
 
@@ -19,9 +26,13 @@ We can make release candidate tags, without release. It means the release will c
 We add the *-rc* suffix with an integer value in the end, starting by 1, and incremented by 1 at each step.
 
 ```text
-For example a release candidate for a futur production release of version v0.4.0 
-will have a tag 0.4.0-rc1, then maybe 0.4.0-rc2, etc.
+For example a release candidate for a futur production release of version v0.15.0 
+will have a tag 0.15.0-rc1, then maybe 0.15.0-rc2, etc.
 ```
+
+> [!NOTE]
+> This operation is not automatic.
+> Such tags / release candidates are done only in the Swift package repo.
 
 # Beta / nightly builds, snapshots tags
 
@@ -36,9 +47,17 @@ and will be used for a beta release during a nightly build
 
 In few words, each night we build new stuff and people can test as beta previews.
 
+> [!NOTE]
+> This operation is automatic.
+> This operation is done on the demo app repo (since #187)
+
 # Alpha builds
 
 Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD) can make alpha builds using branches to pull and build.
 The builds are available through TestFlight.
 No tags nor release nor snapshots are done.
 Only on-demand builds. There are for people wanting to test the app as is, for some feature being implemented or needed to be reviewed before any merge. For example, accessibility experts, designers and product owner can ask for alpha builds.
+
+> [!NOTE]
+> This operation is not automatic.
+> This operation is done on the demo app repo considering it points to the suitable Swift package branch
