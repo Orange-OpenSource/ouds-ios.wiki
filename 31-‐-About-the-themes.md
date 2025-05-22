@@ -1,3 +1,11 @@
+# Available themes
+
+Today themes are available but their definitions are still in progress:
+- the [Orange theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)
+
+They both are based on a kind of abstract theme ([OUDS Theme](https://ios.unified-design-system.orange.com/documentation/ouds/themes)).
+You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
+
 # The theme concept
 
 A theme is, a fact, a big massive bucket of semantic tokens. We choose to pack all semantic tokens in protocols, so as to force any theme to manage them. Because Swift does not have notions of abstract classes compared to Kotlin, we have choosen to define an `OUDSTheme` which can be considered like an almost-abstract class.
@@ -26,11 +34,3 @@ Here is a chart explaining about a component through a theme can use tokens of c
 <a href="https://github.com/user-attachments/assets/a8a4b082-f289-482f-ada3-22f28e4dad1d" title="Click to open the chart">
 <img width="882" alt="OUDS - iOS - Chart - Themes and components classes diagram (v1)" src="https://github.com/user-attachments/assets/a8a4b082-f289-482f-ada3-22f28e4dad1d" />
 </a>
-
-# Available themes
-
-Today themes are available but their definitions are still in progress:
-- the [Orange theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)
-
-They both are based on a kind of abstract theme ([OUDS Theme](https://ios.unified-design-system.orange.com/documentation/ouds/themes)).
-You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
