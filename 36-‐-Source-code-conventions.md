@@ -1,6 +1,7 @@
 # Linter
 
-First: use [SwiftLint](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#linter) and [SwiftFormat](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#formater)!
+> [!TIP]
+> Use [SwiftLint](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#linter) and [SwiftFormat](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#formater) with our rules
 
 # Variables
 
