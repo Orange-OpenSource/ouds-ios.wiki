@@ -1,12 +1,12 @@
 # Linter
 
-First: use SwiftLint!
+First: use [SwiftLint](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#linter) and [SwiftFormat](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#formater)!
 
 # Variables
 
 Keep variables, constants, computed and stored properties sorted.
 Private items should be below properties non private.
-Environement variables should be below private variables.
+Environment variables should be below private variables.
 Computed properties can be below the body of the views.
 Filter things by visiblity: open first, then public less higher, then internal, then private.
 If for the same visiblity we have several wrappers, try to gather them
@@ -79,13 +79,13 @@ struct DirtyObject: View {
 # Other conventions
 
 1. Public / open objects (struct, class, actor, methods) must be prefixed by OUDS
-2. *MARK* can be used for the Xcode minimap with a dash to drawx a thin line ; use it properly
-3. Make things public if and only if needed or exposed through the library
-4. If things can be private, make them provate
+2. *MARK* can be used for the Xcode minimap with a dash to draw a thin line ; use it properly
+3. Make things public / open if and only if needed or exposed through the library
+4. If things can be private, make them private
 
 # Localizables
 
-Workding keys follow a logic of patterns shared between platforms. These keys will be managed by a third-party tool which will download the assets with the string entries.
+Wording keys follow a logic of patterns shared between platforms. These keys will be managed by a third-party tool which will download the assets with the string entries.
 Here are the rules explaining how wording keys are defined.
 
 ## Fragments of key
@@ -145,7 +145,7 @@ Accessibility of icon button in top bar:
 
 # Use of UIKit
 
-Because UIKit is not available on macOS, the `swift package generate-documentation` command from *swift-docc-plugin* fail to build the documentation.
+Because UIKit is not available on macOS, the `swift package generate-documentation` command from *swift-docc-plugin* fail to build the documentation. In addition, tests are run using `swift test` command line which cannot handle specific platforms API (see #667).
 Thus, to still be able to build the documentation, any import and use of UIKit must be on-build-time conditioned.
 See discussion [#626](https://github.com/Orange-OpenSource/ouds-ios/discussions/626)
 
