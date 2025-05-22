@@ -121,8 +121,11 @@ Some environment variables are:
 - OUDS_FASTLANE_APPLE_ID = The Apple identifier user for *Fastlane*, like the email address of the *Apple Team*
 - OUDS_KEYCHAIN_PASSWORD = Some random password for keychain defined then destroyed in pipeline
 - OUDS_UPLOAD_STORE_URL = URL of internal API to submit app to AppStore
+
 ---
 
-There are several Apple team admins, and some of them are OUDS iOS maintainers. Contact them using their Orange email address and yours.
-- Pierre-Yves Lapersonne
-- Ludovic Pinel
+> [!NOTE]
+> There are several Apple team admins, and some of them are OUDS iOS maintainers. 
+> Contact them using their Orange email address and yours.
+> - Pierre-Yves Lapersonne
+> - Ludovic Pinel
