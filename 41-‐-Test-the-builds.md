@@ -16,7 +16,11 @@ Contact [Pierre-Yves Lapersonne](https://github.com/pylapp) or [Ludovic Pinel](h
 
 ## On simulator
 
-You can also build locally on simulators. You will have to use a macOS–powered computer supporting at least **Xcode 16** (i.e. **macOS Sonoma 14.5** or later). Then the [suitable version of Xcode must be downloaded](https://xcodereleases.com/) (see the which one [in the README](https://github.com/Orange-OpenSource/ouds-ios)) with all the needed SDK (we support iOS 15 at least). After that, download the source code of the project using GitHub (clone or direct download if you want). Open the *DesignToolbox.xcworkspace* file using Xcode (located in *DesignToolbox* folder), then build on a simulator.
+You can also build locally on simulators. 
+You will have to use a macOS–powered computer supporting at least **Xcode 16** (i.e. **macOS Sonoma 14.5** or later). 
+Then the [suitable version of Xcode must be downloaded](https://xcodereleases.com/) (see the which one [in the README](https://github.com/Orange-OpenSource/ouds-ios)) with all the needed SDK (we support iOS 15 at least). 
+After that, [download the source code of the demo app using GitHub](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/) (clone or direct download if you want). 
+Open the *DesignToolbox.xcworkspace* file using Xcode (located in *DesignToolbox* folder), then build on a simulator.
 
 ## On device
 
