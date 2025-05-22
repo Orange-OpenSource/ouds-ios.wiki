@@ -41,7 +41,9 @@ Signed-off-by: Second author firstname and lastname <second author email>
 ## Git hooks
 
 You can also, if you want and are used to hooks, add commit hook for conventional commit message.
-Please refer [to the DEVELOP dedicated section](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#convention-commits-rules).
+
+> [!NOTE]
+> Please refer [to the DEVELOP dedicated section](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md#convention-commits-rules).
 
 # About release note
 
