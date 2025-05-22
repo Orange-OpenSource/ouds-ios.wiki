@@ -10,22 +10,27 @@ Of course you will need also to fill secrets and environement variables. Do not 
 
 You can copy/paste this file to define your YAML for GitLab CI.
 
-```yaml
-# Software Name: OUDS iOS
+```yaml# Software Name: OUDS iOS
 # SPDX-FileCopyrightText: Copyright (c) Orange SA
 # SPDX-License-Identifier: MIT
+#
+# This software is distributed under the MIT license,
+# the text of which is available at https://opensource.org/license/MIT/
+#
+# Software description: A SwiftUI components library with code examples for Orange Unified Design System
+# See github.com/orange-OpenSource/ouds-ios
 
 # Variables defined by user who wants to start the pipeline
 variables:
   ALPHA_BRANCH_TO_BUILD:
     value: ""
-    description: "Mandatory: The name of the branch to build as alpha version"
+    description: "Mandatory: The name of the branch (in ouds-ios-design-system-toolbox) to build as alpha version"
   ALPHA_ISSUES_NUMBERS:
     value: ""
-    description: "Mandatory: The number(s) of the issue(s) in GitHub which will be implemented in ALPHA_BRANCH_TO_BUILD and built (e.g.: '42' or seperated with commas '42, 666, 1337'). Will be used also for GitHub notifications."
+    description: "Mandatory: The number(s) of the issue(s) in GitHub (in ouds-ios) which will be implemented in ALPHA_BRANCH_TO_BUILD and built (e.g.: '42' or seperated with commas '42, 666, 1337'). Will be used also for GitHub notifications."
   GITHUB_REPOSITORY_NAME:
-    value: "ouds-ios"
-    description: "Mandatory: The name of the repository to use for builds (default: ouds-ios)"
+    value: "ouds-ios-design-system-toolbox"
+    description: "Mandatory: The name of the repository to use for builds (default: ouds-ios-design-system-toolbox)"
   GITHUB_ORGANIZATION_NAME:
     value: "Orange-OpenSource"
     description: "Mandatory: The name of the GitHub organization containing the repository to use for builds (default: Orange-OpenSource)"
@@ -39,14 +44,14 @@ variables:
     value: "./tmp/ouds"
     description: "Mandatory: The path to the temporary folder where sources and artefacts can be found (default : ./tmp/ouds)"
   PATH_TO_IPA:
-    value: "ouds-ios/DesignToolbox/build/Design System Toolbox.ipa"
-    description: "Mandatory: The path relative to $PATH_TO_TMP to get the IPA for artifacts (default: ouds-ios/DesignToolbox/build/Design System Toolbox.ipa)"
+    value: "ouds-ios-design-system-toolbox/DesignToolbox/build/Design System Toolbox.ipa"
+    description: "Mandatory: The path relative to $PATH_TO_TMP to get the IPA for artifacts (default: ouds-ios-design-system-toolbox/DesignToolbox/build/Design System Toolbox.ipa)"
   PATH_TO_ZIP:
-    value: "ouds-ios/DesignToolbox/build/oudsApp.zip"
-    description: "Mandatory: The path relative to $PATH_TO_TMP to get the ZIP for artifacts (default: ouds-ios/DesignToolbox/build/oudsApp.zip"
+    value: "ouds-ios-design-system-toolbox/DesignToolbox/build/oudsApp.zip"
+    description: "Mandatory: The path relative to $PATH_TO_TMP to get the ZIP for artifacts (default: ouds-ios-design-system-toolbox/DesignToolbox/build/oudsApp.zip"
   PATH_TO_DSYM:
-    value: "ouds-ios/DesignToolbox/build/Design System Toolbox.app.dSYM.zip"
-    description: "Mandatory: The path relative to $PATH_TO_TMP to get the dSYM ZIP (default: ouds-ios/DesignToolbox/build/Design System Toolbox.app.dSYM.zip"
+    value: "ouds-ios-design-system-toolbox/DesignToolbox/build/Design System Toolbox.app.dSYM.zip"
+    description: "Mandatory: The path relative to $PATH_TO_TMP to get the dSYM ZIP (default: ouds-ios-design-system-toolbox/DesignToolbox/build/Design System Toolbox.app.dSYM.zip"
   PATH_TO_APP_SOURCES:
     value: "DesignToolbox"
     description: "Mandatory: The path relative to $PATH_TO_TMP/$GITHUB_REPOSITORY_NAME where the sources to build are (default: DesignToolbox)"
@@ -60,15 +65,40 @@ stages:
   - build-production
 
 # Common to all builds
-# Use shared runner exposed internally (IMAGE_OF_INTERNAL_MACOS_RUNNER)
+# Use runner exposed at GitLab DIOD
 # Use if needed your own image if relevant or tag
+# -----------------------------------------------
+
 .common:
   image: $IMAGE_OF_INTERNAL_MACOS_RUNNER
   tags:
-    - graas-macos
+    - $TAGS_FOR_YOUR_RUNNERS
+
+.common_beta:
+  image: $IMAGE_OF_INTERNAL_MACOS_RUNNER
+  tags:
+    - $TAGS_FOR_YOUR_RUNNERS
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule" # Only scheduled pipeline needed
+
+# Common to all builds
+# Local runners in Blagnac
+# ------------------------
+
+#.common:
+#  tags:
+#    - xcode16
+
+# Common to all builds
+# Local runners in Blagnac
+#common_beta:
+#  tags:
+#    - xcode16
+#  rules:
+#    - if: $CI_PIPELINE_SOURCE == "schedule"
 
 # Prepares environment with provisioning profiles and certificates
-# You might not use this common job if you are on a local computer or not on SaaS like cloud, Tart, etc.
+# You should not use this common job if you are on a local computer or not on SaaS like cloud, Tart, etc.
 .setup_keychain:
   variables:
     TART_EXECUTOR_HOST_DIR: "true"
@@ -76,7 +106,6 @@ stages:
     # Prepare keychain
     - echo "🍊📜 Begin install certificate and provisioning profile"
     - CERTIFICATE_PATH=$TMPDIR/certificate.p12
-    - echo -n "$OUDS_BUILD_CERTIFICATE_BASE64" | base64 --decode -o $CERTIFICATE_PATH
     - PROVISIONING_PROFILE_PATH=$TMPDIR/provisioning_profile.mobileprovision
     - KEYCHAIN_PATH=$TMPDIR/app-signing.keychain-db
     # Create certificate and provisioning profile into files from base 64
@@ -97,6 +126,7 @@ stages:
 
 # All jobs bellow for alpha, beta and production
 # TODO: Factorize jobs because scripts contain the same prerequisites (Shell scripts, etc)
+# See issue #3: https://gitlab.tech.orange/ouds/ouds-ios-app-distribution/-/issues/3
 
 # -------------------
 # Alpha releases
@@ -124,9 +154,8 @@ test_alpha:
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
-    - bundle exec fastlane ios test
-    - bundle exec fastlane test_ui
-    - bundle exec fastlane test_snapshots
+    - bundle exec fastlane ios test_ui
+    - bundle exec fastlane ios test_snapshots
     - echo "🍊🔨 Testing alpha completed"
   when: manual    
   
@@ -168,13 +197,6 @@ build_alpha:
 # Beta releases
 # develop branch to build nightly with dedicated tags
 
-.common_beta:
-  image: ospc-graas-virt-oci-stable.repos.tech.orange/macos-sequoia-xcode:16.2
-  tags:
-    - graas-macos
-  rules:
-    - if: $CI_PIPELINE_SOURCE == "schedule" # Only scheduled pipeline needed
-
 test_beta:
   extends: 
     - .common_beta
@@ -198,9 +220,8 @@ test_beta:
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
-    - bundle exec fastlane ios test
-    - bundle exec fastlane test_ui
-    - bundle exec fastlane test_snapshots
+    - bundle exec fastlane ios test_ui
+    - bundle exec fastlane ios test_snapshots
     - echo "🍊🔨 Testing completed"   
 
 build_beta:
@@ -228,7 +249,6 @@ build_beta:
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
-    - bundle exec fastlane ios check_dead_code
     - bundle exec fastlane beta commitHash:$IOS_APP_COMMIT_SHA
     - echo "🍊🔨 Building beta done"
     # Creates tags dedicated to the CI/CD builds and TestFlight uploads using some commit hash, e.g. the last commit hash.
@@ -269,7 +289,6 @@ build_production:
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install
-    - bundle exec fastlane ios check_dead_code
     - bundle exec fastlane prod upload:true
     - echo "🍊🔨 Building production done"
   when: manual
@@ -279,7 +298,7 @@ build_production:
     paths:
       - $PATH_TO_TMP/$PATH_TO_IPA
       - $PATH_TO_TMP/$PATH_TO_DSYM
-      - $PATH_TO_TMP/$PATH_TO_ZIP    
+      - $PATH_TO_TMP/$PATH_TO_ZIP     
 ```
 
 ## Prepare environement build Shell script
