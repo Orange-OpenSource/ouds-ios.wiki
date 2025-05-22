@@ -11,6 +11,7 @@ Find below curated lists of tokens, components, modules and themes and OUDS API 
 | Name             | Added since | Deprecated since | Removed since |
 |------------------|-------------|------------------|---------------|
 | [Orange Theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)     |   < 0.8.0   |                  |               |
+| Inverse Theme     |   < 0.8.0   |                  |       0.14.0        |
 
 # 🎇 Modules
 
