@@ -1,15 +1,15 @@
 # Production releases and builds
 
-The production releases are tagged with semantic release / versioning notions. You may find `X.Y.Z` tags for production releases. These are production versions.
+The **stable** releases are tagged with semantic release / versioning notions. You may find `X.Y.Z` tags for production releases. These are production versions.
 These tags are defined using the [GitHub releases](https://github.com/Orange-OpenSource/ouds-ios/releases).
 
 The production builds are made using our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD).
 The builds of the [design system toolbox app](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/) are available through the [AppStore (unlisted app)](https://apps.apple.com/fr/app/design-system-toolbox/id6743708286).
 
 ```text
-For example a production release of version v0.15.0 
+For example a stable release of version v0.15.0 
 will have a tag 0.15.0 for the Swift package
-and if possible a tag 0.15.0 for the design ssytem toolbox app
+and if possible a tag 0.15.0 for the design system toolbox app
 with associated releases
 ```
 
@@ -36,7 +36,7 @@ will have a tag 0.15.0-rc1, then maybe 0.15.0-rc2, etc.
 
 # Beta / nightly builds, snapshots tags
 
-Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD) make nightly builds each night.
+Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD) make **nightly** builds each night for **beta** versions.
 The builds are available through TestFlight and are considered as beta builds. Snapshots tags are made for each builds: a `ci` tags and a `Test_Flight` tag. They are suffixed by the commit hash which has been pull for builds. In theory, a `ci` tag means the stuff has already be built, and the `Test_Flight` tag means the build has been uploaded. No releases on GitHub are created here, [only lightweight tags](https://github.com/Orange-OpenSource/ouds-ios/tags).
 
 ```text
@@ -61,3 +61,8 @@ Only on-demand builds. There are for people wanting to test the app as is, for s
 > [!NOTE]
 > This operation is not automatic.
 > This operation is done on the demo app repo considering it points to the suitable Swift package branch
+
+----
+
+> [!TIP]
+> In few words, use stable versions for frozen library, release candidates for almost stable versions, beta (nightly) for the quite up-to-date code based but maybe more unstable than release candidates and alpha for on-demand build to test some evolutions
