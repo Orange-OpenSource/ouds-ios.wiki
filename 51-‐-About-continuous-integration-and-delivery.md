@@ -1,4 +1,4 @@
-Today we host the project fully in this GitHub repository. However, because we do not want to leave outside certificates and provisioning profiles, we keep these sensitive files in our own mutualized GitLab CI runners and use a dedicated project to make the alpha, beta and production builds.
+Today we host the project fully in this GitHub repository. However, because we do not want to leave outside certificates and provisioning profiles, we keep these sensitive files in our own mutualized GitLab CI runners and use a dedicated project to make the alpha, beta and stable builds.
 
 # About CI/CD with GitLabCI
 
@@ -38,9 +38,9 @@ variables:
   BETA_BRANCH_TO_BUILD:
     value: "develop"
     description: "Mandatory: The name of the branch to build as beta version (default: develop)"
-  PRODUCTION_BRANCH_TO_BUILD:
+  STABLE_BRANCH_TO_BUILD:
     value: "main"
-    description: "Mandatory: The name of the branch to build as production version (default: main)"
+    description: "Mandatory: The name of the branch to build as stable version (default: main)"
   PATH_TO_TMP:
     value: "./tmp/ouds"
     description: "Mandatory: The path to the temporary folder where sources and artefacts can be found (default : ./tmp/ouds)"
@@ -57,13 +57,13 @@ variables:
     value: "DesignToolbox"
     description: "Mandatory: The path relative to $PATH_TO_TMP/$GITHUB_REPOSITORY_NAME where the sources to build are (default: DesignToolbox)"
 
-# All stages for alpha, beta, production builds and releases
+# All stages for alpha, beta, stable builds and releases
 stages:
   - test-alpha
   - build-alpha
   - test-beta
   - build-beta
-  - build-production
+  - build-stable
 
 # Common to all builds
 # Use if needed your own image if relevant or tag
@@ -108,7 +108,7 @@ stages:
     - cp $PROVISIONING_PROFILE_PATH ~/Library/MobileDevice/Provisioning\ Profiles
     - echo "🍊📜 End install certificate and provisioning profile"
 
-# All jobs bellow for alpha, beta and production
+# All jobs bellow for alpha, beta and stable
 # TODO: Factorize jobs because scripts contain the same prerequisites (Shell scripts, etc)
 # See issue #3: https://gitlab.tech.orange/ouds/ouds-ios-app-distribution/-/issues/3
 
@@ -189,7 +189,7 @@ test_beta:
   script:
     # Check environment variabmes
     - echo "🍊🔨 Preparing environment"
-    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME develop
+    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $BETA_BRANCH_TO_BUILD
     - echo "🍊🔨 Environment prepared"
     # Download sources
     - echo "🍊🔨 Downloading sources from GitHub repository"
@@ -217,7 +217,7 @@ build_beta:
   script:
     # Check environment variabmes
     - echo "🍊🔨 Preparing environment"
-    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME develop
+    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $BETA_BRANCH_TO_BUILD
     - echo "🍊🔨 Environment prepared"
     # Download sources
     - echo "🍊🔨 Downloading sources from GitHub repository"
@@ -246,18 +246,18 @@ build_beta:
       - $PATH_TO_TMP/$PATH_TO_ZIP            
 
 # -------------------
-# Production releases
+# Stable releases
 # main branch to build on ask
 
-build_production:
+build_stable:
   extends: 
     - .common
     - .setup_keychain
-  stage: build-production
+  stage: build-stable
   script:
     # Check environment variabmes
     - echo "🍊🔨 Preparing environment"
-    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME main
+    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $STABLE_BRANCH_TO_BUILD
     - echo "🍊🔨 Environment prepared"
     # Download sources
     - echo "🍊🔨 Downloading sources from GitHub repository"
@@ -266,15 +266,15 @@ build_production:
     - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA 
     - echo "🍊🔨 Things downloaded"  
     # Build and upload
-    - echo "🍊🔨 Building production"
+    - echo "🍊🔨 Building stable"
     - cd "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME"
     - bundle install
     - brew install peripheryapp/periphery/periphery
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install
-    - bundle exec fastlane prod upload:true
-    - echo "🍊🔨 Building production done"
+    - bundle exec fastlane stable upload:true
+    - echo "🍊🔨 Building stable done"
   when: manual
   artifacts:
     expire_in: 3 weeks
@@ -364,7 +364,7 @@ if [[ -z $GITHUB_REPO_NAME ]]; then
     exit $EXIT_STATUS_ERROR_NO_PROJECT
 fi
 
-TAG_OR_BRANCH=$3 # e.g. "main" for production, "develop" for beta, other branch name for alpha
+TAG_OR_BRANCH=$3 # e.g. "main" for stable, "develop" for beta, other branch name for alpha
 if [[ -z $TAG_OR_BRANCH ]]; then
     DisplayUsage
     exit $EXIT_STATUS_ERROR_MISSING_TAG_OR_BRANCH
@@ -525,7 +525,7 @@ The *alpha* build then will be uploaded <a href="https://github.com/Orange-OpenS
 
 Both our <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-Mattermost-details.png">_Mattermost_ hook</a> and the _Fastlane_ lanes produce details about the build like <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-GitLabCI-meta_details.png">version, issues</a> and <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-GitLabCI-build_number.png">build number</a>.
 
-There are also in the app <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-in_app.jpeg">some extra fields</a> defined in the app _Info.plist_ through _Fastlane_ and _GitLab CI_ showing the app version, its build number, the build type (DEBUG for local builds, ALPHA for alpha release, BETA for beta release, PROD for production release) and the build details (issues numbers). The <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-display_name.jpeg">display name</a> will be modified too.
+There are also in the app <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-in_app.jpeg">some extra fields</a> defined in the app _Info.plist_ through _Fastlane_ and _GitLab CI_ showing the app version, its build number, the build type ("debug" for local builds, "alpha" for alpha release, "beta (nightly)" for beta release, "stable" for production release) and the build details (issues numbers). The <a href="https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/images/build-alpha-display_name.jpeg">display name</a> will be modified too.
 
 ### Beta builds
 
@@ -536,9 +536,9 @@ The *beta* build is automatically uploaded to _TestFlight_ for a dedicated team 
 
 The *Mattermost* hook is also used, the app display name and the build details are updated too.
 
-### Production builds
+### Stable builds
 
-The *production* builds are created with manual trigger of pipeline. It will be done on *mai* branch, in release configuration, and shipped to TestFlight.
+The *stable* builds are created with manual trigger of pipeline. It will be done on *mai* branch, in release configuration, and shipped to TestFlight.
 
 # About CI/CD with GitHub Actions
 
