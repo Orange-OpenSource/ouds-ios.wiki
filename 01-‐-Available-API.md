@@ -19,32 +19,32 @@ No module yet.
 
 # ⚛️ Components
 
-| Name                  | Added since | Last updated on | Deprecated since | Removed since |
-|-----------------------|-------------|-----------------|------------------|---------------|
-| Badge     |      |                  |               |               |
-| Bullet List     |      |                  |               |               |
-| [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       0.12.0           |               |               |
-| [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |                  |               |               |
-| [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxindeterminate)    |   0.12.0  |                  |               |               |
-| [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |                  |               |               |
-| [Checkbox Item Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate)   |  0.12.0   |                  |               |               |
-| [Checkbox Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker)   |  0.14.0   |                  |               |               |
-| Chip     |      |                  |               |               |
-| [Divider (horizontal)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)    |   0.14.0   |                  |               |               |
-| [Divider (vertical)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)    |   0.14.0   |                  |               |               |
-| Input Text     |      |                  |               |               |
-| [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |                  |               |               |
-| List Item     |      |                  |               |               |
-| Progress bar    |      |                  |               |               |
-| [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio)     |  0.12.0    |                  |               |               |
-| [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem)     |  0.12.0    |                  |               |               |
-| [Radio Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker)     |  0.14.0    |                  |               |               |
-| Select     |      |                  |               |               |
-| Skeleton     |      |                  |               |               |
-| Spinner    |      |                  |               |               |
-| [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)     |   0.14.0  |                  |               |               |
-| [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |                  |               |               |
-| Tag     |      |                  |               |               |
+| Name                  | Added since | Last updated on | Deprecated since | Removed since | Figma component version |
+|-----------------------|-------------|-----------------|------------------|---------------|-------------------------|
+| Badge     |      |                  |               |               |               |
+| Bullet List     |      |                  |               |               |               |
+| [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       0.12.0           |               |               |       2.0.0      |
+| [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |                  |               |               |      2.0.0         |
+| [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxindeterminate)    |   0.12.0  |                  |               |               |      2.0.0         |
+| [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |                  |               |               |               |
+| [Checkbox Item Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate)   |  0.12.0   |                  |               |               |               |
+| [Checkbox Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker)   |  0.14.0   |                  |               |               |               |
+| Chip     |      |                  |               |               |               |
+| [Divider (horizontal)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)    |   0.14.0   |                  |               |               |      1.0.0         |
+| [Divider (vertical)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)    |   0.14.0   |                  |               |               |       1.0.0        |
+| Input Text     |      |                  |               |               |               |
+| [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |                  |               |               |       2.0.0        |
+| List Item     |      |                  |               |               |               |
+| Progress bar    |      |                  |               |               |               |
+| [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio)     |  0.12.0    |                  |               |               |      1.0.0         |
+| [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem)     |  0.12.0    |                  |               |               |       1.0.0        |
+| [Radio Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker)     |  0.14.0    |                  |               |               |               |
+| Select     |      |                  |               |               |               |
+| Skeleton     |      |                  |               |               |               |
+| Spinner    |      |                  |               |               |               |
+| [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)     |   0.14.0  |                  |               |               |      1.0.0         |
+| [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |                  |               |               |      1.0.0         |
+| Tag     |      |                  |               |               |               |
 
 # 📀 Tokens
 
