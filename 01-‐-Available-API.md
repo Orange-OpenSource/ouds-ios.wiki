@@ -26,7 +26,7 @@ No module yet.
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       0.12.0           |               |               |       2.0.0      |
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |                  |               |               |      2.0.0         |
 | [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxindeterminate)    |   0.12.0  |                  |               |               |      2.0.0         |
-| [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |                  |               |               |      2.0.00         |
+| [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |                  |               |               |      2.0.0         |
 | [Checkbox Item Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate)   |  0.12.0   |                  |               |               |       2.0.0        |
 | [Checkbox Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker)   |  0.14.0   |                  |               |               |               |
 | Chip     |      |                  |               |               |               |
