@@ -18,6 +18,7 @@
 7. Semantic tokens can be defined with raw tokens 
 8. Semantic tokens can be defined with semantic tokens
 9. Semantic tokens of colors for **repository** group must not be overridable
+10. Semantic tokens for **dimension with shirt size** must not be overridable
 
 # 3. Rules for component tokens
 
@@ -39,6 +40,8 @@
 6. A theme can be overridable to make subtheme
 7. A theme can be not overridable to prevent to have subthemes
 8. A theme can be defined outside OUDS Swift Package, open source or not
+9. All themes use token providers for component and semantic tokens
+10. All themes must share the same component and semantic tokens; no such tokens are unique to a theme
 
 # 4. Rules for demo application
 
