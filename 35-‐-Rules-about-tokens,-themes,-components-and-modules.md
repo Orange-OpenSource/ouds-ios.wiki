@@ -17,8 +17,7 @@
 6. Semantic tokens can not be created (but technicaly possible if context outside OUDS Swift Package)
 7. Semantic tokens can be defined with raw tokens 
 8. Semantic tokens can be defined with semantic tokens
-9. Semantic tokens of colors for **repository** group must not be overridable
-10. Semantic tokens for **dimension with shirt size** must not be overridable
+9. Semantic tokens can be *closed*, i.e. not modifiable by users (like *color repository* and *dimension semantic tokens*)
 
 # 3. Rules for component tokens
 
