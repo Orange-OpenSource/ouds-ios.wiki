@@ -18,6 +18,10 @@ Semantic tokens are used by components tokens and shared definition of themes. T
 <img width="2592" alt="OUDS - iOS - Chart - Semantic token classes diagram (v3)" src="https://github.com/user-attachments/assets/2ee5b696-5943-4d57-b857-cee16fc8092c" />
 </a>
 
+### Closed semantic tokens
+
+Some *semantic tokens* can be considered as *closed* semantic tokens, as the word *closed* is used in the grammar of the design team with Figma. A *closed* token is a token which must not be overriden or changed, i.e., a kind of strong definition of a value, not a raw one, sue in semantic or component tokens, in indirection. Some platforms like the Android library does not expose them; in this Swift library we expose them so as to make tests on them, keep the same level of visiblity between the iOS development team and the Figma team, keep consistancy with the Figma specifications but we do not allow *by code* to override them. Thus if a *closed* is use in Figma, this token can be found in the iOS library. The *clsoed* token is tested in our side, and thus wa can find if there are troubles with its values thanks to unit test.
+
 ## Raw tokens
 
 A *raw token* contains a raw value, like a dimension, a color, a size. We use here the smallest primitive type possible for several reasons. First, they will have a lower memory fingerprint (much better to save hunderds of hexadecimal strings compared to SwiftUI Color obbjects). In addition, because we splitted tokens in protocols / enums, and make implemention in extensions, and allow overriding, we are constrained to use @objc runtime which force us to use Objective-C compatible types. Having less code, not complex, will help the tokenator (the tool generated Swift source code from Figma JSON) to provide Swift sources in the near future.
