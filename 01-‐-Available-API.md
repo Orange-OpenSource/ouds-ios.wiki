@@ -2,7 +2,7 @@
 To debug markdown: https://markdownlivepreview.com/
 -->
 
-Find below curated lists of tokens, components, modules and themes and OUDS API version providing them.
+Find below curated lists of tokens, components, modules and themes and the associated OUDS iOS Swift Package API version providing them.
 
 # 🎨 Themes
 
