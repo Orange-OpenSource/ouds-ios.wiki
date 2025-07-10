@@ -8,10 +8,10 @@ Find below curated lists of tokens, components, modules and themes and the assoc
 
 <!-- < 0.8.0 = Exists before version 0.8.0 but not looked for the exact version -->
 
-| Name                                                                                   | Added since | Deprecated since | Removed since |
-|----------------------------------------------------------------------------------------|-------------|------------------|---------------|
-| [Orange](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) |   < 0.8.0   |                  |               |
-| [Sosh](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)     |   0.17.0    |                  |               |        
+| Name                                                                                   | Added since | Deprecated since | Removed since | Figma version |
+|----------------------------------------------------------------------------------------|-------------|------------------|---------------|---------------|
+| [Orange](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) |   < 0.8.0   |                  |               |      1.1.0         |
+| [Sosh](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)     |   0.17.0    |                  |               |          1.1.0             |
 
 
 # 🎇 Modules
@@ -43,8 +43,8 @@ No module yet.
 | Select     |      |                  |               |               |               |
 | Skeleton     |      |                  |               |               |               |
 | Spinner    |      |                  |               |               |               |
-| [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)     |   0.14.0  |                  |               |               |      1.0.0         |
-| [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |                  |               |               |      1.0.0         |
+| [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)     |   0.14.0  |                  |               |               |      1.1.0         |
+| [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |                  |               |               |      1.1.0         |
 | Tag     |      |                  |               |               |               |
 
 # 📀 Tokens
