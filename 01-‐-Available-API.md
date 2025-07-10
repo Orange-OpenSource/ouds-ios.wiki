@@ -8,9 +8,10 @@ Find below curated lists of tokens, components, modules and themes and the assoc
 
 <!-- < 0.8.0 = Exists before version 0.8.0 but not looked for the exact version -->
 
-| Name             | Added since | Deprecated since | Removed since |
-|------------------|-------------|------------------|---------------|
-| [Orange](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)     |   < 0.8.0   |                  |               | [Sosh](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)     |   0.17.0   |                  |               
+| Name                                                                                   | Added since | Deprecated since | Removed since |
+|----------------------------------------------------------------------------------------|-------------|------------------|---------------|
+| [Orange](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) |   < 0.8.0   |                  |               |
+| [Sosh](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)     |   0.17.0    |                  |               |        
 
 
 # 🎇 Modules
