@@ -22,7 +22,7 @@ No module yet.
 
 | Name                  | Added since | Last updated on | Deprecated since | Removed since | Figma component version |
 |-----------------------|-------------|-----------------|------------------|---------------|-------------------------|
-| Badge     |      |                  |               |               |               |
+| [Badge](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadge)     |   0.17.0   |                  |               |               |               |
 | Bullet List     |      |                  |               |               |               |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       0.12.0     |     0.16.0      |               |       2.0.0      |
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |      0.16.0      |               |               |      2.0.0         |
