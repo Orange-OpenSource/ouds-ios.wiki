@@ -30,7 +30,9 @@ No module yet.
 | [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |                  |               |               |      2.0.0         |
 | [Checkbox Item Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate)   |  0.12.0   |                  |               |               |       2.0.0        |
 | [Checkbox Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker)   |  0.14.0   |                  |               |               |        /       |
-| Chip     |      |                  |               |               |               |
+| [Filter Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsfilterchip)     |  0.17.0    |                  |               |               |               |
+| [Suggestion Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudssuggestionchip)     |  0.17.0    |                  |               |               |               |
+| [Chip picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudschippicker)     |  0.17.0    |                  |               |               |               |
 | [Divider (horizontal)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)    |   0.14.0   |                  |       0.16.0  |               |      1.0.0         |
 | [Divider (vertical)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)    |   0.14.0   |                  |       0.16.0  |               |       1.0.0        |
 | Input Text     |      |                  |               |               |               |
