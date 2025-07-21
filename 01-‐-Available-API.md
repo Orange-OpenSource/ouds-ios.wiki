@@ -11,10 +11,9 @@ Find below curated lists of tokens, components, modules and themes and the assoc
 | Name                                                                                   | Added since | Deprecated since | Removed since | Figma version |
 |----------------------------------------------------------------------------------------|-------------|------------------|---------------|---------------|
 | [Orange](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) |   < 0.8.0   |                  |               |      1.1.0         |
-| [Sosh](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)     |   0.17.0    |                  |               |          1.1.0             |
 | [Orange Business Tools](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangebusinesstools/)     |   0.17.0    |                  |               |          1.1.0             |
 | [Orange Inverse](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangeinverse/)     |   0.17.0    |                  |               |          1.1.0             |
-
+| [Sosh](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)     |   0.17.0    |                  |               |          1.1.0             |
 
 # 🎇 Modules
 
