@@ -2,9 +2,9 @@
 
 Today several themes are available:
 - the [Orange theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)
-- the [Sosh theme](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)
 - the [Orange Business Tools theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangebusinesstools/)
 - the [Orange Inverse theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangeinverse/)
+- the [Sosh theme](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)
 
 They both are based on a kind of abstract theme ([OUDS Theme](https://ios.unified-design-system.orange.com/documentation/ouds/themes)).
 You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
