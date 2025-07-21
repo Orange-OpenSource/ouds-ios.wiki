@@ -14,8 +14,11 @@ Today OUDS provides libraries for:
 
 # Which themes are provided?
 
-The [*Orange theme*](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) is provided, as the default theme.
-The [*Sosh theme*](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/) also.
+The available themes with version [0.17.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.17.0) are:
+- the [Orange theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)
+- the [Sosh theme](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)
+- the [Orange Business Tools theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangebusinesstools/)
+- the [Orange Inverse theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangeinverse/)
 
 You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
 
