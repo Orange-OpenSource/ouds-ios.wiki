@@ -22,8 +22,6 @@ Themes must be able to override semantic tokens and components tokens, and use t
 
 Here is a chart about about theme are designed:
 
-<img width="1908" height="1404" alt="OUDS - iOS - Chart - Themes classes diagram (v8)" src="https://github.com/user-attachments/assets/559f5098-f3b3-4ed6-800e-107b4aa89271" />
-
 <a href="https://github.com/user-attachments/assets/559f5098-f3b3-4ed6-800e-107b4aa89271" title="Click to open the chart">
 <img width="1836" alt="OUDS - iOS - Chart - Themes classes diagram (v8)" src="https://github.com/user-attachments/assets/559f5098-f3b3-4ed6-800e-107b4aa89271" />
 </a>
