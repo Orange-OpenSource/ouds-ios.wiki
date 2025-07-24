@@ -7,6 +7,7 @@ You can get more details [about API availability here](https://github.com/Orange
 Components are also explained [in the design system website](https://unified-design-system.orange.com/472794e18/p/73c701-components).
 
 Available components are:
+- [Badge](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadge)
 - [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton/)
 - [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem/)
 - [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate/)
@@ -14,11 +15,13 @@ Available components are:
 - [Checkbox Item Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate/)
 - [Checkbox Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker)
 - [Colored Surface](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscoloredsurface)
+- [Filter Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsfilterchip/)
 - [Horizontal Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)
 - [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink/)
 - [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio/)
 - [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem/)
 - [Radio Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker)
+- [Suggestion Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudssuggestionchip/)
 - [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)
 - [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)
 - [Vertical Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)
