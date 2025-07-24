@@ -67,10 +67,9 @@ In the end add the documentation file.
 Add units tests to ensure your raw tokens did not changed. Add also unit tests to make controls on the type of your providers.
 If your tokens have kind of relationships between them, test them.
 
-## And also..
-
-Format your sources, run the linter, and remove dead code.
-
 ## Need help?
 
 You can have a look on the Orange theme definiton or Sosh theme definition.
+
+> [!TIP]
+> In any cases format your sources, run the linter, and remove dead code.
