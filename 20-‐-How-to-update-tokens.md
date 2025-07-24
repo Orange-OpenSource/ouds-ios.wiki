@@ -72,7 +72,7 @@ Need inspiration? Have a look [on that commit](https://github.com/Orange-OpenSou
 
 Do not forget to update the documentation so as to precise the version of the tokens library you used.
 This version is noted in the 3 DocC catalogs files: _OUDSTokensComponent.md_, _OUDSTokensSemantic.md_ and _OUDSTokensRaw.md_.
-Look for the 🧱.
+Look for the 🧬.
 
 # Tokenator updates integration
 
@@ -110,7 +110,7 @@ Update DocC catalogs, Swift doc, README, etc.
 
 Do not forget to update the documentation so as to precise the version of the tokens library you used.
 This version is noted in the 3 DocC catalogs files: _OUDSTokensComponent.md_, _OUDSTokensSemantic.md_ and _OUDSTokensRaw.md_.
-Look for the 🧱.
+Look for the 🧬.
 
 ## Build alpha version or check locally
 
