@@ -37,3 +37,40 @@ Here is a chart explaining about a component through a theme can use tokens of c
 <a href="https://github.com/user-attachments/assets/a8a4b082-f289-482f-ada3-22f28e4dad1d" title="Click to open the chart">
 <img width="882" alt="OUDS - iOS - Chart - Themes and components classes diagram (v1)" src="https://github.com/user-attachments/assets/a8a4b082-f289-482f-ada3-22f28e4dad1d" />
 </a>
+
+# Create a new theme
+
+> [!NOTE]
+> The creation of a theme implies to follow several steps in you want to add it to the OUDS iOS Swift Package.
+> However is it still possible to define your own local theme by using for example subclasses of OrangeTheme and its providers
+> or by defining your own providers, or by using existing providers from other themes.
+
+## Structure and files
+
+First, in the Swift package file, define the dedicated *library* and the associated *target* and if need *test target*.
+
+Then apply the same architecture as the others themes, i.e.:
+- *Declarations* folder containing declarations of *enum* for raw tokens
+- *Providers* folder with declaration of tokens providers
+- *Resources* for Icons (media folder) and Fonts ; it you use icons use the same name as the others
+- *TypeAliases* folder with some type aliases for raw tokens for example
+- *Values* folder with all the values of tokens for each tokens providers you defined above
+
+Use inside these folders subfolders for component tokens, semantic tokens and raw tokens to keep things clear.
+
+Define also the theme object with all the providers its needs, font registering methods and Bundle module defitions.
+
+In the end add the documentation file.
+
+## Tests
+
+Add units tests to ensure your raw tokens did not changed. Add also unit tests to make controls on the type of your providers.
+If your tokens have kind of relationships between them, test them.
+
+## And also..
+
+Format your sources, run the linter, and remove dead code.
+
+## Need help?
+
+You can have a look on the Orange theme definiton or Sosh theme definition.
