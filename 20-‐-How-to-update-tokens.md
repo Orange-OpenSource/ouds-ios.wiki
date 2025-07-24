@@ -148,7 +148,7 @@ The 🤖 is just to have fancy Git history.
 > _Multiple_ or _composite_ tokens may need to be updated manually.
 
 > [!CAUTION]
-> In addition, if semantic tokens have been added in generated files  the associated protocols must be updated.
+> In addition, if semantic or component tokens have been added in generated files  the associated protocols must be updated.
 
 > [!CAUTION]
 > If tokens have been renamed or removed, it could mean the public API is broken.
