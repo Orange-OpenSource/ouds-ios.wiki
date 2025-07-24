@@ -19,6 +19,7 @@ The available themes with version [0.17.0](https://github.com/Orange-OpenSource/
 - the [Orange Business Tools theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangebusinesstools/)
 - the [Orange Inverse theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangeinverse/)
 - the [Sosh theme](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)
+- the [Wireframe theme](https://ios.unified-design-system.orange.com/documentation/oudsthemeswireframe/)
 
 You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
 
@@ -156,6 +157,24 @@ if __name__ == "__main__":
         print(f"\t {file}: {counts}")
         accumulator += counts
     print(f"Orange raw tokens --> {accumulator}")
+    global_tokens_accumulator += accumulator
+
+    print("\nSosh raw tokens:")
+    occurrences = count_patterns_in_directory(project_root + "Themes/Sosh/Sources/Values", "public static let")
+    accumulator = 0
+    for file, counts in occurrences.items():
+        print(f"\t {file}: {counts}")
+        accumulator += counts
+    print(f"Sosh raw tokens --> {accumulator}")
+    global_tokens_accumulator += accumulator
+
+    print("\nWireframe raw tokens:")
+    occurrences = count_patterns_in_directory(project_root + "Themes/Wireramee/Sources/Values", "public static let")
+    accumulator = 0
+    for file, counts in occurrences.items():
+        print(f"\t {file}: {counts}")
+        accumulator += counts
+    print(f"Wireframe raw tokens --> {accumulator}")
     global_tokens_accumulator += accumulator
 
     print("\nCore semantic tokens:")
