@@ -91,7 +91,7 @@ Add unit tests for added tokens.
 All UI tests must pass locally. If not, see with the design team why the tokens changed.
 All unit tests must pass lcoally. If raw tokens unit tests don't pass, check why, maybe there are descrepencies in values. If semantic tokens or component tokens unit tests don't pass, it could mean there are issues in overridings or in protocols definitions. You will have to check why.
 
-The GitHub Action CI/CD can help you also for build, linter and tests things (but UI tests fail on the runners so run them locally, see [#305](https://github.com/Orange-OpenSource/ouds-ios/issues/305)).
+The GitHub Action CI/CD can help you also for build, linter and tests things.
 
 ## Maintain CHANGELOG
 
