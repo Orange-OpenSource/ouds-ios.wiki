@@ -28,8 +28,8 @@ Here is a chart about about theme are designed:
 
 Here is chart focused on `OrangeTheme`:
 
-<a href="https://github.com/user-attachments/assets/42986005-daf2-49f7-813b-6fb44eb15116" title="Click to open the chart">
-<img width="1476" alt="OUDS - iOS - Chart - Orange Theme (v1)" src="https://github.com/user-attachments/assets/42986005-daf2-49f7-813b-6fb44eb15116" />
+<a href="https://github.com/user-attachments/assets/902acb44-cfd6-4350-b60f-cbed943c6b94" title="Click to open the chart">
+<img width="1476" alt="OUDS - iOS - Chart - Orange Theme (v2)" src="https://github.com/user-attachments/assets/902acb44-cfd6-4350-b60f-cbed943c6b94" />
 </a>
 
 Here is a chart explaining about a component through a theme can use tokens of components (and in the end raw tokens)
