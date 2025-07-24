@@ -34,7 +34,23 @@ This library may contain tokens of components, nothing yet.
 
 ## OUDSThemesOrange
 
-This library exposes the Orange brand theme, as a default theme for subtheme.
+This library exposes the Orange brand theme, as a default theme for subthemes. This is the Orange theme for Orange products. It can be derivated.
+
+## OUDSThemesOrangeBusinessTools
+
+This Orange Business Tools theme is for some specific use cases where users have heavy UI with a lof of items and , in the end, where there are constraints of spaces and dimensions.
+
+## OUDSThemesOrangeInverse
+
+This Orange Inverse theme is for some specific use cases where users need to have a kind of always-dark-mode UI.
+
+## OUDSThemesSosh
+
+This library exposes the Sosh brand theme for all Sosh products.
+
+## OUDSThemesWireframe
+
+This library exposes the Wireframe theme, i.e. a theme for mockups and prototyping without the Orange-flavored brand.
 
 ## OUDSTokensSemantic
 
