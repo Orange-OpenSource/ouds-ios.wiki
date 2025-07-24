@@ -26,7 +26,7 @@ No module yet.
 |-----------------------|-------------|-----------------|------------------|---------------|-------------------------|
 | [Badge](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadge)     |   0.17.0   |                  |               |               |               |
 | Bullet List     |      |                  |               |               |               |
-| [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       0.12.0     |     0.17.0      |               |       2.0.0      |
+| [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       0.17.0     |           |               |       2.0.0      |
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |      0.16.0      |               |               |      2.0.0         |
 | [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxindeterminate)    |   0.12.0  |     0.16.0      |               |               |      2.0.0         |
 | [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |                  |               |               |      2.0.0         |
@@ -35,8 +35,8 @@ No module yet.
 | [Filter Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsfilterchip)     |  0.17.0    |                  |               |               |               |
 | [Suggestion Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudssuggestionchip)     |  0.17.0    |                  |               |               |               |
 | [Chip picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudschippicker)     |  0.17.0    |                  |               |               |               |
-| [Divider (horizontal)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)    |   0.14.0   |                  |       0.16.0  |               |      1.0.0         |
-| [Divider (vertical)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)    |   0.14.0   |                  |       0.16.0  |               |       1.0.0        |
+| [Divider (horizontal)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)    |   0.14.0   |  0.16.0                |         |               |      1.0.0         |
+| [Divider (vertical)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)    |   0.14.0   |    0.16.0              |        |               |       1.0.0        |
 | Input Text     |      |                  |               |               |               |
 | [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |                  |               |               |       2.0.0        |
 | List Item     |      |                  |               |               |               |
@@ -68,7 +68,7 @@ No module yet.
 | [Text Area Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/textareacomponenttokens)     |    0.17.0   |              |               |               |
 | [Text Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/textinputcomponenttokens)     |    0.17.0   |              |               |               |
 | [Link Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/linkcomponenttokens)     |    0.10.0   |       0.17.0         |               |               |
-| [List Item Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/listitemcomponenttokens)     |    0.10.0   |      0.16.0           |               |       0.17.0        |
+| List Item Component Tokens     |    0.10.0   |      0.16.0           |               |       0.17.0        |
 | [Pin Code Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/pincodeinputcomponenttokens)     |    0.17.0   |                  |               |               |
 | [Quantity Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/quantityinputcomponenttokens)     |    0.17.0   |                  |               |               |
 | [Radio Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/radiobuttoncomponenttokens)     |    0.12.0   |       0.16.0            |               |               |
