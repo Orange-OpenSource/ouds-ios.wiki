@@ -14,7 +14,7 @@ The *Token Update Request* GitHub issue template can help you when you will [cre
 
 ## Submit a clean pull request
 
-You may have to update several parts of the library to have a good implement of the tokens. Please, refer to [CONTRIBUTING](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/CONTRIBUTING.md) and [DEVELOP](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md).
+You may have to update several parts of the library to have a good implementation of the tokens. Please, refer to [CONTRIBUTING](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/CONTRIBUTING.md) and [DEVELOP](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md).
 
 ### For raw tokens
 
