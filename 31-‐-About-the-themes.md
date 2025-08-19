@@ -68,14 +68,27 @@ Define also the theme object with all the providers its needs, font registering 
 
 In the end add the documentation file.
 
-## Tests
+## Unit tests
 
 Add units tests to ensure your raw tokens did not change. Add also unit tests to make controls on the type of your providers.
 If your tokens have kind of relationships between them, test them.
 
+## Snapshot tests and design system toolbox app
+
+By adding a new theme you must keep updated [the design ssytem toolbox app](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox).
+
+In the _DesignToolbox_ target add your library in the *Frameworks, Librairies and Emebded Content* pane to let the app use your new theme.
+
+Then look for the `ThemeSelection` Swift file and update it (theme name and themes provider).
+
+In the end update the snapshot tests y adding new folders in *DesignToolboxSnapshotsTests/__Snapshots__/Components* and *DesignToolboxSnapshotsTests/__Snapshots__/Tokens*. You should copy, paste and update the files so as to define snapshots tests for all components and tokens.
+
+You can find more details about snapshots tests [in the wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki/40-%E2%80%90-About-tests#snapshots-tests) and also [in the app repo DEVELOP file](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/blob/develop/.github/DEVELOP.md#snapshots-tests-in-demo-app).
+
+
 ## Need help?
 
-You can have a look on the Orange theme definiton or Sosh theme definition.
+You can have a look on the Orange, Sosh or Wireframe themes definition for example.
 
 > [!TIP]
 > In any cases format your sources, run the linter, format the sources, and remove dead code.
