@@ -7,8 +7,7 @@ However of course you will need _distribution certificate_ (in .p12 format with 
 Of course you will need also to fill secrets and environement variables. Do not expect us to share these secrets.
 
 ## GitLab CI pipeline
-
-You can copy/paste this file to define your YAML for GitLab CI.
+bu
 
 ```yaml
 # Software Name: OUDS iOS
@@ -167,7 +166,7 @@ build_alpha:
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
-    - bundle exec fastlane alpha commitHash:$IOS_APP_COMMIT_SHA issueNumber:"$ALPHA_ISSUES_NUMBERS"
+    - bundle exec fastlane build_alpha commitHash:$IOS_APP_COMMIT_SHA issueNumber:"$ALPHA_ISSUES_NUMBERS"
     - echo "🍊🔨 Building alpha done"
   artifacts:
     expire_in: 1 week
@@ -233,7 +232,7 @@ build_beta:
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
-    - bundle exec fastlane beta commitHash:$IOS_APP_COMMIT_SHA
+    - bundle exec fastlane build_beta commitHash:$IOS_APP_COMMIT_SHA
     - echo "🍊🔨 Building beta done"
     # Creates tags dedicated to the CI/CD builds and TestFlight uploads using some commit hash, e.g. the last commit hash.
     # Will use first characters of the hash, but it might not be enough accurate because some commits may start with same value.
@@ -273,7 +272,7 @@ build_stable:
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install
-    - bundle exec fastlane stable upload:true
+    - bundle exec fastlane build_stable upload:true
     - echo "🍊🔨 Building stable done"
   when: manual
   artifacts:
