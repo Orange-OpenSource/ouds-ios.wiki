@@ -110,3 +110,8 @@ Here are the files _tokenator_ updates:
 - `TagComponentTokens` definitions in `OrangeTheme+TagComponentTokens.swift`
 
 Note that not the `InverseTheme` nor the `OrangeTheme` are managed by the *tokenator*, so their files are not updated  (like *InverseTheme+ColorSemanticTokens.swift* and *OrangeTheme+SemanticColorTokens.swift*).
+
+> [!WARNING]
+> The lists above should be updated.
+> You can have a look on the Swift sources to get answers if needed.
+> Sorry!
