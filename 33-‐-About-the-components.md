@@ -24,4 +24,5 @@ Available components are:
 - [Suggestion Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudssuggestionchip/)
 - [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)
 - [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)
+- [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)
 - [Vertical Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)
