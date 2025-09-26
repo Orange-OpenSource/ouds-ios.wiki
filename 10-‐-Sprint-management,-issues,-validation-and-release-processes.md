@@ -76,6 +76,8 @@ Labels must be used to bring clarity, here are some you should use:
 - [🖌 theme](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%96%8C%EF%B8%8F%20theme) for issues related to themes
 - [🌱 ecodesign](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%8C%B1%20ecodesign) for ecodesign related topics
 - [📖 documentation](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%96%20documentation) for issues related to documentation
+- [UIKit](https://github.com/Orange-OpenSource/ouds-ios/issues?q=is%3Aissue%20state%3Aopen%20label%3AUIKit) for issues related to UIKit
+- [#️⃣ REX and feebacks](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3A%22%23%EF%B8%8F%E2%83%A3%20REX%20and%20feebacks%22) for discussions and issues with feedbacks and suers turns of experience
 
 > [!NOTE]
 > Here are the main labels, [find here the curated list](https://github.com/Orange-OpenSource/ouds-ios/labels)
