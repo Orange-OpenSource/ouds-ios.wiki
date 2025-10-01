@@ -22,15 +22,15 @@ It contains also the `OUDSTheme`, which can be seen as an abstract theme, a cont
 
 ## OUDSModules
 
-This library will contain in the futur the modules exposed by the library, i.e. packs of components and features.
+This library will contain in the future the modules exposed by the library, i.e. packs of components and features.
 
 ## OUDSComponents
 
-This library contains the components exposed by the OUDS package, i.e. buttons, etc.
+This library contains the components exposed by the OUDS package, i.e. buttons, switches, checkboxes, etc..
 
-## OUDSTokensComponent
+## OUDSComponentsUIKit
 
-This library may contain tokens of components, nothing yet.
+This library contains some OUDS SwiftUI components but wrapped inside UIKit view controllers to be used inside UIKit apps. This is very experimental and help is appreciated.
 
 ## OUDSThemesOrange
 
@@ -52,6 +52,10 @@ This library exposes the Sosh brand theme for all Sosh products.
 
 This library exposes the Wireframe theme, i.e. a theme for mockups and prototyping without the Orange-flavored brand.
 
+## OUDSTokensComponent
+
+This library contains tokens for components if existing semantic tokens are not enough.
+
 ## OUDSTokensSemantic
 
 This library contains all the semantic tokens, used by components pointing to raw tokens.
@@ -64,9 +68,9 @@ This library contains all the raw tokens, i.e raw values to apply on components 
 
 This library contains the foundations objects and utils
 
-# The DesignToolbox app
+# The Design System Toolbox app
 
-Today the project contains a demo application exposing the features provided by the library. In the future this project will be move elsewhere, inside an internal forge so as to be able  to build the application with open source public content (this library) and also private assets which should not be exposed (fonts, resources, brands to not subclass, etc.).
+Today the project contains a demo application exposing the features provided by the library. This iOS app is [hosted in a side GitHub repository](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox).
 
 # Use of Swift protocols and extensions
 
