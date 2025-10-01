@@ -11,8 +11,8 @@ The architecture of the project with the themes definition can be explained as b
 
 This package contains several modules with their own responsabilities and hierarchy.
 
-<a href="https://github.com/user-attachments/assets/3f13d9cc-3c91-43ec-b57e-38c3f73169e4" title="Click to open the chart">
-<img width="1170" alt="OUDS - iOS - Chart - Package diagram (v4)" src="https://github.com/user-attachments/assets/3f13d9cc-3c91-43ec-b57e-38c3f73169e4" />
+<a href="https://github.com/user-attachments/assets/80887477-e2a8-4bbf-ba87-5864cf7c58b2" title="Click to open the chart">
+<img width="1170" alt="OUDS - iOS - Chart - Package diagram (v5)" src="https://github.com/user-attachments/assets/80887477-e2a8-4bbf-ba87-5864cf7c58b2" />
 </a>
 
 ## OUDS
