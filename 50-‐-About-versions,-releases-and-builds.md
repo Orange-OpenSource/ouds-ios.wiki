@@ -1,4 +1,4 @@
-# Production / stable releases and builds
+# Production / stable releases
 
 The **stable** releases are tagged with semantic release / versioning notions. You may find `X.Y.Z` tags for production releases. These are production versions.
 These tags are defined using the [GitHub releases](https://github.com/Orange-OpenSource/ouds-ios/releases).
@@ -7,27 +7,26 @@ The production builds are made using our [CI/CD pipeline](https://github.com/Ora
 The builds of the [design system toolbox app](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/) are available through the [AppStore (unlisted app)](https://apps.apple.com/fr/app/design-system-toolbox/id6743708286).
 
 ```text
-For example a stable release of version v0.15.0 
-will have a tag 0.15.0 for the Swift package
-and if possible a tag 0.15.0 for the design system toolbox app
+For example a stable release of version v0.20.0 
+will have a tag 0.15200 for the Swift package
+and if possible a tag 0.20.0 for the design system toolbox app
 with associated releases
 ```
 
-In fact, the demo app has production releases, as an image of the library production release. The most interesting thing is the library version ; any production build is tagged and considered frozen.
+In fact, the design system toolbox app has production releases, as an image of the library production release. The most interesting thing is the library version ; any production build is tagged and considered frozen.
 
 > [!NOTE]
 > This operation is partialy automatic.
 > Releases are done in both Swift package and demo app repos.
 
+# Release candidates
 
-# Release candidate
-
-We can make release candidate tags, without release. It means the release will come soon and is considered enough stable to be shipped.
-We add the *-rc* suffix with an integer value in the end, starting by 1, and incremented by 1 at each step.
+We can make release candidate, without release. It means the release will come soon and is considered enough stable to be shipped.
+We add tags with the *-rc* suffix with an integer value in the end, starting by 1, and incremented by 1 at each step.
 
 ```text
-For example a release candidate for a futur production release of version v0.15.0 
-will have a tag 0.15.0-rc1, then maybe 0.15.0-rc2, etc.
+For example a release candidate for a futur production release of version v0.20.0 
+will have a tag 0.20.0-rc1, then maybe 0.20.0-rc2, etc.
 ```
 
 > [!NOTE]
@@ -55,12 +54,14 @@ In few words, each night we build new stuff and people can test as beta previews
 
 Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD) can make alpha builds using branches to pull and build.
 The builds are available through TestFlight.
-No tags nor release nor snapshots are done.
+No tags nor release nor snapshots are done for alpha builds.
 Only on-demand builds. There are for people wanting to test the app as is, for some feature being implemented or needed to be reviewed before any merge. For example, accessibility experts, designers and product owner can ask for alpha builds.
 
 > [!NOTE]
 > This operation is not automatic.
 > This operation is done on the demo app repo considering it points to the suitable Swift package branch
+
+The Swift package can be alpha tags if needed.
 
 ----
 
