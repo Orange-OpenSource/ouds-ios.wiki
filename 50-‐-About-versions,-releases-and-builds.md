@@ -1,4 +1,4 @@
-# Production releases and builds
+# Production / stable releases and builds
 
 The **stable** releases are tagged with semantic release / versioning notions. You may find `X.Y.Z` tags for production releases. These are production versions.
 These tags are defined using the [GitHub releases](https://github.com/Orange-OpenSource/ouds-ios/releases).
