@@ -78,6 +78,7 @@ Labels must be used to bring clarity, here are some you should use:
 - [📖 documentation](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%96%20documentation) for issues related to documentation
 - [UIKit](https://github.com/Orange-OpenSource/ouds-ios/issues?q=is%3Aissue%20state%3Aopen%20label%3AUIKit) for issues related to UIKit
 - [#️⃣ REX and feebacks](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3A%22%23%EF%B8%8F%E2%83%A3%20REX%20and%20feebacks%22) for discussions and issues with feedbacks and suers turns of experience
+- [🧑‍💻 Developer eXperience](https://github.com/Orange-OpenSource/ouds-ios/issues/labels?q=state%3Aopen%20label%3A%22%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%20Developer%20eXperience%22) for topics about developer experience and ease of use of the products for our users (developers etc.)
 
 > [!NOTE]
 > Here are the main labels, [find here the curated list](https://github.com/Orange-OpenSource/ouds-ios/labels)
