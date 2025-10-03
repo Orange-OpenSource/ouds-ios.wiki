@@ -20,7 +20,7 @@ In fact, the demo app has production releases, as an image of the library produc
 > Releases are done in both Swift package and demo app repos.
 
 
-# Release candidates tags
+# Release candidate
 
 We can make release candidate tags, without release. It means the release will come soon and is considered enough stable to be shipped.
 We add the *-rc* suffix with an integer value in the end, starting by 1, and incremented by 1 at each step.
