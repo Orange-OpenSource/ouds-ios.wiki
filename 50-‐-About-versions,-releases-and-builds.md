@@ -71,5 +71,5 @@ Only on-demand builds. There are for people wanting to test the app as is, for s
 
 > [!TIP]
 > In few words, use stable releases for frozen library (x.y.z), release candidates for almost stable versions (-rc), snapshots (nightly) (-ci) for the quite up-to-date code based but maybe more unstable than release candidates.
-> beta and alpha releases are rare
+> beta (-beta) and alpha (-alpha) releases are rare
 > but "beta" builds are done nightly and "alpha" builds on demand
