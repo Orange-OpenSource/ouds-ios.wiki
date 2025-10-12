@@ -1,7 +1,17 @@
+> [!TIP]
+> In few words, use stable releases for frozen product (x.y.z), release candidates for almost stable versions (-rc), snapshots (nightly) (-ci) for the quite up-to-date code base but maybe more unstable than release candidates.
+> beta (-beta) releases can be done on demand.
+> alpha (-alpha) releases are rare.
+> Beta / snapshots builds are linked to snapshot release.
+> Alpha builds do not have alpha release.
+
+------
+
 # Production / stable
 
 The **stable** releases are tagged with semantic release / versioning notions. You may find `X.Y.Z` tags for production releases. These are production versions.
-These tags are defined using the [GitHub releases](https://github.com/Orange-OpenSource/ouds-ios/releases).
+These tags are linked to the [GitHub releases](https://github.com/Orange-OpenSource/ouds-ios/releases).
+They can be created in the same time as the GitHub release (in that case not cryptographically signed) or before (and can be cryptographically signed by library maintainers).
 
 The production builds are made using our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD).
 The builds of the [design system toolbox app](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/) are available through the [AppStore (unlisted app)](https://apps.apple.com/fr/app/design-system-toolbox/id6743708286).
@@ -16,8 +26,8 @@ with associated releases
 In fact, the design system toolbox app has production releases, as an image of the library production release. The most interesting thing is the library version ; any production build is tagged and considered frozen.
 
 > [!NOTE]
-> This operation is partialy automatic.
-> Releases are done in both Swift package and demo app repos.
+> This operation is partially automatic.
+> Releases are done in both Swift package and design system toolbox app repoistories.
 
 # Release candidates
 
@@ -32,6 +42,7 @@ will have a tag 0.20.0-rc1, then maybe 0.20.0-rc2, etc.
 > [!NOTE]
 > This operation is not automatic.
 > Such tags / release candidates are done only in the Swift package repo.
+> They are not linked to special builds; but nightly builds can bring release candidates.
 
 # Beta / nightly / snapshots
 
@@ -48,11 +59,12 @@ In few words, each night we build new stuff and people can test as beta previews
 
 > [!NOTE]
 > This operation is automatic.
-> This operation is done on the demo app repo (since #187)
+> This operation is done on the design system toolbox repository.
 
 > [!NOTE]
 > Snapshots release are prefixed by ci/
-> But we can still create beta releases suffixed by -beta
+> But we can still create beta releases suffixed by -beta.
+> They can be used if some users need beta releases.
 
 # Alpha
 
@@ -62,14 +74,7 @@ Only on-demand builds. There are for people wanting to test the app as is, for s
 
 > [!NOTE]
 > This operation is not automatic.
-> This operation is done on the demo app repo considering it points to the suitable Swift package branch
+> This operation is done on the design system toolbox app repoistory considering it points to the suitable Swift package branch
 
 > [!NOTE]
 > In some rare conditions there can be alpha releases of the Swift package suffixed by -alpha
-
-----
-
-> [!TIP]
-> In few words, use stable releases for frozen library (x.y.z), release candidates for almost stable versions (-rc), snapshots (nightly) (-ci) for the quite up-to-date code based but maybe more unstable than release candidates.
-> beta (-beta) and alpha (-alpha) releases are rare
-> but "beta" builds are done nightly and "alpha" builds on demand
