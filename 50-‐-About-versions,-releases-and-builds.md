@@ -98,6 +98,6 @@ To verify their cryptographic signatures:
 
 ## Maintainer GPG signing
 
-1. For @pylapp, get the key from [openpgp.og](https://keys.openpgp.org/vks/v1/by-fingerprint/8030BBE06B4F48F95BD082DA7D5AE4DCFF3A3435)
+1. For [@pylapp](https://github.com/pylapp), get the key from [openpgp.og](https://keys.openpgp.org/vks/v1/by-fingerprint/8030BBE06B4F48F95BD082DA7D5AE4DCFF3A3435)
 2. Import it with `gpg --import` command
 3. Run the Git verification command (`git verify-commit hash`, `git verify-tag name`, or `git log -v --show-signature`) and check the results
