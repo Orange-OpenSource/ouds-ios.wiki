@@ -4,10 +4,13 @@
 > alpha (-alpha) releases are rare.
 > Beta / snapshots builds are linked to snapshot release.
 > Alpha builds do not have alpha release.
+> Stable releases, and lots of commits can be cryptographically signed.
 
 ------
 
-# Production / stable
+# Builds and releases
+
+## Production / stable
 
 The **stable** releases are tagged with semantic release / versioning notions. You may find `X.Y.Z` tags for production releases. These are production versions.
 These tags are linked to the [GitHub releases](https://github.com/Orange-OpenSource/ouds-ios/releases).
@@ -29,7 +32,7 @@ In fact, the design system toolbox app has production releases, as an image of t
 > This operation is partially automatic.
 > Releases are done in both Swift package and design system toolbox app repoistories.
 
-# Release candidates
+## Release candidates
 
 We can make release candidate releases, without properly GitHub release. It means the release will come soon and is considered almost enough stable to be shipped.
 We add tags with the *-rc* suffix with an integer value in the end, starting by 1, and incremented by 1 at each step.
@@ -44,7 +47,7 @@ will have a tag 0.20.0-rc1, then maybe 0.20.0-rc2, etc.
 > Such tags / release candidates are done only in the Swift package repo.
 > They are not linked to special builds; but nightly builds can bring release candidates.
 
-# Beta / nightly / snapshots
+## Beta / nightly / snapshots
 
 Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD) makes **nightly** builds each night for **snapshots** builds (called also in OUDS context *beta builds*).
 The builds are available through TestFlight and are considered as snapshots / beta builds. Snapshots tags are made for each builds: a `ci` tags and a `Test_Flight` tag. They are suffixed by the commit hash which has been pull for builds. In theory, a `ci` tag means the stuff has already be built, and the `Test_Flight` tag means the build has been uploaded. No releases on GitHub are created here, [only lightweight tags](https://github.com/Orange-OpenSource/ouds-ios/tags).
@@ -66,7 +69,7 @@ In few words, each night we build new stuff and people can test as beta previews
 > But we can still create beta releases suffixed by -beta.
 > They can be used if some users need beta releases.
 
-# Alpha
+## Alpha
 
 Our [CI/CD pipeline](https://github.com/Orange-OpenSource/ouds-ios/wiki/5-%E2%80%90-About-the-CI-CD) can make alpha builds using branches to pull and build.
 The builds are available through TestFlight.
@@ -78,3 +81,23 @@ Only on-demand builds. There are for people wanting to test the app as is, for s
 
 > [!NOTE]
 > In some rare conditions there can be alpha releases of the Swift package suffixed by -alpha
+
+# Tags and commits signature
+
+Commits are mainly cryptographically signed, and also tags. This can be verified.
+You can get more details [on GitHub documentation](https://docs.github.com/en/authentication/managing-commit-signature-verification).
+
+## GitHub GPG signing
+
+GitHub can sign some commits automatically, like web-based commits.
+To verify their cryptographic signatures:
+1. Download the GitHub web-flow dedicated key at https://github.com/web-flow.gpg (supposing named when downloaded 'web--flow.gpg')
+2. Import the key in your GPG key chain with command `gpg --import web-flow.gpg`
+3. Of course a GPG solution like `gnupg`must be installed in your computer
+4. Run the Git verification command (`git verify-commit hash`, `git verify-tag name`, or `git log -v --show-signature`) and check the results
+
+## Maintainer GPG signing
+
+1. For @pylapp, get the key from [openpgp.og](https://keys.openpgp.org/vks/v1/by-fingerprint/8030BBE06B4F48F95BD082DA7D5AE4DCFF3A3435)
+2. Import it with `gpg --import` command
+3. Run the Git verification command (`git verify-commit hash`, `git verify-tag name`, or `git log -v --show-signature`) and check the results
