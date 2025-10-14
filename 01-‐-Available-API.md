@@ -40,4 +40,4 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |                  |               |               |      1.1.0         | ✅ | 🧪 |
 | [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)     |   0.18.0   |                  |               |               |      1.1.0         | ✅ | 🧪 |
 | Tag Input     |      |                  |               |               |               |               |
-| Text Input     |  0.20.0    |                  |               |               |     1.1.0          |       ✅        |         ❌      |
+| [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)     |  0.20.0    |                  |               |               |     1.1.0          |       ✅        |         ❌      |
