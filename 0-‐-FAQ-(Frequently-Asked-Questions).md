@@ -17,7 +17,6 @@ Today OUDS provides libraries for:
 The available themes with version [0.17.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.17.0) are:
 - the [Orange theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)
 - the [Orange Business Tools theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangebusinesstools/)
-- the [Orange Inverse theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangeinverse/)
 - the [Sosh theme](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)
 - the [Wireframe theme](https://ios.unified-design-system.orange.com/documentation/oudsthemeswireframe/)
 
@@ -36,7 +35,7 @@ You can find plenty of details in the official website at [unified-design-system
 
 # Why OUDS is under MIT license?
 
-To allow *Orange* subcontractors and affiliates, and also countries instances in fact, to use the OUDS products, it was necessary to provide the source code under an open source licence to avoid recharging or billing troubles within distinct juridical entities. *MIT* was enough permissive and understandable, so has been used. For legal reasons, it was not possible to keep internally the source code and give it to affiliates and subcontractors for free.
+To allow *Orange* subcontractors and affiliates, and also countries instances in fact, to use the OUDS products, it was necessary to provide the source code under an open source license to avoid recharging or billing troubles within distinct juridical entities. *MIT* was enough permissive and understandable, so has been used. For legal reasons, it was not possible to keep internally the source code and give it to affiliates and subcontractors for free.
 For the same reasons, no *inner source* license was applied, nor *common source* process.
 
 # OUDS is not ODS?
@@ -78,8 +77,8 @@ flowchart TD
 
 # How many tokens and components OUDS iOS provides?
 
-With version [0.19.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.19.0) we provide:
-- 1,932 tokens (390 core raw tokens, 76 Orange brand raw tokens, 49 Sosh brand raw tokens, 136 Wireframe brand raw tokens, 959 core semantic tokens, 322 core component tokens)
+With version [0.20.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.20.0) we provide:
+- 1,952 tokens (401 core raw tokens, 76 Orange brand raw tokens, 50 Sosh brand raw tokens, 137 Wireframe brand raw tokens, 958 core semantic tokens, 327 core component tokens)
 - 25 components and variants
 
 You can find below a Python script to compute the number of tokens and components.
