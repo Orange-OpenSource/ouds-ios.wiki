@@ -3,7 +3,6 @@
 Today several themes are available:
 - the [Orange theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)
 - the [Orange Business Tools theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangebusinesstools/)
-- the [Orange Inverse theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangeinverse/)
 - the [Sosh theme](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)
 - the [Wireframe theme](https://ios.unified-design-system.orange.com/documentation/oudsthemeswireframe)
 
@@ -16,13 +15,12 @@ A theme is, a fact, a big massive bucket of semantic and component tokens. We ch
 
 The object oriented paradigm implementation in Swift is a bit different that the one found with Java or Kotlin. For example we do not have abstract classes and Swift relies a lot in composition with protocols and extensions. Thus a theme can be composed using protocols containing as properties the semantics tokens. These tokens must also be overridable. Any default values and logic can be in a kind of fake abstract class named `OUDSTheme`. This theme will be then subclassed using OOP inheritance in the real default theme named `OrangeTheme`. Any other theme can be a subclass of `OrangeTheme` (e.g. country specific theme) or `OUDSTheme` (for white label).
 
-Each theme is defined in its own *Swift package library* with its own resources (like fonts or images). Some librairies can rely on others. For example the themes *Orange Inverse* and $Orange Business Tools* rely on the *Orange* theme. The *Sosh* and *Wireframe* themes do not rely on them.
+Each theme is defined in its own *Swift package library* with its own resources (like fonts or images). Some librairies can rely on others. For example the themes *Orange Business Tools* relies on the *Orange* theme. The *Sosh* and *Wireframe* themes do not rely on them.
 
 The "real", default theme to use for Orange products, will be the `OrangeTheme` providing in its module brand colors and icons.
-The `WireframeTheme`is more for prototypin, mockups and prooves of concept without any Orange elerated style.
+The `WireframeTheme`is more for prototyping, mockups and prooves of concept without any Orange related style.
 The `SoshTheme` theme is for Sosh products.
-The `OrangeBusinessToolsTheme` theme is for Orangeflavored apps with constraints of spaces and heavy UI.
-The `OrangeInverseTheme` theme is for very specific apps needing always dark UI.
+The `OrangeBusinessToolsTheme` theme is for Orange flavored apps with constraints of spaces and heavy UI.
 
 Themes must be able to override semantic tokens and components tokens, and use their own raw tokens without sharing them to other themes. The existing raw tokens, shared between all themes, are not overridable because their definitions are frozen.
 
