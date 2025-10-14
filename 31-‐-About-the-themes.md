@@ -73,7 +73,7 @@ If your tokens have kind of relationships between them, test them.
 
 ## Snapshot tests and design system toolbox app
 
-By adding a new theme you must keep updated [the design ssytem toolbox app](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox).
+By adding a new theme you must keep updated [the design system toolbox app](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox).
 
 In the _DesignToolbox_ target add your library in the *Frameworks, Librairies and Emebded Content* pane to let the app use your new theme.
 
