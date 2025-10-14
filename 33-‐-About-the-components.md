@@ -25,4 +25,5 @@ Available components are:
 - [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)
 - [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)
 - [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)
+- [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)
 - [Vertical Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)
