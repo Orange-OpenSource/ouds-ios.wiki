@@ -14,7 +14,7 @@ Today OUDS provides libraries for:
 
 # Which themes are provided?
 
-The available themes with version [0.17.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.17.0) are:
+The available themes with version [0.20.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.20.0) are:
 - the [Orange theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/)
 - the [Orange Business Tools theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangebusinesstools/)
 - the [Sosh theme](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)
