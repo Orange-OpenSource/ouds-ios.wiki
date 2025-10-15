@@ -62,7 +62,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 
 ## Components tokens
 
-|| Name                  | Added since | Last updated on | Deprecated since | Removed since |
+| Name                  | Added since | Last updated on | Deprecated since | Removed since |
 |-----------------------|-------------|-----------------|------------------|---------------|
 | [Badge Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/badgecomponenttokens)     |    0.10.0   |       0.17.0         |               |               |
 | Breadcrumb Component Tokens    |    0.10.0   |        0.11.0          |               |        0.12.0       |
