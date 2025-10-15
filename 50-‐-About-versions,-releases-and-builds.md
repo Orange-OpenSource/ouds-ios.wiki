@@ -1,9 +1,9 @@
 > [!TIP]
-> In few words, use stable releases for frozen product (x.y.z), release candidates for almost stable versions (-rc), snapshots (nightly) (-ci) for the quite up-to-date code base but maybe more unstable than release candidates.
+> In few words, use stable releases for frozen product (x.y.z), release candidates for almost stable versions (-rc), nightly (-ci) for the quite up-to-date code base but maybe more unstable than release candidates (no -SNAPSHOT tag exists).
 > beta (-beta) releases can be done on demand.
 > alpha (-alpha) releases are rare.
-> Beta / snapshots builds are linked to snapshot release.
-> Alpha builds do not have alpha release.
+> Beta / snapshots builds are linked are associated to a nightly tag.
+> Alpha builds do not have alpha tag.
 > Stable releases, and lots of commits can be cryptographically signed.
 
 ------
@@ -39,7 +39,7 @@ We add tags with the *-rc* suffix with an integer value in the end, starting by 
 
 ```text
 For example a release candidate for a future production release of version v0.20.0 
-will have a tag 0.20.0-rc1, then maybe 0.20.0-rc2, etc.
+will have a tag 0.20.0-rc.1, then maybe 0.20.0-rc.2, etc.
 ```
 
 > [!NOTE]
