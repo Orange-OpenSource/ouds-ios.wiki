@@ -113,3 +113,15 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Space Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacesemantictokens)                |   < 0.8.0   |         0.17.0         |               |               |
 | [Space Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacemultiplesemantictokens)        |   < 0.8.0   |       0.20.0           |               |               |
 
+## Core Raw tokens
+
+| Name                  | Added since | Last updated on | Deprecated since | Removed since |
+|-----------------------|-------------|-----------------|------------------|---------------|
+| [Border Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/borderrawtokens)     |   < 0.8.0   |      0.16.0      |               |               |
+| [Color Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/colorrawtokens)      |   < 0.8.0   |     0.20.0             |               |               |
+| [Color Mode Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/colormoderawtokens)      |   0.13.0   |     0.16.0             |               |               |
+| [Dimension Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/dimensionrawtokens)  |   < 0.8.0   |   0.16.0              |               |               |
+| [Elevation Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/elevationrawtokens)  |   < 0.8.0   |    0.16.0              |               |               |
+| [Font Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/fontrawtokens)       |   < 0.8.0   |     0.16.0            |               |               |
+| [Grid Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/gridrawtokens)       |   < 0.8.0   |      0.16.0            |               |               |
+| [Opacity Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/opacityrawtokens)    |   < 0.8.0   |    0.16.0              |               |               |
