@@ -113,7 +113,9 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Space Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacesemantictokens)                |   < 0.8.0   |         0.17.0         |               |               |
 | [Space Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacemultiplesemantictokens)        |   < 0.8.0   |       0.20.0           |               |               |
 
-## Core Raw tokens
+## Raw tokens
+
+### Core Raw tokens
 
 | Name                  | Added since | Last updated on | Deprecated since | Removed since |
 |-----------------------|-------------|-----------------|------------------|---------------|
@@ -126,21 +128,21 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Grid Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/gridrawtokens)       |   < 0.8.0   |      0.16.0            |               |               |
 | [Opacity Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/opacityrawtokens)    |   < 0.8.0   |    0.16.0              |               |               |
 
-## Orange raw tokens
+### Orange raw tokens
 
 | Name                  | Added since | Last updated on | Deprecated since | Removed since |
 |-----------------------|-------------|-----------------|------------------|---------------|
 | [Color Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/orangebrandcolorrawtokens)     |   < 0.8.0   |      0.16.0      |               |               |
 | [Font Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/orangebrandfontrawtokens)     |   < 0.8.0   |      0.17.0      |               |               |
 
-## Sosh raw tokens
+### Sosh raw tokens
 
 | Name                  | Added since | Last updated on | Deprecated since | Removed since |
 |-----------------------|-------------|-----------------|------------------|---------------|
 | [Color Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/soshbrandcolorrawtokens)     |   0.17.0   |    0.20.0        |               |               |
 | [Font Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/soshbrandfontrawtokens)     |  0.17.0   |            |               |               |
 
-## Wireframe raw tokens
+### Wireframe raw tokens
 
 | Name                  | Added since | Last updated on | Deprecated since | Removed since |
 |-----------------------|-------------|-----------------|------------------|---------------|
