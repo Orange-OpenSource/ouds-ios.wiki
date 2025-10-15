@@ -76,7 +76,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Expand Link Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/expandlinkcomponenttokens)     |    0.20.0   |                |               |               |
 | [Icon Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/iconcomponenttokens)     |    0.20.0   |                |               |               |
 | [Link Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/linkcomponenttokens)     |    0.10.0   |       0.16.0         |               |               |
-| [List Item Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/listitemcomponenttokens)     |    0.10.0   |      0.16.0           |               |      0.17.0         |
+| List Item Component Tokens     |    0.10.0   |      0.16.0           |               |      0.17.0         |
 | [Text Area Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/textareacomponenttokens)     |    0.17.0   |              |               |               |
 | [Text Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/textinputcomponenttokens)     |    0.17.0   |      0.18.0        |               |               |
 | [Pin Code Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/pincodeinputcomponenttokens)     |    0.17.0   |                  |               |               |
