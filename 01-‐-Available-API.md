@@ -2,7 +2,6 @@ Find below curated lists of tokens, components, modules and themes and the assoc
 
 # 🎨 Themes
 
-
 | Name                                                                                   | Added since | Deprecated since | Removed since | Figma version (brand) |
 |----------------------------------------------------------------------------------------|-------------|------------------|---------------|---------------|
 | [Orange](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) |   < 0.8.0   |                  |               |      2.0.1         |
@@ -10,6 +9,10 @@ Find below curated lists of tokens, components, modules and themes and the assoc
 | Orange Inverse     |   0.17.0    |                  |     0.20.0          |          1.5.0             |
 | [Sosh](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)     |   0.17.0    |                  |               |          2.0.1             |
 | [Wireframe](https://ios.unified-design-system.orange.com/documentation/oudsthemeswireframe/)     |   0.17.0    |                  |               |          2.0.1             |
+
+# 🎇 Modules
+
+No module yet.
 
 # ⚛️ Components
 
