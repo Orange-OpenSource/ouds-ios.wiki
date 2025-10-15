@@ -88,3 +88,28 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Switch Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/selectcomponenttokens)     |    0.10.0   |       0.16.0          |               |               |
 | [Tag Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/tagcomponenttokens)     |    0.10.0   |      0.16.0      |               |               |
 | [Tag Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/taginputcomponenttokens)     |    0.17.0   |            |               |               |
+
+## Semantic tokens
+
+| Name                                 | Added since | Last updated on | Deprecated since | Removed since |
+|--------------------------------------|-------------|-----------------|------------------|---------------|
+| [Border Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/bordersemantictokens)               |   < 0.8.0   |      0.17.0      |               |               |
+| [Color Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorsemantictokens)                |   < 0.8.0   |       0.20.0          |               |               |
+| [Color Mode Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormodesemantictokens/)                |   0.13.0   |       0.20.0          |               |               |
+| [Color Mode Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormodemultiplesemantictokens/)                |   0.13.0   |       0.17.0          |               |               |
+| [Color Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormultiplesemantictokens)       |   < 0.8.0   |       0.13.0          |               |               |
+| [Color Chart Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorchartsemantictokens)                |   0.17.0   |                 |               |               |
+| [Color Chart Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorchartmultiplesemantictokens)                |   0.17.0   |                 |               |               |
+| [Elevation Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationmultiplesemantictokens)        |   0.20.0   |                  |               |               |
+| [Elevation Composite Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationcompositesemantictokens)       |   < 0.8.0   |                  |               |               |
+| [Elevation Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationmultiplesemantictokens)        |   < 0.8.0   |     0.20.0            |               |               |
+| [Font Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontmultiplesemantictokens)       |   < 0.8.0   |                  |               |               |
+| [Font Composite Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontcompositesemantictokens)       |   < 0.8.0   |     0.13.0             |               |               |
+| [Font Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontsemantictokens)       |   < 0.8.0   |       0.20.0           |               |               |
+| [Grid Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/gridsemantictokens)                 |   < 0.8.0   |       0.16.0          |               |               |
+| [Opacity Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/opacitysemantictokens)              |   < 0.8.0   |        0.17.0          |               |                  |            |
+| [Size Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/sizemultiplesemantictokens)        |   < 0.8.0   |                  |               |               |
+| [Size Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/sizesemantictokens)                 |   < 0.8.0   |       0.16.0          |               |               || [Space Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacemultiplesemantictokens/)       |   < 0.8.0   |       0.17.0           |               |               |
+| [Space Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacesemantictokens)                |   < 0.8.0   |         0.17.0         |               |               |
+| [Space Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacemultiplesemantictokens)        |   < 0.8.0   |       0.20.0           |               |               |
+
