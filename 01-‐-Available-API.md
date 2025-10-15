@@ -57,3 +57,34 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)     |   0.18.0   |                  |               |               |      1.1.0         | ✅ | 🧪 |
 | Tag Input     |      |                  |               |               |               |               |
 | [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)     |  0.20.0    |                  |               |               |     1.1.0          |       ✅        |         ❌      |
+
+# 📀 Tokens
+
+## Components tokens
+
+|| Name                  | Added since | Last updated on | Deprecated since | Removed since |
+|-----------------------|-------------|-----------------|------------------|---------------|
+| [Badge Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/badgecomponenttokens)     |    0.10.0   |       0.17.0         |               |               |
+| Breadcrumb Component Tokens    |    0.10.0   |        0.11.0          |               |        0.12.0       |
+| [Bullet List Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/bulletlistcomponenttokens)     |    0.10.0   |        0.16.0           |               |               |
+| [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |    0.9.0   |        0.16.0           |               |               |
+| [Button Mono Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttonmonocomponenttokens)     |    0.16.0   |        0.18.0           |               |               |
+| [Checkbox Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/checkboxcomponenttokens)     |    0.10.0   |     0.16.0       |               |               |
+| [Chip Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/chipcomponenttokens)     |    0.10.0   |      0.16.0      |               |               |
+| [Control Item Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/controlitemcomponenttokens)|    0.13.0   |     0.16.0         |               |               |
+| [Divider Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/dividercomponenttokens)     |    0.13.0   |     0.16.0        |               |               |
+| [Expand Link Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/expandlinkcomponenttokens)     |    0.20.0   |                |               |               |
+| [Icon Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/iconcomponenttokens)     |    0.20.0   |                |               |               |
+| [Link Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/linkcomponenttokens)     |    0.10.0   |       0.16.0         |               |               |
+| [List Item Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/listitemcomponenttokens)     |    0.10.0   |      0.16.0           |               |      0.17.0         |
+| [Text Area Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/textareacomponenttokens)     |    0.17.0   |              |               |               |
+| [Text Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/textinputcomponenttokens)     |    0.17.0   |      0.18.0        |               |               |
+| [Pin Code Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/pincodeinputcomponenttokens)     |    0.17.0   |                  |               |               |
+| [Quantity Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/quantityinputcomponenttokens)     |    0.17.0   |                  |               |               |
+| [Radio Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/radiobuttoncomponenttokens)     |    0.12.0   |       0.16.0            |               |               |
+| [Select Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/selectomponenttokens)     |    0.10.0   |       0.11.0           |               |               |
+| [Select Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/selectinputcomponenttokens)     |    0.17.0   |                 |               |               |
+| [Skeleton Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/skeletoncomponenttokens)     |    0.10.0   |       0.16.0           |               |               |
+| [Switch Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/selectcomponenttokens)     |    0.10.0   |       0.16.0          |               |               |
+| [Tag Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/tagcomponenttokens)     |    0.10.0   |      0.16.0      |               |               |
+| [Tag Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/taginputcomponenttokens)     |    0.17.0   |            |               |               |
