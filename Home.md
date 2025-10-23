@@ -28,6 +28,8 @@ You may also need to refer to [some ongoing discussions](https://github.com/Oran
 #### 1 - Sprints 🏃
 
 * [Sprint management, issues, validation and release processes](https://github.com/Orange-OpenSource/ouds-ios/wiki/10-%E2%80%90-Sprint-management,-issues,-validation-and-release-processes)
+* [How to make release of Swift Package](https://github.com/Orange-OpenSource/ouds-ios/wiki/11-%E2%80%90-How-to-make-release-of-Swift-Package)
+* [How to make release of Design System Toolbox](https://github.com/Orange-OpenSource/ouds-ios/wiki/12-%E2%80%90-How-to-make-release-of-Design-System-Toolbox)
 
 #### 2 - How to 🧑‍🏫
 
