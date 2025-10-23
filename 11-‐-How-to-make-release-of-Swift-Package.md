@@ -21,7 +21,7 @@ Choose the type of early release you want:
 These tags must be done on *develop* branch.
 
 > [!TIP]
-> For example, given a future xxy.z. version 1.2.3, 
+> For example, given a future x.y.z. version 1.2.3, 
 > a release candidate n°1 will be tagged 1.2.3-rc.1,
 > a beta n°1 will be tagged 1.2.3-beta.1,
 > an alpha n°1 will be tagged 1.2.3-alpha.1
