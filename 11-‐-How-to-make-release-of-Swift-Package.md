@@ -1,6 +1,6 @@
 ## Steps
 
-This file lists all the steps to follow when releasing a new version of OUDS iOS.
+Here are all the steps to follow when releasing a new version of OUDS iOS.
 
 - [Make earlier release](#make-earlier-release-alpha-beta-release-candidate)
 - [Prepare release](#prepare-release)
