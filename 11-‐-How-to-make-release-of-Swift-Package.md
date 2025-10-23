@@ -1,4 +1,4 @@
-# Swift Package
+## Steps
 
 This file lists all the steps to follow when releasing a new version of OUDS iOS.
 
