@@ -1,6 +1,4 @@
-# Process to release the Swift Package and the Design System Toolbox
-
-## Swift Package
+# Swift Package
 
 This file lists all the steps to follow when releasing a new version of OUDS iOS.
 
