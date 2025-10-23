@@ -40,7 +40,7 @@ The actions to do are:
 ## Release OUDS iOS Swift Package
 
 > [!IMPORTANT]
-> You must make a release of the OUDS iOS Swift Package library before releasing the Design System Toolbox app.
+> You must [make a release of the OUDS iOS Swift Package library](https://github.com/Orange-OpenSource/ouds-ios/wiki/11-%E2%80%90-How-to-make-release-of-Swift-Package) before releasing the Design System Toolbox app.
 
 When the release is done according to the [process described in its project](https://github.com/Orange-OpenSource/ouds-ios/tree/develop/docs_release), change the package dependency of the app and use the suitable tag as version, i.e. point to the tag / version and not the branch. Update the package using Xcode to be sure the *Package.resolved* is updated.
 
