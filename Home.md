@@ -1,6 +1,6 @@
 # Why this wiki?
 
-You will find here some informations related to this GitHub project which do not have any suitable place in *DEVELOP*, *CONTRIBUTING* or *README* files. This documentation is more for the development team or any contributor looking for more details. Charts, scripts and other heavy content can be stored here. 
+You will find here some information related to this GitHub project which do not have any suitable place in *DEVELOP*, *CONTRIBUTING* or *README* files. This documentation is more for the development team or any contributor looking for more details. Charts, scripts and other heavy content can be stored here. Knowledge and things to keep alive the project are here.
 
 > [!CAUTION]
 > By working on, with or for OUDS iOS you agree this process, principles and ways to work
