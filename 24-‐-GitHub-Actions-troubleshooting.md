@@ -6,7 +6,7 @@ However unlike our internal solutions where we manage everything (e.g. local run
 
 # Troubleshooting guide
 
-## Swiftlint errors in GitHub Actions workflow but not locally
+## SwiftLint errors in GitHub Actions workflow but not locally
 
 We use the [SwiftLint GitHub Action](https://github.com/cirruslabs/swiftlint-action) to trigger *SwiftLint* in our sources and integrate the results in our codebase preview. But it is possible to have errors in GitHub Actions even if no error occurred locally on our computers. This is possible because we do not manage which version of _SwiftLint_ is used in the GitHub Action.
 To check if there are inconsistency with _SwiftLint_, here are some steps:
@@ -30,3 +30,11 @@ In fact, in GitHub Actions runners side, there are several Xcodes available, thu
 To fix the issue, you can check the name of the simulator you need once downloaded the newer version of Xcode, and update the Fastfile to use it. For snapshots tests ensure the commited versions are the good ones.
 
 Have a look on [this README](https://github.com/actions/runner-images/tree/main/images/macos) to get details of macOS runners and available environments in GitHub side.
+
+## Troubles with Xcode versions
+
+Because we use a GitHub Actions runner indexed by is macOS version (e.g. "macos-26"), we cannot freeze the buildchain and environment we use as they can be changed in the runners in use. It is thus possible to use an Xcode specific version in these runner some day, and the next day to have them unavailable because GitHub removed this version or changed it.
+
+Thus to choose the Xcode version you want, have a look [on this file listing all available versions](https://github.com/actions/runner-images/blob/main/images/macos/macos-26-arm64-Readme.md#xcode) and, using `xcode-select`, use the *path* value.
+
+For example, do not use */Applications/Xcode.app* as is could change but instead */Applications/Xcode_26.0.1.app*.
