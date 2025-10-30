@@ -1,5 +1,14 @@
 Find below curated lists of tokens, components, modules and themes and the associated OUDS iOS Swift Package API version providing them.
 
+# 🍏 Supported targets
+
+| Name          | Version   | Added since | 
+|---------------|-----------|-------------|
+| iOS           | 15        |   < 0.8.0   |
+| iPadOS        | 15        |   < 0.8.0   |
+| macOS         | 15        |   0.21.0    |
+| visionOS      | 26        |   0.21.0    |
+
 # 🎨 Themes
 
 | Name                                                                                   | Added since | Deprecated since | Removed since | Figma version (brand) |
