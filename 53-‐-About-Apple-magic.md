@@ -2,10 +2,12 @@ For newcomers on Apple development or contributors who want to define their own 
 
 # The Apple Team
 
-We use an *Apple Team* named *France Telecom* with identifier *MG2LSJNJB6*. These informations are public, you can find traces of them in the project Xcode settings.
+We use an *Apple Team* named *France Telecom* with identifier *MG2LSJNJB6*. These information are public, you can find traces of them in the project Xcode settings.
 You may need to join our team if you are an Orange subcontractor or employee, otherwise you will have to use another *Apple team*.
 
-We do not use *InHouse* account because demo apps can be shipped outside the company, and that's an infringement. Thus we use classic account with the limit of 100 devices.
+We do not use *InHouse* account because demo apps can be shipped outside the company, and that's an infringement. 
+In addition *InHouse* is not compatible with MDM solution like Intunes which can be integrated in devices used for tests.
+Thus we use classic account with the limit of 100 devices.
 
 Want to manage that? Go to [developer.apple.com](https://developer.apple.com/account).
 
@@ -20,11 +22,11 @@ Want to manage that? Go to [developer.apple.com](https://developer.apple.com/acc
 
 # The Design System Toolbox app
 
-We defined an *app*, named *Design System Toolbox (Swift)*. These are other apps named _Design Toolbox Flutter_ related to the OUDS [Flutter library](https://github.com/Orange-OpenSource/ouds-flutter).
+We defined an *app*, named *Design System Toolbox (Swift)*. There is another app named _Design Toolbox Flutter_ related to the OUDS [Flutter library](https://github.com/Orange-OpenSource/ouds-flutter).
 
 # TestFlight
 
-The *Apple app* is used only for *TestFlight*, no production app will be shipped from there.
+The *Apple app* is used mainly for *TestFlight*, no production app will be shipped from there.
 This app is strongly related to an *App ID* used as *bundle identifier* in Xcode side: *com.orange.ouds.demoapp*.
 
 Teams for external tests have been defined so as to send alpha, beta or pseudo-production builds: *alpha-team*, *beta-team* and *public-access*. Contact us if you want to join the party!
