@@ -242,6 +242,7 @@ We use a script to prepare the workspace
 # SPDX-FileCopyrightText: Copyright (c) Orange SA
 # SPDX-License-Identifier: MIT
 
+
 set -euxo pipefail
 
 # Exit codes
@@ -311,7 +312,7 @@ if [[ -z $GITHUB_REPO_NAME ]]; then
     exit $EXIT_STATUS_ERROR_NO_PROJECT
 fi
 
-TAG_OR_BRANCH=$3 # e.g. "main" for stable, "develop" for beta, other branch name for alpha
+TAG_OR_BRANCH=$3 # e.g. "main" for production, "develop" for beta, other branch name for alpha
 if [[ -z $TAG_OR_BRANCH ]]; then
     DisplayUsage
     exit $EXIT_STATUS_ERROR_MISSING_TAG_OR_BRANCH
@@ -327,8 +328,8 @@ Assert "OUDS_APPLE_KEY_CONTENT" "$OUDS_APPLE_KEY_CONTENT"
 Assert "OUDS_FASTLANE_APPLE_ID" "$OUDS_FASTLANE_APPLE_ID"
 Assert "OUDS_DEVELOPER_PORTAL_TEAM_ID" "$OUDS_DEVELOPER_PORTAL_TEAM_ID"
 Assert "OUDS_DEVELOPER_BUNDLE_IDENTIFIER" "$OUDS_DEVELOPER_BUNDLE_IDENTIFIER"
-Assert "OUDS_BUILD_CERTIFICATE_BASE64" "$OUDS_BUILD_CERTIFICATE_BASE64"
-Assert "OUDS_BUILD_PROVISIONING_PROFILE_BASE64" "$OUDS_BUILD_PROVISIONING_PROFILE_BASE64"
+Assert "OUDS_DISTRIBUTION_BUILD_CERTIFICATE_BASE64" "$OUDS_DISTRIBUTION_BUILD_CERTIFICATE_BASE64"
+Assert "OUDS_IOS_BUILD_PROVISIONING_PROFILE_BASE64" "$OUDS_IOS_BUILD_PROVISIONING_PROFILE_BASE64"
 Assert "OUDS_P12_PASSWORD" "$OUDS_P12_PASSWORD"
 Assert "OUDS_KEYCHAIN_PASSWORD" "$OUDS_KEYCHAIN_PASSWORD"
 
@@ -368,6 +369,7 @@ fi
 echo "IOS_APP_COMMIT_SHA=$release_commit_sha" >> .env # Store environment variables for GitLab jobs
 
 echo "✅ It seems all environment variables are defined, let's continue"
+
 ```
 
 ## GitHub download Shell script
