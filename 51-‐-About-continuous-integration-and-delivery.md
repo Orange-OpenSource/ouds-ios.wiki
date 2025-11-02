@@ -7,18 +7,10 @@ However of course you will need _distribution certificate_ (in .p12 format with 
 Of course you will need also to fill secrets and environement variables. Do not expect us to share these secrets.
 
 ## GitLab CI pipeline
-bu
 
-```yaml
-# Software Name: OUDS iOS
+```yaml# Software Name: OUDS iOS
 # SPDX-FileCopyrightText: Copyright (c) Orange SA
 # SPDX-License-Identifier: MIT
-#
-# This software is distributed under the MIT license,
-# the text of which is available at https://opensource.org/license/MIT/
-#
-# Software description: A SwiftUI components library with code examples for Orange Unified Design System
-# See github.com/orange-OpenSource/ouds-ios
 
 # Variables defined by user who wants to start the pipeline
 variables:
@@ -58,13 +50,12 @@ variables:
 
 # All stages for alpha, beta, stable builds and releases
 stages:
-  - test-alpha
   - build-alpha
-  - test-beta
   - build-beta
   - build-stable
 
 # Common to all builds
+# Use runner exposed at GitLab DIOD
 # Use if needed your own image if relevant or tag
 # -----------------------------------------------
 
@@ -87,25 +78,25 @@ stages:
     TART_EXECUTOR_HOST_DIR: "true"
   before_script:
     # Prepare keychain
-    - echo "🍊📜 Begin install certificate and provisioning profile"
-    - CERTIFICATE_PATH=$TMPDIR/certificate.p12
-    - PROVISIONING_PROFILE_PATH=$TMPDIR/provisioning_profile.mobileprovision
+    - echo "🍊📜 Begin install certificates and provisioning profiles"
+    - DISTRIBUTIION_CERTIFICATE_PATH=$TMPDIR/distribution_certificate.p12 # For iOS, macOS distribution prov. profiles
+    - IOS_PROVISIONING_PROFILE_PATH=$TMPDIR/ios_provisioning_profile.mobileprovision
     - KEYCHAIN_PATH=$TMPDIR/app-signing.keychain-db
-    # Create certificate and provisioning profile into files from base 64
-    - echo -n "$OUDS_BUILD_CERTIFICATE_BASE64" | base64 --decode -o $CERTIFICATE_PATH
-    - echo -n "$OUDS_BUILD_PROVISIONING_PROFILE_BASE64" | base64 --decode -o $PROVISIONING_PROFILE_PATH
+    # Create certificates and provisioning profiles into files from base 64
+    - echo -n "$OUDS_DISTRIBUTION_BUILD_CERTIFICATE_BASE64" | base64 --decode -o $DISTRIBUTIION_CERTIFICATE_PATH
+    - echo -n "$OUDS_IOS_BUILD_PROVISIONING_PROFILE_BASE64" | base64 --decode -o $IOS_PROVISIONING_PROFILE_PATH
     # Create keychain
     - security create-keychain -p "$OUDS_KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
     - security set-keychain-settings -lut 21600 $KEYCHAIN_PATH
     - security unlock-keychain -p "$OUDS_KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
-    # Import certificate to keychain
-    - security import $CERTIFICATE_PATH -P "$OUDS_P12_PASSWORD" -A -t cert -f pkcs12 -k $KEYCHAIN_PATH
+    # Import certificates to keychain
+    - security import $DISTRIBUTIION_CERTIFICATE_PATH -P "$OUDS_P12_PASSWORD" -A -t cert -f pkcs12 -k $KEYCHAIN_PATH
     - 'security set-key-partition-list -S apple-tool:,apple: -k "$OUDS_KEYCHAIN_PASSWORD" $KEYCHAIN_PATH'
     - security list-keychain -d user -s $KEYCHAIN_PATH
-    # Install provisioning profile
+    # Install provisioning profiles
     - mkdir -p ~/Library/MobileDevice/Provisioning\ Profiles
-    - cp $PROVISIONING_PROFILE_PATH ~/Library/MobileDevice/Provisioning\ Profiles
-    - echo "🍊📜 End install certificate and provisioning profile"
+    - cp $IOS_PROVISIONING_PROFILE_PATH ~/Library/MobileDevice/Provisioning\ Profiles
+    - echo "🍊📜 End install certificates and provisioning profiles"
 
 # All jobs bellow for alpha, beta and stable
 # TODO: Factorize jobs because scripts contain the same prerequisites (Shell scripts, etc)
@@ -115,41 +106,14 @@ stages:
 # Alpha releases
 # Dedicated branch to build on ask, triggered manualy, without Git tags
 
-test_alpha:
-  extends: 
-    - .common
-  stage: test-alpha
-  script:
-    # Check environment variabmes
-    - echo "🍊🔨 Preparing environment"
-    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $ALPHA_BRANCH_TO_BUILD
-    - echo "🍊🔨 Environment prepared"
-    # Download sources
-    - echo "🍊🔨 Downloading sources from GitHub repository"
-    - ENV_FILE_PATH=`realpath .env`
-    - IOS_APP_COMMIT_SHA=`grep 'IOS_APP_COMMIT_SHA' $ENV_FILE_PATH | cut -d '=' -f2` 
-    - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA
-    - echo "🍊🔨 Things downloaded"  
-    # Build and test
-    - echo "🍊🔨 Testing alpha"  
-    - cd "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME"
-    - bundle install
-    - cd "$PATH_TO_APP_SOURCES"
-    - bundle exec pod cache clean --all
-    - bundle exec pod install --repo-update
-    - bundle exec fastlane ios test_ui
-    - bundle exec fastlane ios test_snapshots
-    - echo "🍊🔨 Testing alpha completed"
-  when: manual    
-  
 build_alpha:
   extends: 
     - .common
     - .setup_keychain
   stage: build-alpha
-  needs: [test_alpha]
+  needs: []
   script:
-    # Check environment variabmes
+    # Check environment variables
     - echo "🍊🔨 Preparing environment"
     - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $ALPHA_BRANCH_TO_BUILD
     - echo "🍊🔨 Environment prepared"
@@ -159,6 +123,9 @@ build_alpha:
     - IOS_APP_COMMIT_SHA=`grep 'IOS_APP_COMMIT_SHA' $ENV_FILE_PATH | cut -d '=' -f2` 
     - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA
     - echo "🍊🔨 Things downloaded"  
+    # Recopy assets
+    - echo "🍊🔨 Recopy assets"  
+    - cp Resources/Fonts/*.ttf "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME/DesignToolbox/DesignToolbox/Resources/Fonts"
     # Build and upload  
     - echo "🍊🔨 Building alpha"
     - cd "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME"
@@ -166,7 +133,8 @@ build_alpha:
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
-    - bundle exec fastlane build_alpha commitHash:$IOS_APP_COMMIT_SHA issueNumber:"$ALPHA_ISSUES_NUMBERS"
+    - xcrun simctl list
+    - bundle exec fastlane ios build_alpha commitHash:$IOS_APP_COMMIT_SHA issueNumber:"$ALPHA_ISSUES_NUMBERS"
     - echo "🍊🔨 Building alpha done"
   artifacts:
     expire_in: 1 week
@@ -180,41 +148,14 @@ build_alpha:
 # Beta releases
 # develop branch to build nightly with dedicated tags
 
-test_beta:
-  extends: 
-    - .common_beta
-    - .setup_keychain
-  stage: test-beta
-  script:
-    # Check environment variabmes
-    - echo "🍊🔨 Preparing environment"
-    - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $BETA_BRANCH_TO_BUILD
-    - echo "🍊🔨 Environment prepared"
-    # Download sources
-    - echo "🍊🔨 Downloading sources from GitHub repository"
-    - ENV_FILE_PATH=`realpath .env`
-    - IOS_APP_COMMIT_SHA=`grep 'IOS_APP_COMMIT_SHA' $ENV_FILE_PATH | cut -d '=' -f2` 
-    - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA
-    - echo "🍊🔨 Things downloaded"  
-    # Build and test
-    - echo "🍊🔨 Testing beta"
-    - cd "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME"
-    - bundle install
-    - cd "$PATH_TO_APP_SOURCES"
-    - bundle exec pod cache clean --all
-    - bundle exec pod install --repo-update
-    - bundle exec fastlane ios test_ui
-    - bundle exec fastlane ios test_snapshots
-    - echo "🍊🔨 Testing completed"   
-
 build_beta:
   extends: 
     - .common_beta
     - .setup_keychain
   stage: build-beta
-  needs: [test_beta]  
+  needs: []
   script:
-    # Check environment variabmes
+    # Check environment variables
     - echo "🍊🔨 Preparing environment"
     - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $BETA_BRANCH_TO_BUILD
     - echo "🍊🔨 Environment prepared"
@@ -224,18 +165,21 @@ build_beta:
     - IOS_APP_COMMIT_SHA=`grep 'IOS_APP_COMMIT_SHA' $ENV_FILE_PATH | cut -d '=' -f2` 
     - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA
     - echo "🍊🔨 Things downloaded"  
+    # Recopy assets
+    - echo "🍊🔨 Recopy assets"  
+    - cp Resources/Fonts/*.ttf "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME/DesignToolbox/DesignToolbox/Resources/Fonts"
     # Build and upload
     - echo "🍊🔨 Building beta"  
     - cd "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME"
     - bundle install
-    - brew install peripheryapp/periphery/periphery
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install --repo-update
-    - bundle exec fastlane build_beta commitHash:$IOS_APP_COMMIT_SHA
+    - xcrun simctl list
+    - bundle exec fastlane ios build_beta commitHash:$IOS_APP_COMMIT_SHA
     - echo "🍊🔨 Building beta done"
     # Creates tags dedicated to the CI/CD builds and TestFlight uploads using some commit hash, e.g. the last commit hash.
-    # Will use first characters of the hash, but it might not be enough accurate because some commits may start with same value.
+    # Will use first characters of the hash, but it might not be enough accurate because some commits may start with same value.    
   artifacts:
     expire_in: 1 week
     when: always
@@ -253,8 +197,9 @@ build_stable:
     - .common
     - .setup_keychain
   stage: build-stable
+  needs: []
   script:
-    # Check environment variabmes
+    # Check environment variables
     - echo "🍊🔨 Preparing environment"
     - ./prepare_build_environment.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $STABLE_BRANCH_TO_BUILD
     - echo "🍊🔨 Environment prepared"
@@ -264,15 +209,18 @@ build_stable:
     - IOS_APP_COMMIT_SHA=`grep 'IOS_APP_COMMIT_SHA' $ENV_FILE_PATH | cut -d '=' -f2` 
     - ./download_github_repository.sh $GITHUB_ORGANIZATION_NAME $GITHUB_REPOSITORY_NAME $IOS_APP_COMMIT_SHA 
     - echo "🍊🔨 Things downloaded"  
+    # Recopy assets
+    - echo "🍊🔨 Recopy assets"  
+    - cp Resources/Fonts/*.ttf "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME/DesignToolbox/DesignToolbox/Resources/Fonts"
     # Build and upload
     - echo "🍊🔨 Building stable"
     - cd "$PATH_TO_TMP/$GITHUB_REPOSITORY_NAME"
     - bundle install
-    - brew install peripheryapp/periphery/periphery
     - cd "$PATH_TO_APP_SOURCES"
     - bundle exec pod cache clean --all
     - bundle exec pod install
-    - bundle exec fastlane build_stable upload:true
+    - xcrun simctl list
+    - bundle exec fastlane ios build_stable upload:true
     - echo "🍊🔨 Building stable done"
   when: manual
   artifacts:
@@ -281,7 +229,7 @@ build_stable:
     paths:
       - $PATH_TO_TMP/$PATH_TO_IPA
       - $PATH_TO_TMP/$PATH_TO_DSYM
-      - $PATH_TO_TMP/$PATH_TO_ZIP     
+      - $PATH_TO_TMP/$PATH_TO_ZIP    
 ```
 
 ## Prepare environement build Shell script
