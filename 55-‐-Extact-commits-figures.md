@@ -13,3 +13,9 @@ Extract commits where *Suggested-by* field are defined in commit body.
 ```shell
 git log --pretty=format:"%H%n%s%n%b" | grep -A 10 -E 'Suggested-by'
 ```
+
+# Count commits by author
+
+```shell
+git shortlog -s -n
+```
