@@ -17,6 +17,7 @@ Available components are:
 - [Colored Surface](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscoloredsurface)
 - [Filter Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsfilterchip/)
 - [Horizontal Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)
+- [Input tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinputtag/)
 - [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink/)
 - [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio/)
 - [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem/)
