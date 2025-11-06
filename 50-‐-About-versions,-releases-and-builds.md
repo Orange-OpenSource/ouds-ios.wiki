@@ -1,9 +1,10 @@
 > [!TIP]
-> In few words, use stable releases for frozen product (x.y.z), release candidates for almost stable versions (-rc), nightly (-ci) for the quite up-to-date code base but maybe more unstable than release candidates (no -SNAPSHOT tag exists).
-> beta (-beta) releases can be done on demand.
-> alpha (-alpha) releases are rare.
-> Beta / snapshots builds are linked are associated to a nightly tag.
-> Alpha builds do not have alpha tag.
+> In few words, use stable releases for frozen product (x.y.z), release candidates for almost stable versions (-rc), beta releases (-beta) for a bit up-to-date code base but maybe more unstable than release candidates.
+> SNAPSHOT is always the last state of the codebase in develop version.
+> beta (-beta) releases are for beta versions of the codebase.
+> alpha (-alpha) releases are rare and are for alpha versions of the codebase, can be done on demande
+> Beta / snapshots builds are linked and associated to a nightly tag (ci/, Test_Flight/)
+> Alpha builds do not have alpha tag and are builds for specific features.
 > Stable releases, and lots of commits can be cryptographically signed.
 
 ------
@@ -26,11 +27,11 @@ and if possible a tag 0.20.0 for the design system toolbox app
 with associated releases
 ```
 
-In fact, the design system toolbox app has production releases, as an image of the library production release. The most interesting thing is the library version ; any production build is tagged and considered frozen.
+In fact, the design system toolbox app has production releases, as an image of the library production release. The most interesting thing is the library version; any production build is tagged and considered frozen.
 
 > [!NOTE]
 > This operation is partially automatic.
-> Releases are done in both Swift package and design system toolbox app repoistories.
+> Releases are done in both Swift package and design system toolbox app repositories.
 
 ## Release candidates
 
@@ -44,7 +45,7 @@ will have a tag 0.20.0-rc.1, then maybe 0.20.0-rc.2, etc.
 
 > [!NOTE]
 > This operation is not automatic.
-> Such tags / release candidates are done only in the Swift package repo.
+> Such tags / release candidates are done in the Swift package repo and the design toolbox repo to keep things clear.
 > They are not linked to special builds; but nightly builds can bring release candidates.
 
 ## Beta / nightly / snapshots
@@ -63,6 +64,7 @@ In few words, each night we build new stuff and people can test as beta previews
 > [!NOTE]
 > This operation is automatic.
 > This operation is done on the design system toolbox repository.
+> It was before done on the Swift Package repository when the app was hosted inside it.
 
 > [!NOTE]
 > Snapshots release are prefixed by ci/
