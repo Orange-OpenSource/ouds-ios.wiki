@@ -137,6 +137,7 @@ build_alpha:
     - xcrun simctl list
     - bundle exec fastlane ios build_alpha commitHash:$IOS_APP_COMMIT_SHA issueNumber:"$ALPHA_ISSUES_NUMBERS"
     - echo "🍊🔨 Building alpha done"
+  when: manual
   artifacts:
     expire_in: 1 week
     when: always
