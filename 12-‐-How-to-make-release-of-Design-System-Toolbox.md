@@ -6,6 +6,7 @@ Here are the steps to follow when releasing a new version of Design System Toolb
 - [Release OUDS iOS Swift Package](#release-ouds-ios-swift-package)
 - [Prepare release](#prepare-release)
 - [Release](#release)
+  * [Update Git main branch](#update-git-main-branch)
   * [Publish release to GitHub](#publish-release-to-github)
 - [Prepare Next Release](#prepare-next-release)
 
