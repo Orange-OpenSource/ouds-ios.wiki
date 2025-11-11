@@ -160,19 +160,49 @@ You can also [look inside this commit](https://github.com/Orange-OpenSource/ouds
 > Keep in mind the project uses GitHub immutable release: when the release is done the tag will be blocked
 > and the associated release won't be editable. The tag won't be usable then.
 
-- Make the stable build in your internal runner (e.g. in our side GitLab CI or locally if Fastlane used)
+- Define the ZIP archive of the documentation by compressing all doccarchives files into one ZIP, and add it in artifact. The doccarchives to compress must be exported from the Xcode pane after documentation build. Name the archive *ouds-doccarchive.zip*.
 
-- Get the artifacts (app zip, dSYm zip, IPA) when build is done and compress them in an *AppStore.zip* file. You should get previous reelase artifact to copy/paste AppStore screenshots.
-
-- (optional but recommended) Sign the archive with GPG to get the AppStore.zip.asc file
+- (optional but recommended) Sign the archive with GPG to get the ouds-doccarchive.zip.asc file
 
 ```shell
-gpg --armor --detach-sign AppStorezip
+gpg --armor --detach-sign ouds-doccarchive.zip
 # Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign AppStore.zip
+# gpg --local-user KEY_ID --armor --detach-sign ouds-doccarchive.zip
 ```
 
-- Go to [GitHub Releases](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/releases).
+- Export from documentation build the tutorial and renamed to *Tutorial.doccarchive.zip*
+
+- (optional but recommended) Sign the archive with GPG to get the Tutorial.doccarchive.zip.asc file
+
+```shell
+gpg --armor --detach-sign Tutorial.doccarchive.zip.zip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign Tutorial.doccarchive.zip
+```
+
+- Download the GitHub Page branch content as zip, rename it to *ouds-ios-gh-pages.zip*
+
+- (optional but recommended) Sign the archive with GPG to get the ouds-ios-gh-pages.zip.asc file
+
+```shell
+gpg --armor --detach-sign ouds-ios-gh-pages.zip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign ouds-ios-gh-pages.zip
+```
+
+- Clone the [wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) (available at https://github.com/Orange-OpenSource/ouds-ios.wiki.git), compress its content as ZIP, rename to *ouds-ios.wiki.zip*
+
+- (optional but recommended) Sign the archive with GPG to get the ouds-ios.wiki.zip.asc file
+
+```shell
+gpg --armor --detach-sign ouds-ios.wiki.zip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign ouds-ios.wiki.zip
+```
+
+- From previous release get wiki assets first, then sign it like wiki archive (optional but recommended)
+
+- Go to [GitHub Releases](https://github.com/Orange-OpenSource/ouds-ios/releases).
 
 - Click on `Draft a new release`.
 
