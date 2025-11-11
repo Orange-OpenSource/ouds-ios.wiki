@@ -159,49 +159,19 @@ You can also [look inside this commit](https://github.com/Orange-OpenSource/ouds
 > Keep in mind the project uses GitHub immutable release: when the release is done the tag will be blocked
 > and the associated release won't be editable. The tag won't be usable then.
 
-- Define the ZIP archive of the documentation by compressing all doccarchives files into one ZIP, and add it in artifact. The doccarchives to compress must be exported from the Xcode pane after documentation build. Name the archive *ouds-doccarchive.zip*.
+- Make the stable build in your internal runner (e.g. in our side GitLab CI or locally if Fastlane used)
 
-- (optional but recommended) Sign the archive with GPG to get the ouds-doccarchive.zip.asc file
+- Get the artifacts (app zip, dSYm zip, IPA) when build is done and compress them in an *AppStore.zip* file. You should get previous reelase artifact to copy/paste AppStore screenshots.
 
-```shell
-gpg --armor --detach-sign ouds-doccarchive.zip
-# Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign ouds-doccarchive.zip
-```
-
-- Export from documentation build the tutorial and renamed to *Tutorial.doccarchive.zip*
-
-- (optional but recommended) Sign the archive with GPG to get the Tutorial.doccarchive.zip.asc file
+- (optional but recommended) Sign the archive with GPG to get the AppStore.zip.asc file
 
 ```shell
-gpg --armor --detach-sign Tutorial.doccarchive.zip.zip
+gpg --armor --detach-sign AppStorezip
 # Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign Tutorial.doccarchive.zipzip
+# gpg --local-user KEY_ID --armor --detach-sign AppStore.zip
 ```
 
-- Download the GitHub Page branch content as zip, rename it to *ouds-ios-gh-pages.zip*
-
-- (optional but recommended) Sign the archive with GPG to get the ouds-ios-gh-pages.zip.asc file
-
-```shell
-gpg --armor --detach-sign ouds-ios-gh-pages.zip
-# Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign ouds-ios-gh-pages.zip
-```
-
-- Clone the [wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) (available at https://github.com/Orange-OpenSource/ouds-ios.wiki.git), compress its content as ZIP, rename to *ouds-ios.wiki.zip*
-
-- (optional but recommended) Sign the archive with GPG to get the ouds-ios.wiki.zip.asc file
-
-```shell
-gpg --armor --detach-sign ouds-ios.wiki.zip
-# Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign ouds-ios.wiki.zip
-```
-
-- From previous release get wiki assets first, then sign it like wiki archive (optional but recommended)
-
-- Go to [GitHub Releases](https://github.com/Orange-OpenSource/ouds-ios/releases).
+- Go to [GitHub Releases](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/releases).
 
 - Click on `Draft a new release`.
 
@@ -222,14 +192,12 @@ gpg --armor --detach-sign ouds-ios.wiki.zip
 
 - Upload all artifacts (zips and .asc files)
 
-- Publish and create a discussion from this release four announcements
+- Publish the release
 
-- Close the previous release discussion, lock and unpin it. Pin the new discussion for the release, and add in comments the sprint number and the app details in production mode. [This is an example of a release discussion](https://github.com/Orange-OpenSource/ouds-ios/discussions/606) and [a detailed comment](https://github.com/Orange-OpenSource/ouds-ios/discussions/358#discussioncomment-11608399).
-
-A bit lost? Quite simple: [look this release and do the same thing](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.21.0).
+A bit lost? Quite simple: [look this release and do the same thing](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/releases/tag/0.21.0).
 
 > [!Important]
-> You must make a release of the Design System Toolbox app after this release so as to make the app se the new stable version of this Swift package
+> You must make a release of the OUDS Swoft Package before this release so as to make the app point to the stable tag
 
 ## Prepare next release
 
