@@ -153,15 +153,57 @@ You can also [look inside this commit](https://github.com/Orange-OpenSource/ouds
 ### Publish release to GitHub
 
 > [!CAUTION]
-> Prefer creating a tag lcoally to cryptographically sign it (if you sue for example GPG).
+> Prefer creating a tag locally to cryptographically sign it (if you used for example GPG).
 > Keep in mind the project uses GitHub immutable release: when the release is done the tag will be blocked
 > and the associated release won't be editable. The tag won't be usable then.
+
+- Define the ZIP archive of the documentation by compressing all doccarchives files into one ZIP, and add it in artifact. The doccarchives to compress must be exported from the Xcode pane after documentation build. Name the archive *ouds-doccarchive.zip*.
+
+- (optional but recommended) Sign the archive with GPG to get the ouds-doccarchive.zip.asc file
+
+```shell
+gpg --armor --detach-sign ouds-doccarchive.zip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign ouds-doccarchive.zip
+```
+
+- Export from documentation build the tutorial and renamed to *Tutorial.doccarchive.zip*
+
+- (optional but recommended) Sign the archive with GPG to get the Tutorial.doccarchive.zip.asc file
+
+```shell
+gpg --armor --detach-sign Tutorial.doccarchive.zip.zip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign Tutorial.doccarchive.zipzip
+```
+
+- Download the GitHub Page branch content as zip, rename it to *ouds-ios-gh-pages.zip*
+
+- (optional but recommended) Sign the archive with GPG to get the ouds-ios-gh-pages.zip.asc file
+
+```shell
+gpg --armor --detach-sign ouds-ios-gh-pages.zip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign ouds-ios-gh-pages.zip
+```
+
+- Clone the [wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) (available at https://github.com/Orange-OpenSource/ouds-ios.wiki.git), compress its content as ZIP, rename to *ouds-ios.wiki.zip*
+
+- (optional but recommended) Sign the archive with GPG to get the ouds-ios.wiki.zip.asc file
+
+```shell
+gpg --armor --detach-sign ouds-ios.wiki.zip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign ouds-ios.wiki.zip
+```
+
+- From previous release get wiki assets first, then sign it like wiki archive (optional but recommended)
 
 - Go to [GitHub Releases](https://github.com/Orange-OpenSource/ouds-ios/releases).
 
 - Click on `Draft a new release`.
 
-- Create a new tag X.Y.Z (following semantic versioning principles)
+- Chose a previously cryptographically signed Git tag (X.Y.Z), or if not create new one (following semantic versioning principles)
 
 - Add release notes and verify using the preview tab. Use *git-cliff* to build the release note to copy/paste in the release description
 
@@ -173,20 +215,16 @@ You can also [look inside this commit](https://github.com/Orange-OpenSource/ouds
 
 > [!TIP]
 > X can be a commit hash or the last tag for example.
-> Y should be HEAD.
+> Y should be HEAD or the new tag if it exists
 > Run this command on main branch.    
 
-- Optionally check `Set as a pre-release` and click `Publish release`. Create a discussion from this release four announcements
+- Upload all artifacts (zips and .asc files)
 
-- Define the ZIP archive of the documentation by compressing all doccarchives files into one ZIP, and add it in artefact
+- Publish and create a discussion from this release four announcements
 
-- Download the GitHub Page branch content as zip, and upload in artefact
+- Close the previous release discussion, lock and unpin it. Pin the new discussion for the release, and add in comments the sprint number and the app details in production mode. [This is an example of a release discussion](https://github.com/Orange-OpenSource/ouds-ios/discussions/606) and [a detailed comment](https://github.com/Orange-OpenSource/ouds-ios/discussions/358#discussioncomment-11608399).
 
-- Clone the [wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) (available at https://github.com/Orange-OpenSource/ouds-ios.wiki.git), compress its content as ZIP, and place the ZIP in artefacts
-
-- Close the previous release discussion, lock and unpin it. Pin the new discussion for the release, and add in comments the sprint number and the app details in production mode. [This is an exemple of a release discussion](https://github.com/Orange-OpenSource/ouds-ios/discussions/606) and [a detailed comment](https://github.com/Orange-OpenSource/ouds-ios/discussions/358#discussioncomment-11608399).
-
-A bit lost? Quite simple: [look this release and do the same thing](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.17.0).
+A bit lost? Quite simple: [look this release and do the same thing](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/0.21.0).
 
 > [!Important]
 > You must make a release of the Design System Toolbox app after this release so as to make the app se the new stable version of this Swift package
