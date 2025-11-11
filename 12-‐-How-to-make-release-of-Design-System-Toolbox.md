@@ -157,79 +157,55 @@ Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
 
 ### Publish release to GitHub
 
+### Publish release to GitHub
+
 > [!CAUTION]
-> Prefer creating a tag lcoally to cryptographically sign it (if you sue for example GPG).
+> Prefer creating a tag locally to cryptographically sign it (if you used for example GPG).
 > Keep in mind the project uses GitHub immutable release: when the release is done the tag will be blocked
 > and the associated release won't be editable. The tag won't be usable then.
+
+- Make the stable build in your internal runner (e.g. in our side GitLab CI or locally if Fastlane used)
+
+- Get the artifacts (app zip, dSYm zip, IPA) when build is done and compress them in an *AppStore.zip* file. You should get previous reelase artifact to copy/paste AppStore screenshots.
+
+- (optional but recommended) Sign the archive with GPG to get the AppStore.zip.asc file
+
+```shell
+gpg --armor --detach-sign AppStorezip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign AppStore.zip
+```
 
 - Go to [GitHub Releases](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/releases).
 
 - Click on `Draft a new release`.
 
-- Create a new tag X.Y.Z (following semantic versioning principles)
+- Chose a previously cryptographically signed Git tag (X.Y.Z), or if not create new one (following semantic versioning principles)
 
 - Add release notes and verify using the preview tab. Use *git-cliff* to build the release note to copy/paste in the release description
 
     ```shell
+    # Where X is the previous tag and Y the new freshly created tag or HEAD
+    # Run in main branch of course.
     git-cliff --config .github/cliff.toml --output RELEASE_NOTE.md X..Y
     ```
 
 > [!TIP]
 > X can be a commit hash or the last tag for example.
-> Y should be HEAD.
-> Run this comman on main branch.
+> Y should be HEAD or the new tag if it exists
+> Run this command on main branch.    
 
-- Optionally check `Set as a pre-release` and click `Publish release`, otherwise create the release.
+- Upload all artifacts (zips and .asc files)
 
-- Launch a job on your runner to build the demo application
-
-- Or use _Fastlane_ command:
-    ```shell
-    # For comments on issues and tags management
-    export GITHUB_ACCESS_TOKEN=<your_github_personal_token>
-
-    # Variables for upload to TestFlight
-    export OUDS_APPLE_KEY_ID=<your_key_ID>
-    export OUDS_APPLE_ISSUER_ID=<your_issuer_ID>
-    export OUDS_APPLE_KEY_CONTENT=<your_key_content>
-    
-    # Certificates and provisioning profiles
-    export OUDS_BUILD_CERTIFICATE_BASE64=<certificate_base64_content>
-    export OUDS_BUILD_PROVISIONING_PROFILE_BASE64=<prov_profile_base64_content>
-    export OUDS_P12_PASSWORD=<password_of_certificate>
-    export OUDS_KEYCHAIN_PASSWORD=<password_for_keychain>
-
-    # Variables for application signing
-    export OUDS_DEVELOPER_BUNDLE_IDENTIFIER=<your_app_identifier>
-    export OUDS_FASTLANE_APPLE_ID=<your_apple_email_address>
-    export OUDS_DEVELOPER_PORTAL_TEAM_ID=<your_developer_portal_team_ID>
-    
-    # For Mattermost notifications
-    export OUDS_MATTERMOST_HOOK_BOT_ICON_URL=<hook_bot_icon>
-    export OUDS_MATTERMOST_HOOK_BOT_NAME=<hook_bot_name>
-    export OUDS_MATTERMOST_HOOK_URL=<hook_url>
-
-    # Variables for internal portal upload (for in the end App Store)
-    export OUDS_UPLOAD_STORE_URL=<URL_wih_details_for_upload>
-
-    bundle exec fastlane stable upload:true
-    # set "upload" to true if you want to upload app to internal portal, false otherwise.
-    ```
-
-> [!TIP]
-> Of course this build operation will be successful if and ony if you have the suitable certificates and provisoning profile son your computer
-
-- From your internal runner (e.g. in our side GitLab CI) pipeline job (or locally if Fastlane used) which made the stable release, get the artifacts (app zip, dSYm zip, IPA)
-
-- Create the archive with the build artefacts and copypaste from previous release (and if needed update) the App Store screenshots. You can create new screenshots.
+- Publish the release
 
 > [!NOTE]
-> The internal portal maanging projects for App Store requires to have PNG images without alpha channel.
+> The internal portal managinng projects for App Store requires to have PNG images without alpha channel.
 > If you make screenshots you may need to remove this transaprency.
 > You can use GIMP for example to remove the alpha channel.
 
 > [!CAUTION]
-> Do your screenshots and get the binaires for the release artefacts BEFORE creating the release.
+> Do your screenshots and get the binaries for the release artifacts BEFORE creating the release.
 > In this project the GitHub immutable release is enabled, so when published it won't be editable (except title and notes).
 
 ## Prepare Next Release
