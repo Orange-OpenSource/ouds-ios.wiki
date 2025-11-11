@@ -197,7 +197,7 @@ gpg --armor --detach-sign AppStorezip
 A bit lost? Quite simple: [look this release and do the same thing](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/releases/tag/0.21.0).
 
 > [!Important]
-> You must make a release of the OUDS Swoft Package before this release so as to make the app point to the stable tag
+> You must make a release of the OUDS Swift Package before this release so as to make the app point to the stable tag
 
 ## Prepare next release
 
