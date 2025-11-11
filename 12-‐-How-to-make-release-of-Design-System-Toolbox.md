@@ -157,7 +157,6 @@ Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
 
 ### Publish release to GitHub
 
-### Publish release to GitHub
 
 > [!CAUTION]
 > Prefer creating a tag locally to cryptographically sign it (if you used for example GPG).
