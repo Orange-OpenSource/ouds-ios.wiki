@@ -2,12 +2,14 @@ Find below curated lists of tokens, components, modules and themes and the assoc
 
 # 🚀 Supported targets
 
-| Name          | Version   | Added since | 
-|---------------|-----------|-------------|
-| iOS           | 15        |   < 0.8.0   |
-| iPadOS        | 15        |   < 0.8.0   |
+| Name          | Version   | Added since               | 
+|---------------|-----------|---------------------------|
+| iOS           | 15        |   < 0.8.0                 |
+| iPadOS        | 15        |   < 0.8.0                 |
 | macOS         | 15        |   0.21.0 (1.0.0-beta.2)   |
 | visionOS      | 1         |   0.21.0 (1.0.0-beta.2)   |
+| watchOS       | 11        |   0.22.0 (1.0.0-beta.3)   |
+| tvOS          | 16        |   0.22.0 (1.0.0-beta.3)   |
 
 # 🎨 Themes
 
