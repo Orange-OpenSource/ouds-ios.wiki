@@ -27,6 +27,10 @@ All unit tests must pass lcoally. If raw tokens unit tests don't pass, check why
 
 The GitHub Action CI/CD can help you also for build, linter and tests things.
 
+> [!TIP]
+> Tests are here to check plenty of things; range of values, types of values, relationships between values, capability to override tokens, etc.
+> Tests can also check the visual look and feel, and the components behaviors.
+
 ## Maintain CHANGELOG
 
 After that, update the CHANGELOG.
