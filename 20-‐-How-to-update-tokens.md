@@ -6,6 +6,10 @@ If you want to submit new tokens, you must follow these steps. If you need to me
 
 # Tokenator updates integration
 
+## Tokenator updates
+
+Get the tokens, build the sources and sync them.
+
 ## Pull, compile, run, check
 
 First, pull the branch, compile the project and run the app. No warning must appear, all unit tests must pass.
