@@ -38,7 +38,7 @@ Add the suitable entries in the version section: renamed and updated tokens must
 For each line of the CHANGELOG dedicated to this udpate, refer the *tokenator* timestamp, for example:
 
 ```text
-- [Library] Update `OpacityRawTokens` (tokenator *20241021134644*)
+- [Library] Update `color` semantic tokens  (tokens libraries Core v1.9, System v2.2) 
 ```
 
 ## Maintain documentation
@@ -47,8 +47,8 @@ Check if the source code documentation needs to be updated: do not refer to remo
 Update DocC catalogs, Swift doc, README, etc.
 
 Do not forget to update the documentation so as to precise the version of the tokens library you used.
-This version is noted in the 3 DocC catalogs files: _OUDSTokensComponent.md_, _OUDSTokensSemantic.md_ and _OUDSTokensRaw.md_.
-Look for the 🧬.
+The [updateTokensLibraryVersion.sh script](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/scripts/updateTokensLibraryVersion.sh) does the job using a Swift file containing versions.
+If you want to change versions, look for the "🧬" symbol; version are displayed in documentation in several locations.
 
 ## Build alpha version or check locally
 
@@ -56,28 +56,29 @@ If needed, build an alpha release using the CI/CD pipeline job, or at least buil
 
 ## Merge with a nice commit
 
-Finaly, merge the things into *develop* with the _squash and merge commit_ mode, using *conventional commit messages* rules. If you bring breaking changes (i.e. remove or rename tokens thus breaking public API and retrocompatiblity), use the **!** symbol.
-You should prefer *chore* keyword (quite global meaning, maybe most suitable compared to "feat" or "refactor"). If you add only new tokens, use "feat". If you renamed or removed only use "refactor". If you change value, use "chore". If you don't mind, prefer "chore".
+Finally, merge the things into *develop* with the _squash and merge commit_ mode, using *conventional commit messages* rules. If you bring breaking changes (i.e. remove or rename tokens thus breaking public API and retrocompatiblity), use the **!** symbol.
+You should prefer *chore* keyword or *refactor* keyword. Prefer *refactor* if tokens have been added, removed or renamed. 
 
-For example, for an update of raw tokens of opacity applying tokenator outputs timestamped 20241021134644 related to PR 225
+For example, for an update of raw tokens values of opacity applying tokenator outputs related to PR 225
 ```text
-chore(🤖): update `OpacityRawTokens` (tokenator generation 20241021134644) (#225)
+chore(🤖): update `opacity` raw tokens (#225)
 ```
 
 For example, for the case where tokens have been renamed or removed, breaking public API:
 ```text
-refactor(🤖)!: update `OpacityRawTokens` (tokenator generation 20241021134644) (#225)
+refactor(🤖)!: update `opacity` raw tokens (#225)
 ```
 
 If you know what is the design kit revision, add it in the commit body, like:
 
 ```text
-chore(🤖): update `OpacityRawTokens` (tokenator generation 20241021134644) (#225)
-
-Tokens library v0.4.1
+chore(🤖): update `update `opacity` raw tokens (#225)
 ``` 
 
 The 🤖 is just to have fancy Git history.
+
+> [!TIP]
+> Feel free to add tokens libraries versions in commit message and timestamp.
 
 ## Danger zone
 
@@ -86,7 +87,7 @@ The 🤖 is just to have fancy Git history.
 > _Multiple_ or _composite_ tokens may need to be updated manually.
 
 > [!CAUTION]
-> In addition, if semantic or component tokens have been added in generated files  the associated protocols must be updated.
+> In addition, if semantic or component tokens have been added in generated files the associated protocols must be updated.
 
 > [!CAUTION]
 > If tokens have been renamed or removed, it could mean the public API is broken.
