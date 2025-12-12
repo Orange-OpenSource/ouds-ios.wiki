@@ -51,7 +51,7 @@ We can define the *definition of done* for issues as the following set of condit
 
 This *definition of done* then relies strongly on alpha builds, and is also recalled in our [pull request template](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/pull_request_template.md)
 
-### Use of issues labels
+### Use of issues / discussions labels
 
 Issues must appear somewhere [in the board](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
 Labels must be used to bring clarity, here are some you should use:
@@ -79,6 +79,10 @@ Labels must be used to bring clarity, here are some you should use:
 - [🍏 UIKit](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3A%22%F0%9F%8D%8F%20UIKit%22) for issues related to UIKit
 - [#️⃣ REX and feebacks](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3A%22%23%EF%B8%8F%E2%83%A3%20REX%20and%20feebacks%22) for discussions and issues with feedbacks and suers turns of experience
 - [🧑‍💻 Developer eXperience](https://github.com/Orange-OpenSource/ouds-ios/issues/labels?q=state%3Aopen%20label%3A%22%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%20Developer%20eXperience%22) for topics about developer experience and ease of use of the products for our users (developers etc.)
+- [No specs ? No bugs !](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3A%22No%20specs%20%3F%20No%20bugs%20!%22) if an issue is created for a bug non-compliant things but specifications are missing or inaccurate
+- [🧘 sprint break](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3A%22%F0%9F%A7%98%20sprint%20break%22) for topics to work on during quiet moments or sprint breaks
+
+There are also labels for [CarPlay](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3ACarPlay), [iOS](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3AiOS), [iPadOS](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3AiPadOS), [macOS](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3AmacOS), [tvOS](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3AtvOS), [watchOS](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3AwatchOS), [visionOS](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3AvisionOS)
 
 > [!NOTE]
 > Here are the main labels, [find here the curated list](https://github.com/Orange-OpenSource/ouds-ios/labels)
