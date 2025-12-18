@@ -215,7 +215,7 @@ gpg --armor --detach-sign ouds-doccarchive.zip
 - (optional but recommended) Sign the archive with GPG to get the Tutorial.doccarchive.zip.asc file
 
 ```shell
-gpg --armor --detach-sign Tutorial.doccarchive.zip.zip
+gpg --armor --detach-sign Tutorial.doccarchive.zip
 # Or if you have several keys, choose the one you need
 # gpg --local-user KEY_ID --armor --detach-sign Tutorial.doccarchive.zip
 ```
