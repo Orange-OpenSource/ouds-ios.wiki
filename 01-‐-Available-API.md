@@ -66,8 +66,8 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | Spinner    |      |                  |               |               |               |               |
 | [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)     |   0.14.0  |     0.22.0 (1.0.0-beta.3)         |               |               |      1.4.0         | ✅ | 🧪 |
 | [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |       1.0.0          |               |               |      1.4.0         | ✅ | 🧪 |
+| [Tab bar](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar)     |   1.0.0  |                 |               |               |      1.0.0         | ✅ | ❌ |
 | [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)     |   0.18.0   |       0.21.0 (1.0.0-beta.2)          |               |               |      1.4.0         | ✅ | 🧪 |
-| Tag Input     |      |                  |               |               |               |               |
 | [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)     |  0.20.0 (1.0.0-beta.1)    |   1.0.0    |               |               |     1.3.0          |       ✅        |         ❌      |
 
 # 📀 Tokens
