@@ -25,6 +25,7 @@ Available components are:
 - [Suggestion Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudssuggestionchip/)
 - [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)
 - [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)
+- [Tab bar](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar)
 - [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)
 - [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)
 - [Vertical Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)
