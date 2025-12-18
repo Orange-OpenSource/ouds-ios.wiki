@@ -170,7 +170,7 @@ Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
 - (optional but recommended) Sign the archive with GPG to get the AppStore.zip.asc file
 
 ```shell
-gpg --armor --detach-sign AppStorezip
+gpg --armor --detach-sign AppStore.zip
 # Or if you have several keys, choose the one you need
 # gpg --local-user KEY_ID --armor --detach-sign AppStore.zip
 ```
