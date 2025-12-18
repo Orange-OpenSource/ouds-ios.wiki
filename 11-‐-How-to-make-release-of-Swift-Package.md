@@ -4,12 +4,12 @@ Here are all the steps to follow when releasing a new version of OUDS iOS.
 
 - [Make earlier release](#make-earlier-release-alpha-beta-release-candidate)
 - [Prepare release](#prepare-release)
+- [Update wiki](#update-wiki)
+- [About documentation](#about-documentation)
 - [Release](#release)
   * [Update Git main branch](#update-git-main-branch)
   * [Publish release to GitHub](#publish-release-to-github)
 - [Prepare Next Release](#prepare-next-release)
-- [Update wiki](#update-wiki)
-- [About documentation](#about-documentation)
 
 ## Make earlier release (alpha, beta, release candidate)
 
@@ -87,6 +87,46 @@ The actions to do are:
 - Create a new pull request named `Prepare release X.Y.Z` on GitHub to merge your branch into `develop`.
 
 - Review and merge this pull request on GitHub using **squash and merge commits strategy**. Delete your old temporary branch.<br /><br />
+
+## Update wiki
+
+Some pages of [the wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) may need to be updated:
+- [Number of tokens and objects in FAQ](https://github.com/Orange-OpenSource/ouds-ios/wiki/0-%E2%80%90-FAQ-(Frequently-Asked-Questions)#how-many-tokens-and-components-ouds-ios-provides)
+- [Availability of API](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API)
+- [Page of themes](https://github.com/Orange-OpenSource/ouds-ios/wiki/31-%E2%80%90-About-the-themes#available-themes)
+- [Page of components](https://github.com/Orange-OpenSource/ouds-ios/wiki/33-%E2%80%90-About-the-components)
+- [Page of modules](https://github.com/Orange-OpenSource/ouds-ios/wiki/32-%E2%80%90-About-the-modules)
+- [Details about hacks for Figma](https://github.com/Orange-OpenSource/ouds-ios/wiki/23-%E2%80%90-Figma-troubleshooting)
+
+## About documentation
+
+The documentation tool in use is [Swift DocC](https://www.swift.org/documentation/docc/) ; we use the [swift-docc-plugin](https://github.com/swiftlang/swift-docc-plugin) to produce documentation from the codebase and generate HTML assets for static websites.
+Of course the doccarchives can be created from Xcode.
+
+To update the online documentation run the script `generateWebDocumentation.sh`. The `swift package generate-documentation` will be called, assets generated, and everything sent to GitHub Pages (if *--usegit* option used).
+
+```shell
+# You should be in "scripts" folder
+
+# To show the help:
+./generateWebDocumentation.sh --help
+
+# To build the doc and push to GitHub:
+# VERSION will be added in the Git commits
+# --usegit make the script upload sources to GitHub
+./generateWebDocumentation.sh --libversion=VERSION --usegit
+
+# If you don't want the ZIP to be computed:
+./generateWebDocumentation.sh --libversion=VERSION --usegit --nozip
+```
+
+Keep in mind everything is stored in _/tmp_ folder with the execution timestamp, thus if you asked for a ZIP archive or want to get the generated files, look for files named "ouds-docs".
+
+The plugin produces a lot of files, a lot. For example for our v0.14.0, more than 27,000 files have been created for a ZIP archive of about +120 MB.
+Thus, keeping all versions of the documentation is a non-sense, no one will read it and it will increase the size of the branch in our VCS tool, consuming a lot of bandwidth, and reaching limits of Git to handle large amounts of file. We would like to avoid to force developers to define a specific Git configuration to handle such massive branch.
+
+We prefer to build ZIP documentation and _Xcode_ _doccarchives_ to add as artifacts of releases.
+Thus, the online version of the documentation is for the last release, and each release in GitHub contains _doccarchive_ files generated through _Xcode_ and ZIP of HTML files picked from the *gh-pages*.
 
 ## Release
 
@@ -247,42 +287,3 @@ A bit lost? Quite simple: [look this release and do the same thing](https://gith
     - Create a new pull request named `Update release U.V.W` on GitHub to merge your branch into `develop` 
     - Review and merge this pull request on GitHub **using merge + squash strategy**<br /><br />
 
-## Update wiki
-
-Some pages of [the wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) may need to be updated:
-- [Number of tokens and objects in FAQ](https://github.com/Orange-OpenSource/ouds-ios/wiki/0-%E2%80%90-FAQ-(Frequently-Asked-Questions)#how-many-tokens-and-components-ouds-ios-provides)
-- [Availability of API](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API)
-- [Page of themes](https://github.com/Orange-OpenSource/ouds-ios/wiki/31-%E2%80%90-About-the-themes#available-themes)
-- [Page of components](https://github.com/Orange-OpenSource/ouds-ios/wiki/33-%E2%80%90-About-the-components)
-- [Page of modules](https://github.com/Orange-OpenSource/ouds-ios/wiki/32-%E2%80%90-About-the-modules)
-- [Details about hacks for Figma](https://github.com/Orange-OpenSource/ouds-ios/wiki/23-%E2%80%90-Figma-troubleshooting)
-
-## About documentation
-
-The documentation tool in use is [Swift DocC](https://www.swift.org/documentation/docc/) ; we use the [swift-docc-plugin](https://github.com/swiftlang/swift-docc-plugin) to produce documentation from the codebase and generate HTML assets for static websites.
-Of course the doccarchives can be created from Xcode.
-
-To update the online documentation run the script `generateWebDocumentation.sh`. The `swift package generate-documentation` will be called, assets generated, and everything sent to GitHub Pages (if *--usegit* option used).
-
-```shell
-# You should be in "scripts" folder
-
-# To show the help:
-./generateWebDocumentation.sh --help
-
-# To build the doc and push to GitHub:
-# VERSION will be added in the Git commits
-# --usegit make the script upload sources to GitHub
-./generateWebDocumentation.sh --libversion=VERSION --usegit
-
-# If you don't want the ZIP to be computed:
-./generateWebDocumentation.sh --libversion=VERSION --usegit --nozip
-```
-
-Keep in mind everything is stored in _/tmp_ folder with the execution timestamp, thus if you asked for a ZIP archive or want to get the generated files, look for files named "ouds-docs".
-
-The plugin produces a lot of files, a lot. For example for our v0.14.0, more than 27,000 files have been created for a ZIP archive of about +120 MB.
-Thus, keeping all versions of the documentation is a non-sense, no one will read it and it will increase the size of the branch in our VCS tool, consuming a lot of bandwidth, and reaching limits of Git to handle large amounts of file. We would like to avoid to force developers to define a specific Git configuration to handle such massive branch.
-
-We prefer to build ZIP documentation and _Xcode_ _doccarchives_ to add as artifacts of releases.
-Thus, the online version of the documentation is for the last release, and each release in GitHub contains _doccarchive_ files generated through _Xcode_ and ZIP of HTML files picked from the *gh-pages*.
