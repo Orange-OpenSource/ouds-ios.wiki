@@ -46,8 +46,8 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       0.22.0 (1.0.0-beta.3)    |           |               |       3.2.0      | ✅ | 🧪 |
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |      0.16.0      |               |               |      2.3.0         | ✅ | 🧪 |
 | [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxindeterminate)    |   0.12.0  |     0.16.0      |               |               |      2.3.0         |  ✅ | 🧪 |
-| [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |                  |               |               |      2.3.0         | ✅ | 🧪 |
-| [Checkbox Item Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate)   |  0.12.0   |         0.21.0 (1.0.0-beta.2)     |               |               |       2.3.0        | ✅ | 🧪 |
+| [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |      1.0.0            |               |               |      2.3.0         | ✅ | 🧪 |
+| [Checkbox Item Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate)   |  0.12.0   |         1.0.0     |               |               |       2.3.0        | ✅ | 🧪 |
 | [Checkbox Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker)   |  0.14.0   |    0.21.0 (1.0.0-beta.2)             |               |               |        /       | ✅ | ❌ |
 | [Filter Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsfilterchip)     |  0.17.0    |    0.22.0 (1.0.0-beta.3)              |               |               |      1.3.0         |  ✅ | 🧪 |
 | [Suggestion Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudssuggestionchip)     |  0.17.0    |    0.22.0 (1.0.0-beta.3)              |               |               |      1.3.0         |  ✅ | 🧪 |
@@ -59,16 +59,16 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | List Item     |      |                  |               |               |               |               |
 | Progress bar    |      |                  |               |               |               |               |
 | [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio)     |  0.12.0    |     0.16.0      |               |               |      1.3.0         | ✅ | 🧪 |
-| [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem)     |  0.12.0    |     0.22.0 (1.0.0-beta.3)         |               |               |       1.3.0        | ✅ | 🧪 |
+| [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem)     |  0.12.0    |     1.0.0         |               |               |       1.3.0        | ✅ | 🧪 |
 | [Radio Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker)     |  0.14.0    |      0.21.0 (1.0.0-beta.2)           |               |               |      /         | ✅ | ❌ |
 | Select     |      |                  |               |               |               |               |
 | Skeleton     |      |                  |               |               |               |               |
 | Spinner    |      |                  |               |               |               |               |
 | [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)     |   0.14.0  |     0.22.0 (1.0.0-beta.3)         |               |               |      1.4.0         | ✅ | 🧪 |
-| [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |       0.22.0 (1.0.0-beta.3)          |               |               |      1.4.0         | ✅ | 🧪 |
+| [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |       1.0.0          |               |               |      1.4.0         | ✅ | 🧪 |
 | [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)     |   0.18.0   |       0.21.0 (1.0.0-beta.2)          |               |               |      1.4.0         | ✅ | 🧪 |
 | Tag Input     |      |                  |               |               |               |               |
-| [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)     |  0.20.0 (1.0.0-beta.1)    |   0.22.0 (1.0.0-beta.3)    |               |               |     1.3.0          |       ✅        |         ❌      |
+| [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)     |  0.20.0 (1.0.0-beta.1)    |   1.0.0    |               |               |     1.3.0          |       ✅        |         ❌      |
 
 # 📀 Tokens
 
