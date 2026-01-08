@@ -16,9 +16,14 @@ You may have to update several parts of the library to have a good implementatio
 
 ## Things to not forget
 
+### TokenatorConstants.swift
+
+Be sure the versions defined in `TokenatorConstants.swift` are updated.
+In addition, update the log methods in `TokenatorConstants+Logs.swift` to display new elements.
+
 ### Maintain tests
 
-- Update if nedded the UI and unit tests (to test rendering of components, tokens, etc.)
+- Update if needed the UI and unit tests (to test rendering of components, tokens, etc.)
 - Ensure every UI tests work and pass
 - Ensure every unit tests work and pass
 
