@@ -14,6 +14,11 @@ Get the tokens, build the sources and sync them.
 
 First, pull the branch, compile the project and run the app. No warning must appear, all unit tests must pass.
 
+## TokenatorConstants.swift
+
+Be sure the versions defined in `TokenatorConstants.swift` are updated.
+In addition, update the log methods in `TokenatorConstants+Logs.swift` to display new elements.
+
 ## Maintain tests
 
 Then, check if tokens have been removed, renamed, updated or added.
