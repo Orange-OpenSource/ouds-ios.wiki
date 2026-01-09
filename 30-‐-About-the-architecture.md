@@ -44,10 +44,6 @@ This library contains the components exposed by the OUDS package, i.e. buttons, 
 
 [Go to documentation](https://ios.unified-design-system.orange.com/documentation/oudscomponents)
 
-### OUDSComponentsUIKit
-
-This library contains some OUDS SwiftUI components but wrapped inside UIKit view controllers to be used inside UIKit apps. This is very experimental and help is appreciated.
-
 ### OUDSThemesOrange
 
 This library exposes the Orange brand theme, as a default theme for subthemes. This is the Orange theme for Orange products. It can be derivated.
