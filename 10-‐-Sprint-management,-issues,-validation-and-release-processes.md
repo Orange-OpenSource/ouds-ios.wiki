@@ -76,7 +76,6 @@ Labels must be used to bring clarity, here are some you should use:
 - [🖌 theme](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%96%8C%EF%B8%8F%20theme) for issues related to themes
 - [🌱 ecodesign](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%8C%B1%20ecodesign) for ecodesign related topics
 - [📖 documentation](https://github.com/Orange-OpenSource/ouds-ios/labels/%F0%9F%93%96%20documentation) for issues related to documentation
-- [🍏 UIKit](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3A%22%F0%9F%8D%8F%20UIKit%22) for issues related to UIKit
 - [#️⃣ REX and feebacks](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3A%22%23%EF%B8%8F%E2%83%A3%20REX%20and%20feebacks%22) for discussions and issues with feedbacks and suers turns of experience
 - [🧑‍💻 Developer eXperience](https://github.com/Orange-OpenSource/ouds-ios/issues/labels?q=state%3Aopen%20label%3A%22%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%20Developer%20eXperience%22) for topics about developer experience and ease of use of the products for our users (developers etc.)
 - [No specs ? No bugs !](https://github.com/Orange-OpenSource/ouds-ios/issues?q=state%3Aopen%20label%3A%22No%20specs%20%3F%20No%20bugs%20!%22) if an issue is created for a bug non-compliant things but specifications are missing or inaccurate
