@@ -14,7 +14,7 @@ The release consists of defining a GitHub release and an associated tag. The dem
 
 ## Issues and board
 
-An issue closed you not have new comments furthermore if its associateds pull request has been merged.
+An issue closed you not have new comments furthermore if its associated pull request has been merged.
 If a bug occurred after the merge and beta or prod release, another issue must be created.
 If there are questions about the issue or discussions about how it can be improved, a discussion must be opened in [ideas](https://github.com/Orange-OpenSource/ouds-ios/discussions/categories/ideas) or[Q/A](https://github.com/Orange-OpenSource/ouds-ios/discussions/categories/q-a).
 In other words: do not flood or spam closed issues.
@@ -89,11 +89,11 @@ There are also labels for [CarPlay](https://github.com/Orange-OpenSource/ouds-io
 # Use of pull requests
 
 Each issue must have an associated pull request.
-The issue is "shared" with people who created it, bug reporter, product owner, design and a11y teams etc. They are more apropriate for discussions and notifications than pull requests.
-The pull request is dedicated to the development team ; expect no interaction from there is you are not part of the develoment team.
+The issue is "shared" with people who created it, bug reporter, product owner, design and a11y teams etc. They are more appropriate for discussions and notifications than pull requests.
+The pull request is dedicated to the development team ; expect no interaction from there is you are not part of the development team.
 A pull request which must not be merged as is and is not ready to be reviewed must be in *draft mode*.
 If a pull request has been reviewed, can be merged as is, but needs validation of product owner, design and a11y teams, a label "[⌛ Waiting for validations](https://github.com/Orange-OpenSource/ouds-ios/labels/%E2%8C%9B%20Waiting%20for%20validations)" is added on it.
-If development team waits to much time for validation, it can decide to merge as is to prevent stale branches and massive rebases. Associated issues are closed, and for next improvements new issues must be created (and also if relevnt linked to older ones).
+If development team waits to much time for validation, it can decide to merge as is to prevent stale branches and massive rebases. Associated issues are closed, and for next improvements new issues must be created (and also if relevant linked to older ones).
 
 # Validation process
 
