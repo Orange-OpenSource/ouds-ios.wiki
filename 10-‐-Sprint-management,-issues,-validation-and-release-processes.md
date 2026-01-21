@@ -8,15 +8,15 @@ Things shown at *sprint demo* should be done things or almost done, but it is po
 
 ## Releases
 
-This is the duty of the development team to define the versions of the releases (using [semantic versioning](https://semver.org/) and to say wether or not something can be shipped or not. We try until now to ship new release each end of sprint (i.e. 3 weeks). When we have a good idea of what will be shipped, i.e. near the end of the sprint, the development team can make [release candidate tags](https://github.com/Orange-OpenSource/ouds-ios/wiki/50-%E2%80%90-About-versions,-releases-and-builds).
+This is the duty of the development team to define the versions of the releases (using [semantic versioning](https://semver.org/)) and to say wether or not something can be shipped or not. We try until now to ship new release each end of sprint (i.e. 3 weeks). When we have a good idea of what will be shipped, i.e. near the end of the sprint, the development team can make [release candidate tags](https://github.com/Orange-OpenSource/ouds-ios/wiki/50-%E2%80%90-About-versions,-releases-and-builds).
 
-The release consists of defining a GitHub release and an associated tag. The demo application is also shipped on the store. The dmeo application must reflect what provides the library.
+The release consists of defining a GitHub release and an associated tag. The demo application is also shipped on the store. The demo application must reflect what provides the library.
 
 ## Issues and board
 
-An issue clsoed you not have new comments furthermore if its associateds pull request has been merged.
-If a bug occured after the merge and beta or prod release, another issue must be created.
-If there are questions about the issue or discussions about how ti can be improved, a discussion must be opened in [ideas](https://github.com/Orange-OpenSource/ouds-ios/discussions/categories/ideas) or[Q/A](https://github.com/Orange-OpenSource/ouds-ios/discussions/categories/q-a).
+An issue closed you not have new comments furthermore if its associateds pull request has been merged.
+If a bug occurred after the merge and beta or prod release, another issue must be created.
+If there are questions about the issue or discussions about how it can be improved, a discussion must be opened in [ideas](https://github.com/Orange-OpenSource/ouds-ios/discussions/categories/ideas) or[Q/A](https://github.com/Orange-OpenSource/ouds-ios/discussions/categories/q-a).
 In other words: do not flood or spam closed issues.
 
 A [GitHub project](https://github.com/orgs/Orange-OpenSource/projects/40) exists at the organization level with also a focus on [the iOS project](https://github.com/orgs/Orange-OpenSource/projects/40/views/4).
