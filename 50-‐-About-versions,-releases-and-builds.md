@@ -1,10 +1,15 @@
 > [!TIP]
 > In few words, use stable releases for frozen product (x.y.z), release candidates for almost stable versions (-rc), beta releases (-beta) for a bit up-to-date code base but maybe more unstable than release candidates.
 > SNAPSHOT is always the last state of the codebase in develop version.
+>
 > beta (-beta) releases are for beta versions of the codebase.
-> alpha (-alpha) releases are rare and are for alpha versions of the codebase, can be done on demand
-> Beta / snapshots builds are linked and associated to a nightly tag (ci/, Test_Flight/)
+>
+> alpha (-alpha) releases are rare and are for alpha versions of the codebase, can be done on demand.
+>
+> Beta / snapshots builds are linked and associated to a nightly tag (ci/, Test_Flight/).
+>
 > Alpha builds do not have alpha tag and are builds for specific features.
+>
 > Stable releases, and lots of commits can be cryptographically signed.
 
 ------
