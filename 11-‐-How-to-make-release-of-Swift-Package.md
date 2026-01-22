@@ -15,7 +15,7 @@ Here are all the steps to follow when releasing a new version of OUDS iOS.
 
 You must comply with [semantic versioning rules](https://semver.org/).
 Choose the type of early release you want:
-- If you think the current *develop* code base will be almost equal to the next release make a *release candidate* (prefered)
+- If you think the current *develop* code base will be almost equal to the next release make a *release candidate* (preferred)
 - If your users need a beta version and ask for it, make a *beta release*
 - If your users need an alpha version and ask for it, make a *alpha release*
 
@@ -27,7 +27,7 @@ These tags must be done on *develop* branch.
 > a beta n°1 will be tagged 1.2.3-beta.1,
 > an alpha n°1 will be tagged 1.2.3-alpha.1
 
-The *snapshot* tag (x.y.z-SNAPSHOT) is not used in this project.
+The *snapshot* tag (x.y.z-SNAPSHOT) is not used in this project, only *SNAPSHOT*.
 
 The actions to do are:
 - update the SBOM
