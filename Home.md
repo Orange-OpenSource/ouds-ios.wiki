@@ -12,7 +12,6 @@ Maybe you were looking for some particular files or references:
 * [Technical details about the environment](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/DEVELOP.md)
 * [Details about contributions](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/CONTRIBUTING.md)
 * [The Code of Conduct](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/.github/CODE_OF_CONDUCT.md)
-* [The documentation about the release process](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/docs_release/README.md)
 
 If you want the technical details about the Swift Package, feel free to [use the online web DocC documentation](https://ios.unified-design-system.orange.com/).
 
