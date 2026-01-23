@@ -6,12 +6,20 @@ Extract commits where *Assisted-by* field are defined in commit body.
 git log --pretty=format:"%H%n%s%n%b" | grep -A 10 -E 'Assisted-by'
 ```
 
-# Get commits where issues have been suggested by external people
+# Get commits where issues have been suggested by external people (e.g. feature requests)
 
 Extract commits where *Suggested-by* field are defined in commit body.
 
 ```shell
 git log --pretty=format:"%H%n%s%n%b" | grep -A 10 -E 'Suggested-by'
+```
+
+# Get commits where issues have been reported by external people (e.g. bugs)
+
+Extract commits where *Reported-by* field are defined in commit body.
+
+```shell
+git log --pretty=format:"%H%n%s%n%b" | grep -A 10 -E 'Reported-by'
 ```
 
 # Count commits by authors
