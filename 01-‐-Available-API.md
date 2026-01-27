@@ -2,14 +2,14 @@ Find below curated lists of tokens, components, modules and themes and the assoc
 
 # 🚀 Supported targets
 
-| Name                                              | Version   | Added since               | 
-|---------------------------------------------------|-----------|---------------------------|
-| [iOS](https://www.apple.com/fr/os/ios/)           | 15        |   < 0.8.0                 |
-| [iPadOS](https://www.apple.com/fr/os/ipados/)     | 15        |   < 0.8.0                 |
-| [macOS](https://www.apple.com/fr/os/macos/)       | 15        |   0.21.0 (1.0.0-beta.2)   |
-| [visionOS](https://www.apple.com/fr/os/visionos/) | 1         |   0.21.0 (1.0.0-beta.2)   |
-| [watchOS](https://www.apple.com/fr/os/watchos/)   | 11        |   0.22.0 (1.0.0-beta.3)   |
-| [tvOS](https://www.apple.com/fr/tv-home/)         | 16        |   0.22.0 (1.0.0-beta.3)   |
+| Name                                              | Version   | Added since                    | 
+|---------------------------------------------------|-----------|--------------------------------|
+| [iOS](https://www.apple.com/fr/os/ios/)           | 15        |        < 0.8.0                 |
+| [iPadOS](https://www.apple.com/fr/os/ipados/)     | 15        |        < 0.8.0                 |
+| [macOS](https://www.apple.com/fr/os/macos/)       | 13        |          1.1.0                 |
+| [visionOS](https://www.apple.com/fr/os/visionos/) | 1         |         0.21.0 (1.0.0-beta.2)  |
+| [watchOS](https://www.apple.com/fr/os/watchos/)   | 11        |         0.22.0 (1.0.0-beta.3)  |
+| [tvOS](https://www.apple.com/fr/tv-home/)         | 16        |         0.22.0 (1.0.0-beta.3)  |
 
 # 🎨 Themes
 
@@ -31,19 +31,13 @@ No module yet.
 NOTE: Use for example an online markdown editor or a local one to format the table
 -->
 
-## Notes
-
-- ✅: Available officially and maintained
-- ❌: Not available and maybe not planned
-- 🧪: Experimental, not official, best effort support
-
-## Availabilities
+## Availability
 
 | Name                  | Added since | Last updated on | Deprecated since | Removed since | Figma component version |
 |-----------------------|-------------|-----------------|------------------|---------------|-------------------------|
-| [Badge](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadge)     |   0.17.0   |        1.0.0         |               |               |      1.2.0         |
+| [Badge](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadge)     |   0.17.0   |        1.1.0         |               |               |      1.2.0         |
 | Bullet List     |      |                  |               |               |               |
-| [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       0.22.0 (1.0.0-beta.3)    |           |               |       3.2.0      |
+| [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       1.1.0    |           |               |       3.2.0      |
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |      1.0.0      |               |               |      2.3.0         |
 | [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxindeterminate)    |   0.12.0  |     1.0.0      |               |               |      2.3.0         |
 | [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |      1.0.0            |               |               |      2.4.0         |
@@ -64,8 +58,8 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | Select     |      |                  |               |               |               |               |
 | Skeleton     |      |                  |               |               |               |               |
 | Spinner    |      |                  |               |               |               |               |
-| [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)     |   0.14.0  |     1.0.0         |               |               |      1.5.0         |
-| [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |       1.0.0          |               |               |      1.5.0         |
+| [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)     |   0.14.0  |     1.1.0         |               |               |      1.5.0         |
+| [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |       1.1.0          |               |               |      1.5.0         |
 | [Tab bar](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar)     |   1.0.0  |                 |               |               |      1.0.0         |
 | [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)     |   0.18.0   |       1.0.0          |               |               |      1.4.0         |
 | [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)     |  0.20.0 (1.0.0-beta.1)    |   1.0.0    |               |               |     1.3.0          |
@@ -80,7 +74,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Bar Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/barcomponenttokens)     |    0.22.0 1.0.0-beta.3)   |             |               |               |
 | Breadcrumb Component Tokens    |    0.10.0   |        0.11.0          |               |        0.12.0       |
 | [Bullet List Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/bulletlistcomponenttokens)     |    0.10.0   |        0.21.0 (1.0.0-beta.2)          |               |               |
-| [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |    0.9.0   |        0.21.0 (1.0.0-beta.2)          |               |               |
+| [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |    0.9.0   |        1.1.0          |               |               |
 | [Button Mono Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttonmonocomponenttokens)     |    0.16.0   |        0.21.0 (1.0.0-beta.2)          |               |               |
 | [Checkbox Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/checkboxcomponenttokens)     |    0.10.0   |     0.21.0 (1.0.0-beta.2)      |               |               |
 | [Chip Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/chipcomponenttokens)     |    0.10.0   |      0.21.0 (1.0.0-beta.2)     |               |               |
