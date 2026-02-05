@@ -8,7 +8,7 @@ If you want to submit new tokens, you must follow these steps. If you need to me
 
 ## Tokenator updates
 
-Get the tokens, build the sources and sync them.
+Get the tokens, build the sources and sync them. A GitHub pull request must be created from *tokenator*.
 
 ## Pull, compile, run, check
 
@@ -17,7 +17,7 @@ First, pull the branch, compile the project and run the app. No warning must app
 ## TokenatorConstants.swift
 
 Be sure the versions defined in `TokenatorConstants.swift` are updated.
-In addition, update the log methods in `TokenatorConstants+Logs.swift` to display new elements.
+In addition, update the log methods in `TokenatorConstants+Logs.swift` to display new elements, and the unit tests to check their format.
 
 ## Maintain tests
 
@@ -28,9 +28,11 @@ Unit tests of updated should still pass. If tests fail, check why and see with d
 Add unit tests for added tokens.
 
 All UI tests must pass locally. If not, see with the design team why the tokens changed.
-All unit tests must pass lcoally. If raw tokens unit tests don't pass, check why, maybe there are descrepencies in values. If semantic tokens or component tokens unit tests don't pass, it could mean there are issues in overridings or in protocols definitions. You will have to check why.
+All unit tests must pass locally. If raw tokens unit tests don't pass, check why, maybe there are discrepancies in values. If semantic tokens or component tokens unit tests don't pass, it could mean there are issues in overridings or in protocols definitions. You will have to check why.
 
-The GitHub Action CI/CD can help you also for build, linter and tests things.
+All snapshot tests must pass. If not, se with the design team why and if it is expected. Update snapshots if needed.
+
+The GitHub Action CI/CD can help you also for build, linte and tests things.
 
 > [!TIP]
 > Tests are here to check plenty of things; range of values, types of values, relationships between values, capability to override tokens, etc.
@@ -40,11 +42,13 @@ The GitHub Action CI/CD can help you also for build, linter and tests things.
 
 After that, update the CHANGELOG.
 Add the suitable entries in the version section: renamed and updated tokens must be listed in "Changed" section. Removed tokens must be listed in "Removed" sections. Added tokens must be listed in "Added" sections. In a few words, this is *keep a changelog* best practices.
-For each line of the CHANGELOG dedicated to this udpate, refer the *tokenator* timestamp, for example:
+For each line of the CHANGELOG dedicated to this update, refer the *tokenator* timestamp, for example:
 
 ```text
 - [Library] Update `color` semantic tokens  (tokens libraries Core v1.9, System v2.2) 
 ```
+
+If public API is broken (i.e. rename or removal of tokens), not it in changelog (with **BREAKING**) and in commit history (with a !).
 
 ## Maintain documentation
 
