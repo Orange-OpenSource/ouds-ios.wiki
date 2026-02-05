@@ -26,12 +26,17 @@ In addition, update the log methods in `TokenatorConstants+Logs.swift` to displa
 - Update if needed the UI and unit tests (to test rendering of components, tokens, etc.)
 - Ensure every UI tests work and pass
 - Ensure every unit tests work and pass
+- Ensure every snapshots tests work and pass
+
+> [!TIP]
+> For a new component add the relevant unit / UI / snapshot tests
 
 ### Maintain the documentation
 
 - Check the documentation of the Swift files is enough (Xcode preview, minimap MARK, comments, code samples, etc)
 - Check the DocC catalogs are updated (code samples, how to use the components, etc).
 - Update the CHANGELOG
+- Update the AGENTS.md file with samples
 
 ### No warnings
 
