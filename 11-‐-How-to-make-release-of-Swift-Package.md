@@ -156,7 +156,7 @@ Embeds token libraries:
 - Brand Sosh version: 1.3.0
 - Core Wireframe version: 1.0.0
 - Brand Wireframe version: 1.1.0
-- Brand Orange Business Tools version: 1.3.0
+- Brand Orange Compact version: 1.3.0
 
 See below the full CHANGELOG details.
 
