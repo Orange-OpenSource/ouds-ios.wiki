@@ -13,14 +13,14 @@ The architecture of the project with the themes definition can be explained as b
 
 This package contains several "products" with their own responsibilities and hierarchy.
 
-<a href="https://github.com/user-attachments/assets/f07f80a3-83b4-479b-9021-523bb06f5735" title="Click to open the chart">
-<img width="1170" alt="OUDS - iOS - Chart - Package diagram (v5)" src="https://github.com/user-attachments/assets/f07f80a3-83b4-479b-9021-523bb06f5735" />
+<a href="https://github.com/user-attachments/assets/105ffc92-f68c-46d3-a7a0-97aa54f75663" title="Click to open the chart">
+<img width="1170" alt="OUDS - iOS - Chart - Package diagram (v6)" src="https://github.com/user-attachments/assets/105ffc92-f68c-46d3-a7a0-97aa54f75663" />
 </a>
 
 There are also "umbrellas products" merging some products in one object to let user only import one dependency.
 
-<a href="https://github.com/user-attachments/assets/b64112ee-500e-46f6-999c-976f3788f215" title="Click to open the chart">
-<img width="1728" alt="OUDS - iOS - Chart - Package diagram with umbrellas (v1)" src="https://github.com/user-attachments/assets/b64112ee-500e-46f6-999c-976f3788f215" />
+<a href="https://github.com/user-attachments/assets/4b2c924a-3d6f-4b23-ae25-619d65627efd" title="Click to open the chart">
+<img width="1728" alt="OUDS - iOS - Chart - Package diagram with umbrellas (v2)" src="https://github.com/user-attachments/assets/4b2c924a-3d6f-4b23-ae25-619d65627efd" />
 </a>
 
 ## Products list
