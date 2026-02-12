@@ -8,6 +8,7 @@ Components are also explained [in the design system website](https://unified-des
 
 Available components are:
 - [Badge](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadge)
+- [Bullet List](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist/)
 - [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton/)
 - [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem/)
 - [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate/)
@@ -19,6 +20,7 @@ Available components are:
 - [Horizontal Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)
 - [Input tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinputtag/)
 - [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink/)
+- [Password Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspasswordinput/)
 - [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio/)
 - [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem/)
 - [Radio Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker)
