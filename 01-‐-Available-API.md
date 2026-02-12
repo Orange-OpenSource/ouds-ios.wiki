@@ -36,7 +36,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | Name                  | Added since | Last updated on | Deprecated since | Removed since | Figma component version |
 |-----------------------|-------------|-----------------|------------------|---------------|-------------------------|
 | [Badge](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadge)     |   0.17.0   |        1.1.0         |               |               |      1.2.0         |
-| Bullet List     |      |                  |               |               |               |
+| [Bullet List](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist)     |   1.2.0   |                 |               |               |               |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       1.1.0    |           |               |       3.2.0      |
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |      1.0.0      |               |               |      2.3.0         |
 | [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxindeterminate)    |   0.12.0  |     1.0.0      |               |               |      2.3.0         |
@@ -51,6 +51,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Input tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinputtag)     |  0.21.0 (1.0.0-beta.2)   |                  |               |               |       1.4.0        |
 | [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |                  |               |               |       2.2.0        |
 | List Item     |      |                  |               |               |               |               |
+| [Password Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspasswordinput)     |  1.2.0    |           |               |               |              |
 | Progress bar    |      |                  |               |               |               |               |
 | [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio)     |  0.12.0    |     1.0.0      |               |               |      1.4.0         |
 | [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem)     |  0.12.0    |     1.0.0         |               |               |       1.4.0        |
@@ -70,7 +71,9 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 
 | Name                  | Added since | Last updated on | Deprecated since | Removed since |
 |-----------------------|-------------|-----------------|------------------|---------------|
-| [Badge Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/badgecomponenttokens)     |    0.10.0   |       0.21.0 (1.0.0-beta.2)        |               |               |
+| [Alert Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/alertcomponenttokens)     |    1.2.0   |               |               |               |
+| [Badge Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/badgecomponenttokens)     |    
+0.10.0   |       0.21.0 (1.0.0-beta.2)        |               |               |
 | [Bar Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/barcomponenttokens)     |    0.22.0 1.0.0-beta.3)   |             |               |               |
 | Breadcrumb Component Tokens    |    0.10.0   |        0.11.0          |               |        0.12.0       |
 | [Bullet List Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/bulletlistcomponenttokens)     |    0.10.0   |        0.21.0 (1.0.0-beta.2)          |               |               |
