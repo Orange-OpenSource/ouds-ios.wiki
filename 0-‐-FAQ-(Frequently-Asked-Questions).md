@@ -38,6 +38,12 @@ You can find plenty of details in the official website at [unified-design-system
 To allow *Orange* subcontractors and affiliates, and also countries instances in fact, to use the OUDS products, it was necessary to provide the source code under an open source license to avoid recharging or billing troubles within distinct juridical entities. *MIT* was enough permissive and understandable, so has been used. For legal reasons, it was not possible to keep internally the source code and give it to affiliates and subcontractors for free.
 For the same reasons, no *inner source* license was applied, nor *common source* process.
 
+# Will OUDS in open source increase the risk of hijacks or cyberattacks?
+
+No, definitively not.
+There are famous design systems wild, you can find [the one of AWS](https://cloudscape.design/) and [Vitamin from Decathlon](https://github.com/Decathlon?q=vitamin&type=all&language=&sort=). You can find [more examples elsewhere](https://www.designsystemcookbooks.com/).
+Hackers do not need or want to learn a new framework or use our documentation to crate phishing campaigns and copycats of apps. Nowadays tools can extract resources from web sites and apps. But if you are an hacker, feel free to provide contributions to improve our product 👀
+
 # OUDS is not ODS?
 
 ODS means "Orange Design System". It was an attempt to define whole new design system but for *Orange* affiliates and countries in AMEA and Europe areas. It provides components and themes for [Android](https://github.com/Orange-OpenSource/ods-android/), [iOS](https://github.com/Orange-OpenSource/ods-ios) and [Flutter](https://github.com/Orange-OpenSource/ods-flutter) apps and [web projects](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap). But because this design system did not embed the *One-I* system of *Orange France*, the project has been delayed, almost considered as unmaintained with two years of work and efforts wasted.
