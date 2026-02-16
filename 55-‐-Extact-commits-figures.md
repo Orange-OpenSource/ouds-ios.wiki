@@ -27,3 +27,9 @@ git log --pretty=format:"%H%n%s%n%b" | grep -A 10 -E 'Reported-by'
 ```shell
 git shortlog -s -n
 ```
+
+# Count commits by committers
+
+```shell
+git shortlog -s -n --committer
+```
