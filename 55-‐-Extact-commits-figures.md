@@ -3,6 +3,11 @@
 Extract commits where *Assisted-by* field are defined in commit body.
 
 ```shell
+git log --grep='Assisted-by' --pretty=format:'%H %s%n%b'
+```
+
+or also
+```shell
 git log --pretty=format:"%H%n%s%n%b" | grep -A 10 -E 'Assisted-by'
 ```
 
