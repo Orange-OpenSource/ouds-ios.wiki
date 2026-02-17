@@ -8,9 +8,9 @@ The project is open source and topics like accessibility and ecodesign are also 
 
 Today OUDS provides libraries for:
 - [Android](https://github.com/Orange-OpenSource/ouds-android)
+- [Flutter](https://github.com/Orange-OpenSource/ouds-flutter)
 - [iOS (this project)](https://github.com/Orange-OpenSource/ouds-ios) 
 - [web](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap)
-- [Flutter](https://github.com/Orange-OpenSource/ouds-flutter)
 
 # Which themes are provided?
 
