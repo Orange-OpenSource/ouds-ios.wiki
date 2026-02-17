@@ -38,6 +38,11 @@ The actions to do are:
 > the alpha builds (i.e. build a feature branch without tags) and
 > the beta builds (i.e. in OUDS context nightly builds tagged with "ci" and "Test_Flight" sufixes)
 
+> [!NOTE]
+> __Beta and release candidate tags__ (i.e. x.y.z-beta. and x.y.z-rc.*) must be done on develop branch.
+>
+> **Alpha tags** can be done on feature branch or develop branch depending to the context.
+
 ## Release OUDS iOS Swift Package
 
 > [!IMPORTANT]
@@ -156,11 +161,13 @@ Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
 
 ### Publish release to GitHub
 
-
 > [!CAUTION]
 > Prefer creating a tag locally to cryptographically sign it (if you used for example GPG).
 > Keep in mind the project uses GitHub immutable release: when the release is done the tag will be blocked
 > and the associated release won't be editable. The tag won't be usable then.
+
+> [!NOTE]
+> **Release tags** (i.e. x.y.z) must be done on main branch
 
 - Make the stable build in your internal runner (e.g. in our side GitLab CI or locally if Fastlane used)
 
