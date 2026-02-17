@@ -44,6 +44,7 @@ We can define the *definition of done* for issues as the following set of condit
 - component / feature / module implemented
 - unit tests implemented
 - UI tests implemented
+- snapshots tests implemented
 - documentation updated (both Swift doc and DocC catalog)
 - design team reviewed the evolution
 - a11y expert reviewed the evolution
