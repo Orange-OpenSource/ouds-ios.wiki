@@ -89,6 +89,6 @@ With version [1.2.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/
 
 You can use the Python script in *scripts* folder to compute the number of tokens and components:
 ```shell
-cd scripts;
+cd scripts
 ./count-ouds-ios-tokens.py
 ```
