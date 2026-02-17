@@ -33,7 +33,8 @@ In that board, you will find several columns:
 We can define the *definition of ready* for issues as the following set of conditions:
 - design for the demo app updated
 - components, semantic, raw tokens available
-- design of the component / module / feature ready
+- design of the component / module / feature ready, for all themes, for RTL and LTR modes
+- wording is available for english, french and arabic
 
 ### Definition of Done (DoD)
 
