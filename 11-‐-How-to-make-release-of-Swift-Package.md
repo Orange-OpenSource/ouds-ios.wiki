@@ -37,7 +37,7 @@ The actions to do are:
 > [!CAUTION]
 > These notions of alpha and beta releases are not the same as
 > the alpha builds (i.e. build a feature branch without tags) and
-> the beta builds (i.e. in OUDS context nightly builds tagged with "ci" and "Test_Flight" sufdixes).
+> the beta builds (i.e. in OUDS context nightly builds tagged with "ci" and "Test_Flight" suffixes).
 > alpha and beta builds are for the design system toolbox app
 
 > [!NOTE]
