@@ -199,7 +199,8 @@ You can also [look inside this commit](https://github.com/Orange-OpenSource/ouds
 > Prefer creating a tag locally to cryptographically sign it (if you used for example GPG).
 > Keep in mind the project uses GitHub immutable release: when the release is done the tag will be blocked
 > and the associated release won't be editable. The tag won't be usable then.
-> **Release tags (i.e. x.y.z) must be done on main branch)**
+>
+> **Release tags (i.e. x.y.z) must be done on main branch**
 
 - Define the ZIP archive of the documentation by compressing all doccarchives files into one ZIP, and add it in artifact. The doccarchives to compress must be exported from the Xcode pane after documentation build. Name the archive *ouds-doccarchive.zip*.
 
