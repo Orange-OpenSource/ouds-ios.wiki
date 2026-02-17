@@ -37,8 +37,12 @@ The actions to do are:
 > [!CAUTION]
 > These notions of alpha and beta releases are not the same as
 > the alpha builds (i.e. build a feature branch without tags) and
-> the beta builds (i.e. in OUDS context nightly builds tagged with "ci" and "Test_Flight" sufixes).
+> the beta builds (i.e. in OUDS context nightly builds tagged with "ci" and "Test_Flight" sufdixes).
 > alpha and beta builds are for the design system toolbox app
+
+> [!NOTE]
+> **Beta and release candidate tags (i.e. x.y.z-beta.* and x.y.z-rc.*) must be done on develop branch**
+> **Alpha tags* can be done on feature branch or develop branch depending to the context.
 
 ## Prepare release
 
@@ -200,6 +204,8 @@ You can also [look inside this commit](https://github.com/Orange-OpenSource/ouds
 > Keep in mind the project uses GitHub immutable release: when the release is done the tag will be blocked
 > and the associated release won't be editable. The tag won't be usable then.
 >
+
+> [!NOTE]
 > **Release tags (i.e. x.y.z) must be done on main branch**
 
 - Define the ZIP archive of the documentation by compressing all doccarchives files into one ZIP, and add it in artifact. The doccarchives to compress must be exported from the Xcode pane after documentation build. Name the archive *ouds-doccarchive.zip*.
