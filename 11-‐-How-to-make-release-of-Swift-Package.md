@@ -41,8 +41,9 @@ The actions to do are:
 > alpha and beta builds are for the design system toolbox app
 
 > [!NOTE]
-> **Beta and release candidate tags (i.e. x.y.z-beta.* and x.y.z-rc.*) must be done on develop branch**
-> **Alpha tags* can be done on feature branch or develop branch depending to the context.
+> __Beta and release candidate tags__ (i.e. x.y.z-beta.* and x.y.z-rc.*) must be done on develop branch
+>
+> **Alpha tags** can be done on feature branch or develop branch depending to the context.
 
 ## Prepare release
 
