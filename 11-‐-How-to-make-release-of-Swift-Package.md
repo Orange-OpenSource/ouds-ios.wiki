@@ -192,12 +192,6 @@ Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
 
 You can also [look inside this commit](https://github.com/Orange-OpenSource/ouds-ios/commit/5ce9b68aa03304fef91fc45ef43a379b4f22f98b) for example.
 
-- Generate documentation: from Xcode build the documentation, export each doccarchive in your downlaods folder (9 modules), then run the script ; it will update online version and generate a ZIP file in _/tmp_
-
-    ```shell
-    ./generateWebDocumentation.sh --libversion=X.Y.Z --usegit
-    ```
-
 ### Publish release to GitHub
 
 > [!CAUTION]
@@ -219,14 +213,24 @@ gpg --armor --detach-sign ouds-doccarchive.zip
 # gpg --local-user KEY_ID --armor --detach-sign ouds-doccarchive.zip
 ```
 
-- Export from documentation build the tutorial and renamed to *Tutorial.doccarchive.zip*
+- Export from documentation build the discovery tutorial and renamed to *Tutorial-discovery.doccarchive.zip*
 
-- (optional but recommended) Sign the archive with GPG to get the Tutorial.doccarchive.zip.asc file
+- (optional but recommended) Sign the archive with GPG to get the Tutorial-discovery.doccarchive.zip.asc file
 
 ```shell
-gpg --armor --detach-sign Tutorial.doccarchive.zip
+gpg --armor --detach-sign Tutorial-discovery.doccarchive.zip
 # Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign Tutorial.doccarchive.zip
+# gpg --local-user KEY_ID --armor --detach-sign Tutorial-discovery.doccarchive.zip
+```
+
+- Export from documentation build the discovery tutorial and renamed to *Tutorial-onboarding.doccarchive.zip*
+
+- (optional but recommended) Sign the archive with GPG to get the Tutorial-onboarding.doccarchive.zip.asc file
+
+```shell
+gpg --armor --detach-sign Tutorial-onboarding.doccarchive.zip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign Tutorial-onboarding.doccarchive.zip
 ```
 
 - Download the GitHub Page branch content as zip, rename it to *ouds-ios-gh-pages.zip*
