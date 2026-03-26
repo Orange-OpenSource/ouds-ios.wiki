@@ -7,6 +7,7 @@ You can get more details [about API availability here](https://github.com/Orange
 Components are also explained [in the design system website](https://unified-design-system.orange.com/472794e18/p/73c701-components).
 
 Available components are:
+- [Alert Message](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsalertmessage)
 - [Badge](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadge)
 - [Bullet List](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist/)
 - [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton/)
@@ -18,6 +19,7 @@ Available components are:
 - [Colored Surface](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscoloredsurface)
 - [Filter Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsfilterchip/)
 - [Horizontal Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)
+- [Inline Alert](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinlinealert)
 - [Input tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinputtag/)
 - [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink/)
 - [Password Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspasswordinput/)
