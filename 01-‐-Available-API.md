@@ -74,8 +74,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | Name                  | Added since | Last updated on | Deprecated since | Removed since |
 |-----------------------|-------------|-----------------|------------------|---------------|
 | [Alert Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/alertcomponenttokens)     |    1.2.0   |               |               |               |
-| [Badge Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/badgecomponenttokens)     |    
-0.10.0   |       0.21.0 (1.0.0-beta.2)        |               |               |
+| [Badge Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/badgecomponenttokens)     |   0.10.0   |       0.21.0 (1.0.0-beta.2)        |               |               |   |
 | [Bar Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/barcomponenttokens)     |    0.22.0 1.0.0-beta.3)   |             |               |               |
 | Breadcrumb Component Tokens    |    0.10.0   |        0.11.0          |               |        0.12.0       |
 | [Bullet List Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/bulletlistcomponenttokens)     |    0.10.0   |        0.21.0 (1.0.0-beta.2)          |               |               |
