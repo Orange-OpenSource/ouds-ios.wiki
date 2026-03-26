@@ -233,15 +233,9 @@ gpg --armor --detach-sign Tutorial-onboarding.doccarchive.zip
 # gpg --local-user KEY_ID --armor --detach-sign Tutorial-onboarding.doccarchive.zip
 ```
 
-- Download the GitHub Page branch content as zip, rename it to *ouds-ios-gh-pages.zip*
-
-- (optional but recommended) Sign the archive with GPG to get the ouds-ios-gh-pages.zip.asc file
-
-```shell
-gpg --armor --detach-sign ouds-ios-gh-pages.zip
-# Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign ouds-ios-gh-pages.zip
-```
+> [!NOTE]
+> Until v1.2.0 included the GitHub Page branch was exported, zipped and signed to be put then as artifacts associated to the release.
+> Because there are so many files (more than 60,000 files for v1.3.0), and because DocC archives are saved as artifacts, we do not export HTML doc as artifacts now
 
 - Clone the [wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) (available at https://github.com/Orange-OpenSource/ouds-ios.wiki.git), compress its content as ZIP, rename to *ouds-ios.wiki.zip*
 
