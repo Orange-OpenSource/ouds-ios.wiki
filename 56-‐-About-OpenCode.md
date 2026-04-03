@@ -146,6 +146,6 @@ Here is what you should have with OpenCode 1.3.13 on a directory *ouds-ios* on G
 
 If you run a new task in *plan* mode, you will be able to see the LLM in use, the proxy and other details.
 
-<img height="880" alt="OpenCode-prompt" src="https://github.com/user-attachments/assets/d078e860-e7a7-4c88-9e65-cee4a8373b75" />
+<img alt="OpenCode-prompt" src="https://github.com/user-attachments/assets/d078e860-e7a7-4c88-9e65-cee4a8373b75" />
 
 
