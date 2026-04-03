@@ -142,7 +142,7 @@ opencode
 
 Here is what you should have with OpenCode 1.3.13 on a directory *ouds-ios* on Git branch *develop* with a *GPT-5.2 Codex* LLM used provided by *LLMProxy*. In you connected Figma, 1 MCP status should appear.
 
-<img width="794" height="642" alt="OpenCode" src="https://github.com/user-attachments/assets/afbc06a0-bd82-4b8c-bc4d-e26f98419027" />
+<img height="700" alt="OpenCode" src="https://github.com/user-attachments/assets/afbc06a0-bd82-4b8c-bc4d-e26f98419027" />
 
 If you run a new task in *plan* mode, you will be able to see the LLM in use, the proxy and other details.
 
