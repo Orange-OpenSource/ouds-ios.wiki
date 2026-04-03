@@ -79,6 +79,9 @@ You may notice several things:
 > [!NOTE]
 > For LLMProxy you can create a key only if you are admin of the associated teams, which also defines which LLM can be used
 
+> [!NOTE]
+> By default OpenCode will use the first configuration, but you can switch
+
 ## Define the API key
 
 In order to use LLMProxy or LLMProxy4Code, you will need to define API Keys.
