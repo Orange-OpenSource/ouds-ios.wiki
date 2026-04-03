@@ -77,6 +77,17 @@ opencode
 
 In the interface, write `/connect`. When the providers are listed, look for `LLMProxy` and enter the API key you previously got.
 
+Otherwise you can define the configuration file you need, e.g. edit `~/.local/share/opencode/auth.json` and add:
+```shell
+{
+  "llm-proxy": {
+    "type": "api",
+    "key": ""
+  }
+}
+```
+where `key` is your API key.
+
 ## Plug to Figma (optional)
 
 In your Figma profile (use web browser), create a new personal token (with only read permissions).
