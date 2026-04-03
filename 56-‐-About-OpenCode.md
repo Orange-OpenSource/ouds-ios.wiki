@@ -18,10 +18,10 @@ Then, define a configuration file, e.g. `~/.config/opencode/opencode.json` with 
 ```json
 {
   "$schema": "https://opencode.ai/config.json",
-  "share": "disabled",
+  "share": "disabled",  
   "provider": {
-    "llm-proxy": {
-      "name": "LLMProxy",
+    "llm-proxy-4-code": {
+      "name": "LLMProxy4Code",
       "npm": "@ai-sdk/openai-compatible",
       "models": {
         "openai/gpt-5.2-codex": {
@@ -30,6 +30,18 @@ Then, define a configuration file, e.g. `~/.config/opencode/opencode.json` with 
       },
       "options": {
         "baseURL": "https://api.llmproxy-code.ai.orange"
+      }
+    },
+    "llm-proxy": {
+      "name": "LLMProxy",
+      "npm": "@ai-sdk/openai-compatible",
+      "models": {
+        "vertex_ai/claude-sonnet-4-5": {
+          "name": "Claude Sonnet 4.5"
+        }
+      },
+      "options": {
+        "baseURL": "https://llmproxy.ai.orange"
       }
     }
   },
@@ -51,23 +63,29 @@ Then, define a configuration file, e.g. `~/.config/opencode/opencode.json` with 
 ```
 
 You may notice several things:
-- First, the endpoint to reach is a public endpoint for a facade / proxy named ***LLMProxy**
-- Then it is based on the SDK of OpenAI
-- And provides here only one LLM, i.e. *GPT-5.2 Codex*
+- First, there are two endpoints to reach which are a public endpoints for a facade / proxy named ***LLMProxy** and **LLMProxy4Code**
+- Then they are based on SDL of OpenAI and VertexAI
+- And provide here several LLM, here *GPT-5.2 Codex* and *Claude Sonnet 4.5*
 - It defines also a configuration for the Figma MCP server (optional)
 
-**LLMProxy** is a service based on the [LiteLLM](https://www.litellm.ai/) solution.
+**LLMProxy** and **LLMProxy4Code** are services based on the [LiteLLM](https://www.litellm.ai/) solution.
 
 > [!CAUTION]
-> Note this endpoint for LLMProxy is our Orange users and requires a specific API key
+> Note the endpoints for LLMProxy and LLMProxy4Code is for Orange users and requires specific API keys
+
+> [!TIP]
+> You should keep the elements you need, maybe only one proxy and not Figma settings
 
 ## Define the API key
 
-In order to use LLMProxy, you will need to define an API Key.
-To get it, go to the "Orange tech console", and ask for a "LLM Proxy4Code" license (need managerial validation)
+In order to use LLMProxy or LLMProxy4Code, you will need to define API Keys.
+
+For LLMProxy4Code, to get the key, go to the "Orange tech console", and ask for a "LLM Proxy4Code" license (need managerial validation)
 When validated, create your token.
 
-## Plug to LLMProxy
+For LLMProxy, you must join a team. Find the one you need through the Dinootoo landing page.
+
+## Plug to LLMProxy / LLMProxy4Code
 
 Then run in your project OpenCode:
 
@@ -77,16 +95,20 @@ opencode
 
 In the interface, write `/connect`. When the providers are listed, look for `LLMProxy` and enter the API key you previously got.
 
-Otherwise you can define the configuration file you need, e.g. edit `~/.local/share/opencode/auth.json` and add:
+Otherwise you can define the configuration file you need, e.g. edit `~/.local/share/opencode/auth.json` and add as many configurations as needed:
 ```shell
 {
+  "llm-proxy-4-code": {
+    "type": "api",
+    "key": "sk-..."
+  },
   "llm-proxy": {
     "type": "api",
-    "key": ""
+    "key": "sk-..."
   }
 }
 ```
-where `key` is your API key.
+where `key` are your API key. Use suitable names to make the link between authentication and configuration.
 
 ## Plug to Figma (optional)
 
