@@ -55,6 +55,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | List Item     |      |                  |               |               |               |               |
 | [Password Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspasswordinput)     |  1.2.0    |           |               |               |       1.2.0       |
 | Progress bar    |      |                  |               |               |               |               |
+| [PIN Code Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspincodeinput)     |  1.4.0    |           |               |               |      1.2.0         |
 | [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio)     |  0.12.0    |     1.0.0      |               |               |      1.4.0         |
 | [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem)     |  0.12.0    |     1.3.0         |               |               |       1.4.0        |
 | [Radio Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker)     |  0.14.0    |      0.21.0 (1.0.0-beta.2)           |               |               |      /         |
@@ -65,7 +66,10 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |       1.3.0          |               |               |      1.5.0         |
 | [Tab bar](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar)     |   1.0.0  |      1.4.0        |               |               |      1.0.0         |
 | [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)     |   0.18.0   |       1.0.0          |               |               |      1.4.0         |
+| [Text Area](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextarea)     |  1.4.0    |       |               |               |    1.1.0         |
 | [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)     |  0.20.0 (1.0.0-beta.1)    |   1.0.0    |               |               |     1.3.0          |
+| [Toolbar Bottom](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbarbottom)     |  1.4.0    |       |               |               |    1.0.0         |
+| [Toolbar Top](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbartop)     |  1.4.0    |       |               |               |    1.0.0         |
 
 # 📀 Tokens
 
