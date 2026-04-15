@@ -275,7 +275,7 @@ gpg --armor --detach-sign ouds-ios.wiki.zip
 A bit lost? Quite simple: [look this release and do the same thing](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/1.0.0).
 
 > [!Important]
-> You must make a release of the OUDS Swift Package before this release so as to make the app point to the stable tag
+> You must make a release of the OUDS Swift Package before app release so as to make the app point to the stable tag
 
 ## Prepare next release
 
