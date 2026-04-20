@@ -63,8 +63,8 @@ Then, define a configuration file, e.g. `~/.config/opencode/opencode.json` with 
 ```
 
 You may notice several things:
-- First, there are two endpoints to reach which are a public endpoints for a facade / proxy named ***LLMProxy** and **LLMProxy4Code**
-- Then they are based on SDL of OpenAI and VertexAI
+- First, there are two endpoints to reach which are a public endpoints for a facade / proxy named **LLMProxy** and **LLMProxy4Code**
+- Then they are based on SDK of OpenAI and VertexAI
 - And provide here several LLM, here *GPT-5.2 Codex* and *Claude Sonnet 4.5*
 - It defines also a configuration for the Figma MCP server (optional)
 
