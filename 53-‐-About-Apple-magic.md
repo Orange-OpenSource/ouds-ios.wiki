@@ -38,7 +38,7 @@ To manage apps, go to [appstoreconnect.apple.com](https://appstoreconnect.apple.
 The [developer.apple.com](https://developer.apple.com/account/resources/identifiers/list) portal helps to manage identifiers like *App IDs*.
 We set the capabilities and permissions for this identifier if needed.
 
-In our case the current *App ID* (associated of course to our *Apple Team*) has for *Bundle ID* the value "om.orange.ouds.demoapp" and defines as platforms "iOS, iPadOS, macOS, tvOS, watchOS, visionOS".
+In our case the current *App ID* (associated of course to our *Apple Team*) has for *Bundle ID* the value "com.orange.ouds.demoapp" and defines as platforms "iOS, iPadOS, macOS, tvOS, watchOS, visionOS".
 
 *App IDs* and in the end *bundle identifiers* are related to the *Apple Team*.
 
