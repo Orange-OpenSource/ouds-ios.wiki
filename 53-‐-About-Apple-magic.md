@@ -50,19 +50,23 @@ This mode defines the *signing strategy* to *automatically manage signing*. Thus
 For debug mode, automatic signing can suit your needs overall if you are several developers.
 Otherwise you can create the provisioning profile with the *App ID* (category *iOS App Development*) and the *development certificate* of all contributors.
 
+In few words with OUDS iOS, debug mode means no provisioning profile to define upstream.
+
 For *production* builds, we use of course the Xcode release mode with the *automatically manage signing* feature disabled. Indeed we want to build the app for *AppStore* using a *mobile provisioning profile* with all the suitable configuration and signing certificates different to the debug mode.
 
 For release mode, you will need profiles with *distribution certificate* and the *App ID* (category *App Store Connect*).
 
 *Mobile provisioning profiles* are generated using a group of *certificates* for a specific *App ID* which defines the capabilities to use.
+Beware, when you create your provisioning profile, do not choose a random name. Use the same name [as the one used in Fastfile to sign the app](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/blob/develop/DesignToolbox/fastlane/Fastfile#L465), i.e. "OUDS iOS app (release)".
 
 *Certificates* are generated from the *Apple Team* (both *.cer* with only public key and *.p12* with public/private keys pair).
 They precise if the *profile* is used for development (_Apple / iOS Development_) or for *App Store* (_Apple / iOS Distribution_).
 A certificate is generated thanks to the *macOS* *Keychain* with a *Certificate Signing Request* (CSR).
-If you wan't to put things in production beware, Apple limits you with three certifcates only for production.
+If you want to put things in production beware, Apple limits you with three certifcates only for production.
+
+To get the .p12 file, once you downloaded and installed the .cer file in your keychain, find the certificate and export it with the private key. You will then get a .p12 file.
 
 Devices [must be registered](https://developer.apple.com/account/resources/devices/list) in the *Apple team* if we want to compile and debug on devices. We are limited here to 100 devices each year.
-
 
 ```mermaid
 flowchart TD
@@ -105,6 +109,9 @@ For release mode, we define in Xcode the *bundle identifier* to *com.orange.ouds
 You can create any bundle identifiers you need and any developers certificates. The bundler identifier and the certificates will be used to forge the mobile provisioning profiles. You can use wildcards (*) if you are sure no capabilities or entitlements will be used but that's not the case for OUDS.
 
 In few words: one *app*, one *App ID*, one "non-local" *bundle identifier*.
+
+> [!CAUTION]
+> Apple terms of uses must always be accepted, otherwise any TestFlight build and upload will fail.
 
 # Fastlane for builds
 
