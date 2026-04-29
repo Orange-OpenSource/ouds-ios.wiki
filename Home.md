@@ -37,7 +37,8 @@ You may also need to refer to [some ongoing discussions](https://github.com/Oran
 * [How to update modules](https://github.com/Orange-OpenSource/ouds-ios/wiki/22-%E2%80%90-How-to-update-modules)
 * [Figma troubleshooting](https://github.com/Orange-OpenSource/ouds-ios/wiki/23-%E2%80%90-Figma-troubleshooting)
 * [GitHub Actions troubleshooting](https://github.com/Orange-OpenSource/ouds-ios/wiki/24-%E2%80%90-GitHub-Actions-troubleshooting)
-* [Update Xcode and Swift](https://github.com/Orange-OpenSource/ouds-ios/wiki/25-%E2%80%90-Xcode--and-Swift-updates-cheatsheet)
+* [How to update Xcode and Swift versions](https://github.com/Orange-OpenSource/ouds-ios/wiki/25-%E2%80%90-How-to-udate-Xcode-and-Swift-versions)
+* [How to configure Git for OUDS maintainers](https://github.com/Orange-OpenSource/ouds-ios/wiki/26-%E2%80%90-How-to-configure-Git-for-OUDS-maintainers)
 
 #### 3 - Architectures 🧱
 
