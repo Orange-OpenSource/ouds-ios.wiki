@@ -15,11 +15,11 @@ Find below curated lists of tokens, components, modules and themes and the assoc
 
 | Name                                                                                   | Added since | Deprecated since | Removed since | Figma version (brand) |
 |----------------------------------------------------------------------------------------|-------------|------------------|---------------|---------------|
-| [Orange](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) |   < 0.8.0   |                  |               |      2.3.0         |
-| [Orange Compact](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangecompact/)     |   0.17.0    |                  |               |          2.3.0             |
+| [Orange](https://ios.unified-design-system.orange.com/documentation/oudsthemesorange/) |   < 0.8.0   |                  |               |      2.5.0         |
+| [Orange Compact](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangecompact/)     |   0.17.0    |                  |               |          2.5.0             |
 | Orange Inverse     |   0.17.0    |                  |     0.20.0 (1.0.0-beta.1)          |          1.5.0             |
-| [Sosh](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)     |   0.17.0    |                  |               |          2.3.0             |
-| [Wireframe](https://ios.unified-design-system.orange.com/documentation/oudsthemeswireframe/)     |   0.17.0    |                  |               |          2.3.0             |
+| [Sosh](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)     |   0.17.0    |                  |               |          2.5.0             |
+| [Wireframe](https://ios.unified-design-system.orange.com/documentation/oudsthemeswireframe/)     |   0.17.0    |                  |               |          2.5.0             |
 
 # 🎇 Modules
 
