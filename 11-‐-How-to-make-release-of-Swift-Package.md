@@ -80,6 +80,9 @@ The actions to do are:
 > [!IMPORTANT]
 > Keeping up-to-date the SBOM and check for vulnerabilities is important for both software quality, users trust and legal obligations like the Cyber Resilience Act or NIS2.
 
+> [!NOTE]
+> Do not forget to update your dependencies before generating the SBOM
+
 - Update also the displayed versions of themes and components
 
     ```shell
