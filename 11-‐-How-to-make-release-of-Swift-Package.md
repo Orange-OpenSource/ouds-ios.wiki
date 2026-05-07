@@ -51,6 +51,9 @@ The actions to do are:
 > We use here CLI for Git operations, but of course you are free to use GUI tools.
 > Below are explained the steps and main things to do.
 
+> [!NOTE]
+> Do not forget to update your dependencies before generating the SBOM
+
 - Create a branch named `prepare-release` to prepare the new release for OUDS iOS version X.Y.Z.
 
     ```shell
@@ -79,9 +82,6 @@ The actions to do are:
 
 > [!IMPORTANT]
 > Keeping up-to-date the SBOM and check for vulnerabilities is important for both software quality, users trust and legal obligations like the Cyber Resilience Act or NIS2.
-
-> [!NOTE]
-> Do not forget to update your dependencies before generating the SBOM
 
 - Update also the displayed versions of themes and components
 
