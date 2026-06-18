@@ -6,36 +6,82 @@ Their style and behaviours are based on *component tokens* which refer to *seman
 You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
 Components are also explained [in the design system website](https://unified-design-system.orange.com/472794e18/p/73c701-components).
 
-Available components are:
-- [Alert Message](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsalertmessage)
-- [Badge Count](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgecount)
-- [Badge Icon](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgeicon)
-- [Badge Standard](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgestandard)
-- [Bullet List](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist/)
+## Actions
+
 - [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton/)
+
+## Content Display
+
+- [Bullet List](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist/)
+
+## Controls
+
+### Checkboxes
+
 - [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem/)
 - [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate/)
 - [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem/)
 - [Checkbox Item Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitemindeterminate/)
 - [Checkbox Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker)
-- [Colored Surface](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscoloredsurface)
+
+### Chips
+
+- [Chip picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudschippicker)
 - [Filter Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsfilterchip/)
-- [Horizontal Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)
-- [Inline Alert](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinlinealert)
-- [Input Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinputtag/)
-- [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink/)
+- [Suggestion Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudssuggestionchip/)
+
+### Inputs
+
 - [Password Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspasswordinput/)
 - [PIN Code Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspincodeinput/)
+- [Text Area](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextarea)
+- [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)
+
+### Radios
+
 - [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio/)
 - [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem/)
 - [Radio Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker)
-- [Suggestion Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudssuggestionchip/)
+
+### Switches
+
 - [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)
 - [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)
-- [Tab Bar](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar)
+
+## Dialogs
+
+- [Alert Message](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsalertmessage)
+- [Inline Alert](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinlinealert)
+
+## Indicators
+
+### Badges
+
+- [Badge Count](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgecount)
+- [Badge Icon](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgeicon)
+- [Badge Standard](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgestandard)
+
+### Tags
+
+- [Input Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinputtag/)
 - [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)
-- [Text Area](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextarea)
-- [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)
+
+## Layouts
+
+- [Colored Surface](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscoloredsurface)
+
+### Dividers
+
+- [Horizontal Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)
+- [Vertical Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)
+
+## Navigations
+
+- [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink/)
+
+### Bars
+
+- [Tab Bar](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar)
 - [Toolbar Bottom](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbarbottom)
 - [Toolbar Top](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbartop)
-- [Vertical Divider](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)
+
