@@ -36,7 +36,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | Name                  | Added since | Last updated on | Deprecated since | Removed since | Figma component version |
 |-----------------------|-------------|-----------------|------------------|---------------|-------------------------|
 | [Alert Message](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsalertmessage)     |   1.3.0   |     2.2.0            |               |               |      1.1.0         |
-| [Badge](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadge)     |   0.17.0   |        2.0.0         |               |               |      1.2.0         |
+| [Badge](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadge)     |   0.17.0   |        2.2.0         |               |               |      1.2.0         |
 | [Bullet List](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist)     |   1.2.0   |      2.1.0      |               |               |      1.0.0         |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       1.3.0    |           |               |       3.2.0      |
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |      1.0.0      |               |               |      2.3.0         |
