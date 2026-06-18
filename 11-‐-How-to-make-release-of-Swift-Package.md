@@ -4,11 +4,11 @@ Here are all the steps to follow when releasing a new version of OUDS iOS.
 
 - [Make earlier release](#make-earlier-release-alpha-beta-release-candidate)
 - [Prepare release](#prepare-release)
-- [Update wiki](#update-wiki)
-- [About documentation](#about-documentation)
 - [Release](#release)
   * [Update Git main branch](#update-git-main-branch)
   * [Publish release to GitHub](#publish-release-to-github)
+- [About documentation](#about-documentation)
+- [Update wiki](#update-wiki)
 - [Prepare Next Release](#prepare-next-release)
 
 ## Make earlier release (alpha, beta, release candidate)
