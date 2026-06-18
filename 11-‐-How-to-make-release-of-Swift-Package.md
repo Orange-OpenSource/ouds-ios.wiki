@@ -148,7 +148,6 @@ Fixed:
 Co-authored-by: Benoit Suzanne <benoit.suzanne@orange.com>
 Co-authored-by: Pierre-Yves Lapersonne <pierreyves.lapersonne@orange.com>
 Co-authored-by: Ludovic Pinel <ludovic.pinel@orange.com>
-Co-authored-by: Tayeb Sedraia <tayeb.sedraia@orange.com>
 Co-authored-by: boosted-bot <boosted-bot@users.noreply.github.com>
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
 ```
