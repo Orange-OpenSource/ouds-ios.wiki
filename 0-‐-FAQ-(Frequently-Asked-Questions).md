@@ -83,7 +83,7 @@ flowchart TD
 
 # How many tokens and components OUDS iOS provides?
 
-With version [2.0.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/2.0.0) we provide:
+With version [2.2.0](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/2.2.0) we provide:
 - 2,342 tokens (341 core raw tokens, 79 Orange brand raw tokens, 130 Sosh brand raw tokens, 138 Wireframe brand raw tokens, 1,233 core semantic tokens, 421 core component tokens)
 - 44 components and variants
 
