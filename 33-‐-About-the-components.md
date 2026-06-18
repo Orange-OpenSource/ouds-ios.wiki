@@ -8,7 +8,9 @@ Components are also explained [in the design system website](https://unified-des
 
 Available components are:
 - [Alert Message](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsalertmessage)
-- [Badge](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadge)
+- [Badge Count](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgecount)
+- [Badge Icon](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgeicon)
+- [Badge Standard](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgestandard)
 - [Bullet List](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist/)
 - [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton/)
 - [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem/)
