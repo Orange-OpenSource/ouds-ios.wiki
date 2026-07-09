@@ -86,8 +86,7 @@ The actions to do are:
 - Update also the displayed versions of themes and components
 
     ```shell
-    # You should be in "scripts" folder
-    ./updateTokensLibraryVersion.sh
+    cd scripts && ./updateTokensLibraryVersion.sh && cd ..
     ```
 
 - Verify the changes mentioned above, then commit and push.
