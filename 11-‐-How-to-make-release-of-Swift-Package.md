@@ -166,7 +166,7 @@ cd scripts && ./generateWebDocumentation.sh --libversion=X.Y.Z --usegit --nozip
 
 Keep in mind everything is stored in _/tmp_ folder with the execution timestamp, thus if you asked for a ZIP archive or want to get the generated files, look for files named "ouds-docs".
 
-The plugin produces a lot of files, a lot. For example for our v0.14.0, more than 27,000 files have been created for a ZIP archive of about +120 MB.
+The plugin produces a lot of files, a lot. For example for our v2.3.0, more than 82,058 files have been created for a ZIP archive of about +120 MB.
 Thus, keeping all versions of the documentation is a non-sense, no one will read it and it will increase the size of the branch in our VCS tool, consuming a lot of bandwidth, and reaching limits of Git to handle large amounts of file. We would like to avoid to force developers to define a specific Git configuration to handle such massive branch.
 
 We prefer to build ZIP documentation and _Xcode_ _doccarchives_ to add as artifacts of releases.
