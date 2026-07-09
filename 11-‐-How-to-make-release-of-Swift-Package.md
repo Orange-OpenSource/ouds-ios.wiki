@@ -161,18 +161,7 @@ Of course the doccarchives can be created from Xcode.
 To update the online documentation run the script `generateWebDocumentation.sh`. The `swift package generate-documentation` will be called, assets generated, and everything sent to GitHub Pages (if *--usegit* option used).
 
 ```shell
-# You should be in "scripts" folder
-
-# To show the help:
-./generateWebDocumentation.sh --help
-
-# To build the doc and push to GitHub:
-# VERSION will be added in the Git commits
-# --usegit make the script upload sources to GitHub
-./generateWebDocumentation.sh --libversion=VERSION --usegit
-
-# If you don't want the ZIP to be computed:
-./generateWebDocumentation.sh --libversion=VERSION --usegit --nozip
+cd scripts && ./generateWebDocumentation.sh --libversion=X.Y.Z --usegit --nozip
 ```
 
 Keep in mind everything is stored in _/tmp_ folder with the execution timestamp, thus if you asked for a ZIP archive or want to get the generated files, look for files named "ouds-docs".
