@@ -83,7 +83,7 @@ Keep in mind the internal GitLab runners use tricks to check if things evolved t
 
 - Update the list of third-party components embeded in the app to keep up-to-date the list of the versions in use ; you must see changed in the *Settings.bundle*
 
-```shell
+```bash
 bundle exec fastlane update_3rd_parties
 ```
 
