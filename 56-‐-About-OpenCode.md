@@ -20,6 +20,39 @@ Then, define a configuration file, e.g. `~/.config/opencode/opencode.json` with 
   "$schema": "https://opencode.ai/config.json",
   "share": "disabled",  
   "provider": {
+    "llm-proxy": {
+      "name": "LLMProxy",
+      "npm": "@ai-sdk/openai-compatible",
+      "models": {
+        "openai/gpt-5.3-codex": {
+          "name": "OpenAI - GPT 5.3 Codex"
+        },
+        "openai/gpt-5-nano": {
+          "name": "OpenAI - GPT 5 Nano"
+        },        
+        "vertex_ai/claude-opus-4-7": {
+          "name": "Anthropic - Claude Opus 4.7"
+        },
+        "vertex_ai/claude-sonnet-5": {
+          "name": "Anthropic - Claude Sonnet 5"
+        },
+        "vertex_ai/claude-haiku-4-5": {
+          "name": "Anthropic - Claude Haiku 4.5"
+        },
+        "openai/dall-e-3": {
+          "name": "OpenAI - Dall-E 3"
+        },
+        "vertex_ai/codestral-2": {
+          "name": "Mistral - Codestral 2"
+        },
+        "vertex_ai/gemini-2.5-flash-lite": {
+          "name": "Google - Gemini 2.5 Flash Lite"
+        }
+      },
+      "options": {
+        "baseURL": "https://llmproxy.ai.orange"
+      }
+    },
     "llm-proxy-4-code": {
       "name": "LLMProxy4Code",
       "npm": "@ai-sdk/openai-compatible",
@@ -30,18 +63,6 @@ Then, define a configuration file, e.g. `~/.config/opencode/opencode.json` with 
       },
       "options": {
         "baseURL": "https://api.llmproxy-code.ai.orange"
-      }
-    },
-    "llm-proxy": {
-      "name": "LLMProxy",
-      "npm": "@ai-sdk/openai-compatible",
-      "models": {
-        "vertex_ai/claude-sonnet-4-6": {
-          "name": "Claude Sonnet 4.6"
-        }
-      },
-      "options": {
-        "baseURL": "https://llmproxy.ai.orange"
       }
     }
   },
