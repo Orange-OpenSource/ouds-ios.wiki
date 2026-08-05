@@ -159,6 +159,7 @@ The documentation tool in use is [Swift DocC](https://www.swift.org/documentatio
 Of course the doccarchives can be created from Xcode.
 
 To update the online documentation run the script `generateWebDocumentation.sh`. The `swift package generate-documentation` will be called, assets generated, and everything sent to GitHub Pages (if *--usegit* option used).
+The documentation is stored in the dedicated GitHub repository [ouds-ios-documentation](https://github.com/Orange-OpenSource/ouds-ios-documentation) so as to avoid to have the documentation increasing the size of the repository. It can have an impact for users who want to download the OUDS Swift Package as dependency for their project.
 
 ```shell
 cd scripts && ./generateWebDocumentation.sh --libversion=X.Y.Z --usegit --nozip
@@ -171,6 +172,10 @@ Thus, keeping all versions of the documentation is a non-sense, no one will read
 
 We prefer to build ZIP documentation and _Xcode_ _doccarchives_ to add as artifacts of releases.
 Thus, the online version of the documentation is for the last release, and each release in GitHub contains _doccarchive_ files generated through _Xcode_ and ZIP of HTML files picked from the *gh-pages*.
+
+> [!NOTE]
+> When the documentation has been updated (i.e. repository update and live on GitHub Pages), create a release for the documentation.
+> Just define a tag and a release title with the same tag as the package (i.e. X.Y.Z)
 
 ## Update wiki
 
