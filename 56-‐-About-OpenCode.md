@@ -52,18 +52,6 @@ Then, define a configuration file, e.g. `~/.config/opencode/opencode.json` with 
       "options": {
         "baseURL": "https://llmproxy.ai.orange"
       }
-    },
-    "llm-proxy-4-code": {
-      "name": "LLMProxy4Code",
-      "npm": "@ai-sdk/openai-compatible",
-      "models": {
-        "openai/gpt-5.2-codex": {
-          "name": "GPT-5.2 Codex"
-        }
-      },
-      "options": {
-        "baseURL": "https://api.llmproxy-code.ai.orange"
-      }
     }
   },
   "disabled_providers": [],
