@@ -454,7 +454,7 @@ if [ $? -ne 0 ] ; then
 fi
 
 echo "Unzip version"
-yes | unzip "$ZIP_FILE_PATH" -d $TMP_DIR_PATH
+unzip -o "$ZIP_FILE_PATH" -d $TMP_DIR_PATH > /dev/null 2>&1
 echo "Unzip completed ($?)"
 
 # Rename for future steps
