@@ -15,9 +15,15 @@ First, install the software, using [the command you want](https://opencode.ai/do
 ## Define configuration file
 
 Then, define a configuration file, e.g. `~/.config/opencode/opencode.json` with the content below.
+
 > [!TIP]
-> Note here we refer to two Orange tools: **LLMProxy** accessible from outside the company, and **OpenRama** only from internal network.
+> Note here we refer to three Orange tools: **LLMProxy** accessible from outside the company,**OpenRama** only from internal network, and **GitHub Copilot** with the enterprise edition.
 > If you are not an Orange employee or subcontractor, prefer apply another provider.
+> GitHub Copilot is usable even if not from an Enterprise edition.
+
+> [!CAUTION]
+> Always refer to the providers and LLM policies
+> and be compliant with your company policies.
 
 ```json
 {
@@ -97,10 +103,11 @@ You may notice several things:
 - First, there are two endpoints to reach which are a public endpoints for a facade / proxy named. **LLMProxy** based on [liteLLM](https://www.litellm.ai/) and OpenRama based on [vLLM](https://vllm.ai/)
 - LLM accessible for OpenCode are listed in this file
 - It defines also a configuration for the Figma MCP server (optional)
-
+- Nothing about GitHub Copilot defined here, the available LLM are managed through the Enterprise solution
 
 > [!CAUTION]
-> As developers OpenRama is prefered
+> As developers OpenRama is prefered for sovereign LLM and touchy topics,
+> otherwise use GitHub Copilot with the accounts provided by the company (i.e. with Europe hosting of data).
 
 > [!TIP]
 > You should keep the elements you need, maybe only one proxy and not Figma settings
@@ -117,7 +124,7 @@ In order to use LLMProxy or OpenRama, you will need to define API Keys.
 
 For LLMProxy, you must join a team. Find the one you need through the Dinootoo landing page.
 
-For OpenRama, you can ask for a key in the "tech console".
+For OpenRama and GitHub Copilot, you can ask for a key in the "tech console".
 
 ## Plug to LLMProxy / OpenRama
 
@@ -135,12 +142,13 @@ Otherwise you can define the configuration file you need, e.g. edit `~/.local/sh
   "llm-proxy": {
     "type": "api",
     "key": "sk-..."
-  },
+   },
   "github-copilot": {
     "type": "oauth",
-    "refresh": "...",
-    "access": "...",
-    "expires": 0
+    "access": "gho_...",
+    "refresh": "gho_...",
+    "expires": 0,
+    "enterpriseUrl": "orange.ghe.com"
   },
   "openrama": {
     "type": "api",
@@ -149,6 +157,9 @@ Otherwise you can define the configuration file you need, e.g. edit `~/.local/sh
 }
 ```
 where `key` are your API key. Use suitable names to make the link between authentication and configuration.
+
+> [!NOTE]
+> This file can be defined by OpenCode using the `/connect` command.
 
 ## Environment variables
 
