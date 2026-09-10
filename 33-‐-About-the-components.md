@@ -53,6 +53,16 @@ Components are also explained [in the design system website](https://unified-des
 - [Alert Message](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsalertmessage)
 - [Inline Alert](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinlinealert)
 
+## Foundations
+
+### Typography
+
+- [Display](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsdisplay)
+- [Heading](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsheading)
+- [Body](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbody)
+- [Label](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslabel)
+- [Code](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscode)
+
 ## Indicators
 
 ### Badges
@@ -60,6 +70,11 @@ Components are also explained [in the design system website](https://unified-des
 - [Badge Count](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgecount)
 - [Badge Icon](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgeicon)
 - [Badge Standard](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgestandard)
+
+### Progress
+
+- [Circular](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscircularprogressindicator/)
+- [Linear](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslinearprogressindicator/)
 
 ### Tags
 
@@ -79,9 +94,15 @@ Components are also explained [in the design system website](https://unified-des
 
 - [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink/)
 
+### List items
+
+- [Static](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsstaticlistitem/)
+- [Navigation](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsnavigationlistitem)
+
 ### Bars
 
 - [Tab Bar](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar)
+- [Tab View](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabview)
 - [Toolbar Bottom](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbarbottom)
 - [Toolbar Top](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbartop)
 
