@@ -4,11 +4,12 @@ Here are all the steps to follow when releasing a new version of OUDS iOS.
 
 - [Make earlier release](#make-earlier-release-alpha-beta-release-candidate)
 - [Prepare release](#prepare-release)
+- [Update documentation](#update-documentation)
+- [Update wiki](#update-wiki)
+- [Build XCFramework](#build-xcframework)
 - [Release](#release)
   * [Update Git main branch](#update-git-main-branch)
   * [Publish release to GitHub](#publish-release-to-github)
-- [About documentation](#about-documentation)
-- [Update wiki](#update-wiki)
 - [Prepare Next Release](#prepare-next-release)
 
 ## Make earlier release (alpha, beta, release candidate)
@@ -95,6 +96,52 @@ The actions to do are:
 
 - Review and merge this pull request on GitHub using **squash and merge commits strategy**. Delete your old temporary branch.<br /><br />
 
+## Update documentation
+
+The documentation tool in use is [Swift DocC](https://www.swift.org/documentation/docc/) ; we use the [swift-docc-plugin](https://github.com/swiftlang/swift-docc-plugin) to produce documentation from the codebase and generate HTML assets for static websites.
+Of course the doccarchives can be created from Xcode.
+
+To update the online documentation run the script `generateWebDocumentation.sh`.
+The documentation is stored in the dedicated GitHub repository [ouds-ios-documentation](https://github.com/Orange-OpenSource/ouds-ios-documentation) so as to avoid to have the documentation increasing the size of the repository. It can have an impact for users who want to download the OUDS Swift Package as dependency for their project.
+
+```shell
+cd scripts && ./generateWebDocumentation.sh --libversion=X.Y.Z --usegit --nozip
+```
+
+Keep in mind everything is stored in _/tmp_ folder with the execution timestamp, thus if you asked for a ZIP archive or want to get the generated files, look for files named "ouds-docs".
+
+The plugin produces a lot of files, a lot. For example for our v2.3.0, more than 82,058 files have been created for a ZIP archive of about +120 MB.
+Thus, keeping all versions of the documentation is a non-sense, no one will read it and it will increase the size of the branch in our VCS tool, consuming a lot of bandwidth, and reaching limits of Git to handle large amounts of file. We would like to avoid to force developers to define a specific Git configuration to handle such massive branch.
+
+We prefer to build ZIP documentation and _Xcode_ _doccarchives_ to add as artifacts of releases.
+Thus, the online version of the documentation is for the last release, and each release in GitHub contains _doccarchive_ files generated through _Xcode_ and ZIP of HTML files picked from the *gh-pages*.
+
+> [!NOTE]
+> When the documentation has been updated (i.e. repository update and live on GitHub Pages), create a release for the documentation.
+> Just define a tag (cryptographically signed if possible) and a release title with the same tag as the package (i.e. X.Y.Z)
+
+## Update wiki
+
+Some pages of [the wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) may need to be updated:
+- [Number of tokens and objects in FAQ](https://github.com/Orange-OpenSource/ouds-ios/wiki/0-%E2%80%90-FAQ-(Frequently-Asked-Questions)#how-many-tokens-and-components-ouds-ios-provides)
+- [Availability of API](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API)
+- [Page of themes](https://github.com/Orange-OpenSource/ouds-ios/wiki/31-%E2%80%90-About-the-themes#available-themes)
+- [Page of components](https://github.com/Orange-OpenSource/ouds-ios/wiki/33-%E2%80%90-About-the-components)
+- [Page of modules](https://github.com/Orange-OpenSource/ouds-ios/wiki/32-%E2%80%90-About-the-modules)
+- [Details about hacks for Figma](https://github.com/Orange-OpenSource/ouds-ios/wiki/23-%E2%80%90-Figma-troubleshooting)
+
+## Build XCFramework
+
+Some users need, instead of the source code exposed through the repository with Swift Package Manager, an XCFramework.
+Run the command line below:
+
+```bash
+./scripts/build-xcframework.sh X.Y.Z
+```
+
+It will generate in the _dist_ folder the XCFramework, its SHA256 checksum and a readme.
+Compress all these elements into one *OUDS-iOS-X.Y.Z-XCFramework.zip* archive. It must be added in the release and given to the users.
+
 ## Release
 
 ### Update Git main branch
@@ -153,40 +200,6 @@ Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
 
 You can also [look inside this commit](https://github.com/Orange-OpenSource/ouds-ios/commit/5ce9b68aa03304fef91fc45ef43a379b4f22f98b) for example.
 
-## About documentation
-
-The documentation tool in use is [Swift DocC](https://www.swift.org/documentation/docc/) ; we use the [swift-docc-plugin](https://github.com/swiftlang/swift-docc-plugin) to produce documentation from the codebase and generate HTML assets for static websites.
-Of course the doccarchives can be created from Xcode.
-
-To update the online documentation run the script `generateWebDocumentation.sh`. The `swift package generate-documentation` will be called, assets generated, and everything sent to GitHub Pages (if *--usegit* option used).
-The documentation is stored in the dedicated GitHub repository [ouds-ios-documentation](https://github.com/Orange-OpenSource/ouds-ios-documentation) so as to avoid to have the documentation increasing the size of the repository. It can have an impact for users who want to download the OUDS Swift Package as dependency for their project.
-
-```shell
-cd scripts && ./generateWebDocumentation.sh --libversion=X.Y.Z --usegit --nozip
-```
-
-Keep in mind everything is stored in _/tmp_ folder with the execution timestamp, thus if you asked for a ZIP archive or want to get the generated files, look for files named "ouds-docs".
-
-The plugin produces a lot of files, a lot. For example for our v2.3.0, more than 82,058 files have been created for a ZIP archive of about +120 MB.
-Thus, keeping all versions of the documentation is a non-sense, no one will read it and it will increase the size of the branch in our VCS tool, consuming a lot of bandwidth, and reaching limits of Git to handle large amounts of file. We would like to avoid to force developers to define a specific Git configuration to handle such massive branch.
-
-We prefer to build ZIP documentation and _Xcode_ _doccarchives_ to add as artifacts of releases.
-Thus, the online version of the documentation is for the last release, and each release in GitHub contains _doccarchive_ files generated through _Xcode_ and ZIP of HTML files picked from the *gh-pages*.
-
-> [!NOTE]
-> When the documentation has been updated (i.e. repository update and live on GitHub Pages), create a release for the documentation.
-> Just define a tag and a release title with the same tag as the package (i.e. X.Y.Z)
-
-## Update wiki
-
-Some pages of [the wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) may need to be updated:
-- [Number of tokens and objects in FAQ](https://github.com/Orange-OpenSource/ouds-ios/wiki/0-%E2%80%90-FAQ-(Frequently-Asked-Questions)#how-many-tokens-and-components-ouds-ios-provides)
-- [Availability of API](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API)
-- [Page of themes](https://github.com/Orange-OpenSource/ouds-ios/wiki/31-%E2%80%90-About-the-themes#available-themes)
-- [Page of components](https://github.com/Orange-OpenSource/ouds-ios/wiki/33-%E2%80%90-About-the-components)
-- [Page of modules](https://github.com/Orange-OpenSource/ouds-ios/wiki/32-%E2%80%90-About-the-modules)
-- [Details about hacks for Figma](https://github.com/Orange-OpenSource/ouds-ios/wiki/23-%E2%80%90-Figma-troubleshooting)
-
 ### Publish release to GitHub
 
 > [!CAUTION]
@@ -208,29 +221,17 @@ gpg --armor --detach-sign ouds-doccarchive.zip
 # gpg --local-user KEY_ID --armor --detach-sign ouds-doccarchive.zip
 ```
 
-- Export from documentation build the discovery tutorial and renamed to *Tutorial-discovery.doccarchive.zip*
+- Export from documentation build the discovery, onboarding and lime tutorials and rename them to *Tutorial-discovery.doccarchive.zip*, *Tutorial-onboarding.doccarchive.zip* and *Tutorial-lime.doccarchive.zip*.
 
-- (optional but recommended) Sign the archive with GPG to get the Tutorial-discovery.doccarchive.zip.asc file
+- (optional but recommended) Sign the archives with GPG to get the .asc files for the tutorial zip files.
 
 ```shell
 gpg --armor --detach-sign Tutorial-discovery.doccarchive.zip
+gpg --armor --detach-sign Tutorial-onboarding.doccarchive.zip
+gpg --armor --detach-sign Tutorial-lime.doccarchive.zip
 # Or if you have several keys, choose the one you need
 # gpg --local-user KEY_ID --armor --detach-sign Tutorial-discovery.doccarchive.zip
 ```
-
-- Export from documentation build the discovery tutorial and renamed to *Tutorial-onboarding.doccarchive.zip*
-
-- (optional but recommended) Sign the archive with GPG to get the Tutorial-onboarding.doccarchive.zip.asc file
-
-```shell
-gpg --armor --detach-sign Tutorial-onboarding.doccarchive.zip
-# Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign Tutorial-onboarding.doccarchive.zip
-```
-
-> [!NOTE]
-> Until v1.2.0 included the GitHub Page branch was exported, zipped and signed to be put then as artifacts associated to the release.
-> Because there are so many files (more than 60,000 files for v1.3.0), and because DocC archives are saved as artifacts, we do not export HTML doc as artifacts now
 
 - Clone the [wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) (available at https://github.com/Orange-OpenSource/ouds-ios.wiki.git), compress its content as ZIP, rename to *ouds-ios.wiki.zip*
 
@@ -242,9 +243,17 @@ gpg --armor --detach-sign ouds-ios.wiki.zip
 # gpg --local-user KEY_ID --armor --detach-sign ouds-ios.wiki.zip
 ```
 
-- From previous release get wiki assets first, then sign it like wiki archive (optional but recommended)
+- From previous release get wiki assets first, update them if nedded, then sign it like wiki archive (optional but recommended)
 
 - Go to [GitHub Releases](https://github.com/Orange-OpenSource/ouds-ios/releases).
+
+- With the XCFramework ZIP archive created previously (containing global .xcframework, its SHA256 checksum and Markdown info file), sign it.
+
+```shell
+gpg --armor --detach-sign OUDS-iOS-X.Y.Z-XCFramework.zip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign OUDS-iOS-X.Y.Z-XCFramework.zip
+```
 
 - Click on `Draft a new release`.
 
@@ -263,11 +272,11 @@ gpg --armor --detach-sign ouds-ios.wiki.zip
 > Y should be HEAD or the new tag if it exists
 > Run this command on main branch.    
 
-- Upload all artifacts (zips and .asc files)
+- Upload all artifacts (zips and .asc files): wiki, wiki assets, documentation archive, 3 tutorials, XCFramework
 
 - Publish the release
 
-A bit lost? Quite simple: [look this release and do the same thing](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/1.0.0).
+A bit lost? Quite simple: [look this release and do the same thing](https://github.com/Orange-OpenSource/ouds-ios/releases/tag/3.1.0).
 
 > [!Important]
 > You must make a release of the OUDS Swift Package before app release so as to make the app point to the stable tag
