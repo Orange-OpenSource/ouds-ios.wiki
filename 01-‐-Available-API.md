@@ -20,6 +20,8 @@ Find below curated lists of tokens, components, modules and themes and the assoc
 | Orange Inverse     |   0.17.0    |                  |     0.20.0 (1.0.0-beta.1)          |          1.5.0             |
 | [Sosh](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)     |   0.17.0    |                  |               |          2.7.0             |
 | [Wireframe](https://ios.unified-design-system.orange.com/documentation/oudsthemeswireframe/)     |   0.17.0    |                  |               |          2.7.0             |
+| [White label](https://ios.unified-design-system.orange.com/documentation/oudsthemeswhitelabel/)     |   3.1.0    |                  |               |          (backed to Wireframe)             |
+
 
 # 🎇 Modules
 
