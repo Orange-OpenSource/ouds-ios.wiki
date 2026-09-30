@@ -6,7 +6,7 @@ Here are all the steps to follow when releasing a new version of OUDS iOS.
 - [Prepare release](#prepare-release)
 - [Update documentation](#update-documentation)
 - [Update wiki](#update-wiki)
-- [Build XCFramework](#build-xcframework)
+- [Build XCFramework objects](#build-xcframework-objects)
 - [Release](#release)
   * [Update Git main branch](#update-git-main-branch)
   * [Publish release to GitHub](#publish-release-to-github)
@@ -130,7 +130,7 @@ Some pages of [the wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) may
 - [Page of modules](https://github.com/Orange-OpenSource/ouds-ios/wiki/32-%E2%80%90-About-the-modules)
 - [Details about hacks for Figma](https://github.com/Orange-OpenSource/ouds-ios/wiki/23-%E2%80%90-Figma-troubleshooting)
 
-## Build XCFramework
+## Build XCFramework objects
 
 Some users need, instead of the source code exposed through the repository with Swift Package Manager, an XCFramework.
 Run the command line below:
@@ -139,8 +139,9 @@ Run the command line below:
 ./scripts/build-xcframework.sh X.Y.Z
 ```
 
-It will generate in the _dist_ folder the XCFramework, its SHA256 checksum and a readme.
-Compress all these elements into one *OUDS-iOS-X.Y.Z-XCFramework.zip* archive. It must be added in the release and given to the users.
+It will generate in the _dist_ folder the two XCFramework objects, its SHA256 checksum and a readme.
+Compress all these elements into one *OUDS-iOS-$TARGET-X.Y.Z-XCFramework.zip* archive. It must be added in the release and given to the users.
+`$TARGET` here should be clear, like `OrangeSosh` for the XCFramework embeding Orange and Sosh themes, or `Orange` for the one with Prange and Orange Compact themes.
 
 ## Release
 
