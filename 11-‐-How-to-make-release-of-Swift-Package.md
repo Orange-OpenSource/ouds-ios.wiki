@@ -251,9 +251,11 @@ gpg --armor --detach-sign ouds-ios.wiki.zip
 - With the XCFramework ZIP archive created previously (containing global .xcframework, its SHA256 checksum and Markdown info file), sign it.
 
 ```shell
-gpg --armor --detach-sign OUDS-iOS-X.Y.Z-XCFramework.zip
+gpg --armor --detach-sign OUDS-iOS-OrangeSosh-X.Y.Z-XCFramework.zip
+gpg --armor --detach-sign OUDS-iOS-Orange-X.Y.Z-XCFramework.zip
 # Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign OUDS-iOS-X.Y.Z-XCFramework.zip
+# gpg --local-user KEY_ID --armor --detach-sign OUDS-iOS-OrangeSosh-X.Y.Z-XCFramework.zip
+# gpg --local-user KEY_ID --armor --detach-sign OUDS-iOS-Orange-X.Y.Z-XCFramework.zip
 ```
 
 - Click on `Draft a new release`.
