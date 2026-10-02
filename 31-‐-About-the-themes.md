@@ -5,6 +5,7 @@ Today several themes are available:
 - the [Orange Compact theme](https://ios.unified-design-system.orange.com/documentation/oudsthemesorangecompact/)
 - the [Sosh theme](https://ios.unified-design-system.orange.com/documentation/oudsthemessosh/)
 - the [Wireframe theme](https://ios.unified-design-system.orange.com/documentation/oudsthemeswireframe)
+- the [White Label theme](https://ios.unified-design-system.orange.com/documentation/oudsthemeswhitelabel)
 
 They both are based on a kind of abstract theme ([OUDS Theme](https://ios.unified-design-system.orange.com/documentation/ouds/themes)).
 You can get more details [about API availability here](https://github.com/Orange-OpenSource/ouds-ios/wiki/01-%E2%80%90-Available-API).
