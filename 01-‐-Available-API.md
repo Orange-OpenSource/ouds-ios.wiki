@@ -74,7 +74,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Tab bar](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar)     |   1.0.0  |      2.2.0        |               |               |      1.0.0         |
 | [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)     |   0.18.0   |       3.0.0          |               |               |      1.5.0         |
 | [Text Area](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextarea)     |  1.4.0    |    2.2.0   |               |               |    1.2.1         |
-| [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)     |  0.20.0 (1.0.0-beta.1)    |   2.3.0    |               |               |     1.4.1          |
+| [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)     |  0.20.0 (1.0.0-beta.1)    |   3.1.0    |               |               |     1.4.1          |
 | [Toolbar Bottom](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbarbottom)     |  1.4.0    |       |               |               |    1.0.0         |
 | [Toolbar Top](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbartop)     |  1.4.0    |       |               |               |    1.1.0         |
 | [Typography ](https://ios.unified-design-system.orange.com/documentation/oudscomponents/foundations)     |  3.0.0    |       |               |               |    1.0.0         |
