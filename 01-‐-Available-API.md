@@ -51,12 +51,10 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Checkbox Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker)   |  0.14.0   |    0.21.0 (1.0.0-beta.2)             |               |               |        /       |
 | [Filter Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsfilterchip)     |  0.17.0    |    2.3.0              |               |               |      1.5.0         |
 | [Suggestion Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudssuggestionchip)     |  0.17.0    |    2.3.0              |               |               |      1.5.0         |
-| [Categorical tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscategoricaltag)     |  3.2.0   |                  |               |               |       1.1.0        |
 | [Chip picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudschippicker)     |  0.17.0    |     0.21.0 (1.0.0-beta.2)            |               |               |               |
 | [Divider (horizontal)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)    |   0.14.0   |  0.16.0                |         |               |      1.0.0         |
 | [Divider (vertical)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)    |   0.14.0   |    0.16.0              |        |               |       1.0.0        |
 | [Inline Alert](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinlinealert)     |   1.3.0   |     2.3.0            |               |               |      1.0.0         |
-| [Input tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinputtag)     |  0.21.0 (1.0.0-beta.2)   |                  |      3.0.0         |               |       1.2.0        |
 | [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |   3.1.0   | |  |  2.3.0        |
 | [List Item (static)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsstaticlistitem)     |  3.0.0    |                  |               |               |       1.0.0        |
 | [List Item (navigation)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsnavigationlistitem)     |  3.0.0    |                  |               |               |       1.0.0        |
@@ -74,6 +72,8 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |       2.3.0          |               |               |      1.5.0         |
 | [Tab bar](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar)     |   1.0.0  |      2.2.0        |               |               |      1.0.0         |
 | [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)     |   0.18.0   |       3.0.0          |               |               |      1.5.0         |
+| [Tag (categorical)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscategoricaltag)     |  3.2.0   |                  |               |               |       1.1.0        |
+| [Tag (input)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinputtag)     |  0.21.0 (1.0.0-beta.2)   |                  |      3.0.0         |               |       1.2.0        |
 | [Text Area](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextarea)     |  1.4.0    |    2.2.0   |               |               |    1.2.1         |
 | [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)     |  0.20.0 (1.0.0-beta.1)    |   3.1.0    |               |               |     1.4.1          |
 | [Toolbar Bottom](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbarbottom)     |  1.4.0    |       |               |               |    1.0.0         |
