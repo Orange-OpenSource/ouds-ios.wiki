@@ -78,7 +78,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Text Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput)     |  0.20.0 (1.0.0-beta.1)    |   3.1.0    |               |               |     1.4.1          |
 | [Toolbar Bottom](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbarbottom)     |  1.4.0    |       |               |               |    1.0.0         |
 | [Toolbar Top](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbartop)     |  1.4.0    |       |               |               |    1.1.0         |
-| [Typography ](https://ios.unified-design-system.orange.com/documentation/oudscomponents/foundations)     |  3.0.0    |       |               |               |    1.0.0         |
+| [Typography](https://ios.unified-design-system.orange.com/documentation/oudscomponents/foundations)     |  3.0.0    |   3.2.0    |               |               |    1.1.0         |
 
 # 📀 Tokens
 
@@ -135,7 +135,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Effect Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/effectsemantictokens)        |   0.22.0 (1.0.0-beta.3)   |       3.0.0          |               |               |
 | [Font Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontmultiplesemantictokens)       |   < 0.8.0   |        0.21.0 (1.0.0-beta.2)          |               |               |
 | [Font Composite Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontcompositesemantictokens)       |   < 0.8.0   |     0.22.0 (1.0.0-beta.3)             |               |               |
-| [Font Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontsemantictokens)       |   < 0.8.0   |       0.21.0 (1.0.0-beta.2)           |               |               |
+| [Font Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/fontsemantictokens)       |   < 0.8.0   |       3.2.0           |               |               |
 | [Grid Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/gridsemantictokens)                 |   < 0.8.0   |       0.21.0 (1.0.0-beta.2)          |               |               |
 | [Opacity Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/opacitysemantictokens)              |   < 0.8.0   |        0.21.0 (1.0.0-beta.2)          |               |                  |            |
 | [Size Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/sizemultiplesemantictokens)        |   < 0.8.0   |      0.21.0 (1.0.0-beta.2)            |               |               |
