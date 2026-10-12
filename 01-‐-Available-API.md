@@ -51,6 +51,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Checkbox Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker)   |  0.14.0   |    0.21.0 (1.0.0-beta.2)             |               |               |        /       |
 | [Filter Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsfilterchip)     |  0.17.0    |    2.3.0              |               |               |      1.5.0         |
 | [Suggestion Chip](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudssuggestionchip)     |  0.17.0    |    2.3.0              |               |               |      1.5.0         |
+| [Categorical tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscategoricaltag)     |  3.2.0   |                  |               |               |       1.1.0        |
 | [Chip picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudschippicker)     |  0.17.0    |     0.21.0 (1.0.0-beta.2)            |               |               |               |
 | [Divider (horizontal)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider)    |   0.14.0   |  0.16.0                |         |               |      1.0.0         |
 | [Divider (vertical)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsverticaldivider)    |   0.14.0   |    0.16.0              |        |               |       1.0.0        |
