@@ -66,7 +66,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem)     |  0.12.0    |     3.1.0         |               |               |       1.4.0        |
 | [Radio Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker)     |  0.14.0    |      3.1.0           |               |               |      /         |
 | Select     |      |                  |               |               |               |               |
-| [Skeleton](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsskeleton)     |   3.2.0  |     1.1.0        |               |               |      1.0.0         |
+| [Skeleton](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsskeleton)     |   3.2.0  |     1.1.0 
 | Spinner    |      |                  |               |               |               |               |
 | [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)     |   0.14.0  |     1.1.0         |               |               |      1.5.0         |
 | [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |       2.3.0          |               |               |      1.5.0         |
