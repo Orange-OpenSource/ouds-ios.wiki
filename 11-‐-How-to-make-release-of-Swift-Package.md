@@ -28,18 +28,12 @@ These tags must be done on *develop* branch.
 > a beta n°1 will be tagged 1.2.3-beta.1,
 > an alpha n°1 will be tagged 1.2.3-alpha.1
 
-The *snapshot* tag (x.y.z-SNAPSHOT) is not used in this project, only *SNAPSHOT*.
-
-The actions to do are:
-- update the SBOM
-- update the online documentation if relevant
-- define the tag on *develop* branch depending to what should be the next release
+The *snapshot* tag (x.y.z-SNAPSHOT) is not used in this project, only *SNAPSHOT*, moved each night if needed to the last commit.
 
 > [!CAUTION]
 > These notions of alpha and beta releases are not the same as
 > the alpha builds (i.e. build a feature branch without tags) and
-> the beta builds (i.e. in OUDS context nightly builds tagged with "ci" and "Test_Flight" suffixes).
-> alpha and beta builds are for the design system toolbox app
+> the beta builds (i.e. in OUDS context nightly builds tagged with "ci" and "Test_Flight" suffixes in the [design toolbox repo](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox)).
 
 > [!NOTE]
 > __Beta and release candidate tags__ (i.e. x.y.z-beta.* and x.y.z-rc.*) must be done on develop branch
