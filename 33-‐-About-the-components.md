@@ -76,8 +76,13 @@ Components are also explained [in the design system website](https://unified-des
 - [Circular](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscircularprogressindicator/)
 - [Linear](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslinearprogressindicator/)
 
+### Skeleton
+
+- [Skeleton](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsskeleton/)
+
 ### Tags
 
+- [Categorical Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscategoricaltag/)
 - [Input Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinputtag/)
 - [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)
 
