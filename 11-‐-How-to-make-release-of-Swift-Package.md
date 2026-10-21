@@ -210,7 +210,7 @@ You can also [look inside this commit](https://github.com/Orange-OpenSource/ouds
 
 - Define the ZIP archive of the documentation by compressing all doccarchives files into one ZIP, and add it in artifact. The doccarchives to compress must be exported from the Xcode pane after documentation build. Name the archive *ouds-doccarchive.zip*.
 
-- (optional but recommended) Sign the archive with GPG to get the ouds-doccarchive.zip.asc file
+- Sign the archive with GPG to get the ouds-doccarchive.zip.asc file
 
 ```shell
 gpg --armor --detach-sign ouds-doccarchive.zip
@@ -220,7 +220,7 @@ gpg --armor --detach-sign ouds-doccarchive.zip
 
 - Export from documentation build the discovery, onboarding and lime tutorials and rename them to *Tutorial-discovery.doccarchive.zip*, *Tutorial-onboarding.doccarchive.zip* and *Tutorial-lime.doccarchive.zip*.
 
-- (optional but recommended) Sign the archives with GPG to get the .asc files for the tutorial zip files.
+- Sign the archives with GPG to get the .asc files for the tutorial zip files.
 
 ```shell
 gpg --armor --detach-sign Tutorial-discovery.doccarchive.zip
@@ -232,7 +232,7 @@ gpg --armor --detach-sign Tutorial-lime.doccarchive.zip
 
 - Clone the [wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) (available at https://github.com/Orange-OpenSource/ouds-ios.wiki.git), compress its content as ZIP, rename to *ouds-ios.wiki.zip*
 
-- (optional but recommended) Sign the archive with GPG to get the ouds-ios.wiki.zip.asc file
+- Sign the archive with GPG to get the ouds-ios.wiki.zip.asc file
 
 ```shell
 gpg --armor --detach-sign ouds-ios.wiki.zip
