@@ -28,11 +28,6 @@ These tags must be done on *develop* branch.
 
 The *snapshot* tag (x.y.z-SNAPSHOT) is not used in this project.
 
-The actions to do are:
-- update the SBOM
-- update the 3rd parties
-- define the tag on *develop* branch depending to what should be the next release
-
 > [!CAUTION]
 > These notions of alpha and beta releases are not the same as
 > the alpha builds (i.e. build a feature branch without tags) and
@@ -93,6 +88,8 @@ bundle exec fastlane update_3rd_parties
 bundle exec fastlane update_sbom
 ```
 
+Keep somewhere the SBOM to put it in release artifacts in the end.
+
 >[!IMPORTANT]
 > Keeping up-to-date the SBOM and check for vulnerabilities is important for both software quality, users trust and legal obligations like the *Cyber Resilience Act* or *NIS2*.
 
@@ -118,20 +115,20 @@ In the _merge commit_ message add the changelog, the authors and the details. Th
 Below is an example of what should be a merge commit in `main` branch for a release (ignore of course // lines, see [this commit for example](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/commit/b43d4c70453fd1606e8f526d9e59d70a34654419)). You can also precise the tokens library version and the OUDS iOS Swift Package version:
 
 ```text
-Version 0.17.0 (#666) // [DO NOT ADD THIS COMMENT] <--- Commit title, #666 is PR nummber for the design toolbox project, GitHub suggests it
+Version 3.2.0 (#666) // [DO NOT ADD THIS COMMENT] <--- Commit title, #666 is PR nummber for the design toolbox project, GitHub suggests it
 
 // [DO NOT ADD THIS LINE] Below is commit body, keep an empty line
-Release of version 0.17.0
-Embeds OUDS iOS Swift Package v0.17.0
+Release of version 3.2.0
+Embeds OUDS iOS Swift Package v3.2.0
 Embeds token libraries:
-- Core OUDS version: 1.3.0
-- Core Orange version: 1.1.0
-- Brand Orange version: 1.3.0
-- Core Sosh version: 1.1.0
-- Brand Sosh version: 1.3.0
-- Core Wireframe version: 1.0.0
-- Brand Wireframe version: 1.1.0
-- Brand Orange Compact Tools version: 1.3.0
+- Core OUDS version: 1.11.0
+- Core Orange version: 1.2.0
+- Brand Orange version: 2.7.0
+- Core Sosh version: 1.4.0
+- Brand Sosh version: 2.7.0
+- Core Wireframe version: 1.5.0
+- Brand Wireframe version: 2.7.0
+- Brand Orange Compact version: 2.7.0
 
 See below the full CHANGELOG details.
 
@@ -173,12 +170,20 @@ Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
 
 - Get the artifacts (app zip, dSYm zip, IPA) when build is done and compress them in an *AppStore.zip* file. You should get previous reelase artifact to copy/paste AppStore screenshots.
 
-- (optional but recommended) Sign the archive with GPG to get the AppStore.zip.asc file
+- Sign the archive with GPG to get the AppStore.zip.asc file
 
 ```shell
 gpg --armor --detach-sign AppStore.zip
 # Or if you have several keys, choose the one you need
 # gpg --local-user KEY_ID --armor --detach-sign AppStore.zip
+```
+
+- Same thing for SBOM
+
+```shell
+gpg --armor --detach-sign SBOM.json
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign SBOM.json
 ```
 
 - Go to [GitHub Releases](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/releases).
@@ -205,8 +210,8 @@ gpg --armor --detach-sign AppStore.zip
 - Publish the release
 
 > [!NOTE]
-> The internal portal managinng projects for App Store requires to have PNG images without alpha channel.
-> If you make screenshots you may need to remove this transaprency.
+> The internal portal managing projects for App Store requires to have PNG images without alpha channel.
+> If you make screenshots you may need to remove this transparency.
 > You can use GIMP for example to remove the alpha channel.
 
 > [!CAUTION]
