@@ -78,6 +78,8 @@ The *snapshot* tag (x.y.z-SNAPSHOT) is not used in this project, only *SNAPSHOT*
 > [!IMPORTANT]
 > Keeping up-to-date the SBOM and check for vulnerabilities is important for both software quality, users trust and legal obligations like the Cyber Resilience Act or NIS2.
 
+Keep the SBOM somewhere so as to add it in release artifacts in the end.
+
 - Update also the displayed versions of themes and components
 
     ```shell
@@ -153,19 +155,19 @@ In the _merge commit_ message add the changelog, the authors and the details. Th
 Below is an example of what should be a merge commit in `main` branch for a release (ignore of course // lines, see [this commit for example](https://github.com/Orange-OpenSource/ouds-ios/commit/4b68bdb021c426d5e001b6c4fc3e200e2a19db28)):
 
 ```text
-Version 0.17.0 (#113) // [DO NOT ADD THIS COMMENT] <--- Commit title, #113 is PR nummber, GitHub suggests it
+Version 3.2.0 (#113) // [DO NOT ADD THIS COMMENT] <--- Commit title, #113 is PR nummber, GitHub suggests it
 
 // [DO NOT ADD THIS LINE] Below is commit body, keep an empty line
-Release of version 0.17.0
+Release of version 3.2.0
 Embeds token libraries:
-- Core OUDS version: 1.3.0
-- Core Orange version: 1.1.0
-- Brand Orange version: 1.3.0
-- Core Sosh version: 1.1.0
-- Brand Sosh version: 1.3.0
-- Core Wireframe version: 1.0.0
-- Brand Wireframe version: 1.1.0
-- Brand Orange Compact version: 1.3.0
+- Core OUDS version: 1.11.0
+- Core Orange version: 1.2.0
+- Brand Orange version: 2.7.0
+- Core Sosh version: 1.4.0
+- Brand Sosh version: 2.7.0
+- Core Wireframe version: 1.5.0
+- Brand Wireframe version: 2.7.0
+- Brand Orange Compact version: 2.7.0
 
 See below the full CHANGELOG details.
 
@@ -250,6 +252,14 @@ gpg --armor --detach-sign OUDS-iOS-Orange-X.Y.Z-XCFramework.zip
 # Or if you have several keys, choose the one you need
 # gpg --local-user KEY_ID --armor --detach-sign OUDS-iOS-OrangeSosh-X.Y.Z-XCFramework.zip
 # gpg --local-user KEY_ID --armor --detach-sign OUDS-iOS-Orange-X.Y.Z-XCFramework.zip
+```
+
+- Same thing for the SBOM
+
+```shell
+gpg --armor --detach-sign SBOM.json
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign SBOM.json
 ```
 
 - Click on `Draft a new release`.
