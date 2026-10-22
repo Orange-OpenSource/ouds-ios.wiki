@@ -126,6 +126,8 @@ Some pages of [the wiki](https://github.com/Orange-OpenSource/ouds-ios/wiki) may
 - [Page of modules](https://github.com/Orange-OpenSource/ouds-ios/wiki/32-%E2%80%90-About-the-modules)
 - [Details about hacks for Figma](https://github.com/Orange-OpenSource/ouds-ios/wiki/23-%E2%80%90-Figma-troubleshooting)
 
+When the wiki is updated, create a tag on it.
+
 ## Build XCFramework objects
 
 Some users need, instead of the source code exposed through the repository with Swift Package Manager, an XCFramework.
