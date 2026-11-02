@@ -50,6 +50,7 @@ Components are also explained [in the design system website](https://unified-des
 
 ## Dialogs
 
+- [Alert Banner](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsalertbanner)
 - [Alert Message](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsalertmessage)
 - [Inline Alert](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinlinealert)
 
