@@ -55,7 +55,7 @@ Be sure everything work as expected.
 
 Build the GitHub Pages documentatin (without online push):
 ```shell
-./generateWebDocumentation.sh --libversion=DEBUG --nozip
+./generate-web-documentation..sh --libversion=DEBUG --nozip
 ```
 
 Build and test the Swift Package:

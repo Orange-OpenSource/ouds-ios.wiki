@@ -6,7 +6,7 @@ The documentation based on *doccarchives* can be generated using the [swift-docc
 To run the script:
 ```shell
 # Replace X.Y.Z by your versions numbers
-./generateWebDocumentation.sh --libversion=X.Y.Z --usegit
+./generate-web-documentation.sh --libversion=X.Y.Z --usegit
 ```
 
 > [!CAUTION]

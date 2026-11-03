@@ -83,7 +83,7 @@ Keep the SBOM somewhere so as to add it in release artifacts in the end.
 - Update also the displayed versions of themes and components
 
     ```shell
-    cd scripts && ./updateTokensLibraryVersion.sh && cd ..
+    cd scripts && ./update-tokens-library-version.sh && cd ..
     ```
 
 - Verify the changes mentioned above, then commit and push.
@@ -97,11 +97,11 @@ Keep the SBOM somewhere so as to add it in release artifacts in the end.
 The documentation tool in use is [Swift DocC](https://www.swift.org/documentation/docc/) ; we use the [swift-docc-plugin](https://github.com/swiftlang/swift-docc-plugin) to produce documentation from the codebase and generate HTML assets for static websites.
 Of course the doccarchives can be created from Xcode.
 
-To update the online documentation run the script `generateWebDocumentation.sh`.
+To update the online documentation run the script `generate-web-documentation..sh`.
 The documentation is stored in the dedicated GitHub repository [ouds-ios-documentation](https://github.com/Orange-OpenSource/ouds-ios-documentation) so as to avoid to have the documentation increasing the size of the repository. It can have an impact for users who want to download the OUDS Swift Package as dependency for their project.
 
 ```shell
-cd scripts && ./generateWebDocumentation.sh --libversion=X.Y.Z --usegit --nozip
+cd scripts && ./generate-web-documentation..sh --libversion=X.Y.Z --usegit --nozip
 ```
 
 Keep in mind everything is stored in _/tmp_ folder with the execution timestamp, thus if you asked for a ZIP archive or want to get the generated files, look for files named "ouds-docs".

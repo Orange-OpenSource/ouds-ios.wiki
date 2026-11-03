@@ -56,7 +56,7 @@ Check if the source code documentation needs to be updated: do not refer to remo
 Update DocC catalogs, Swift doc, README, etc.
 
 Do not forget to update the documentation so as to precise the version of the tokens library you used.
-The [updateTokensLibraryVersion.sh script](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/scripts/updateTokensLibraryVersion.sh) does the job using a Swift file containing versions.
+The [update-tokens-library-version.sh script](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/scripts/update-tokens-library-version.sh) does the job using a Swift file containing versions.
 If you want to change versions, look for the "🧬" symbol; version are displayed in documentation in several locations.
 
 ## Build alpha version or check locally
@@ -169,5 +169,5 @@ Need inspiration? Have a look [on that commit](https://github.com/Orange-OpenSou
 ### Maintain documentation
 
 Do not forget to update the documentation so as to precise the version of the tokens library you used.
-The [updateTokensLibraryVersion.sh script](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/scripts/updateTokensLibraryVersion.sh) does the job using a Swift file containing versions.
+The [update-tokens-library-version.sh script](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/scripts/update-tokens-library-version.sh) does the job using a Swift file containing versions.
 If you want to change versions, look for the "🧬" symbol; version are displayed in documentation in several locations.
