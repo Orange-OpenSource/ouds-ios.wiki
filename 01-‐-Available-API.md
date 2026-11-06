@@ -59,6 +59,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink)     |  0.11.0    |   3.1.0   | |  |  2.3.0        |
 | [List Item (static)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsstaticlistitem)     |  3.0.0    |  3.2.0                |               |               |       1.2.0        |
 | [List Item (navigation)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsnavigationlistitem)     |  3.0.0    |      3.2.0            |               |               |       1.2.0        |
+| [List Item (navigation link)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsnavigationlink)     |  3.0.0    |      3.2.0            |               |               |       1.2.0        |
 | [Password Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspasswordinput)     |  1.2.0    |    3.2.0       |               |               |       1.3.1       |
 | [Progress indicator (circular)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscircularprogressindicator)     |  3.0.0    |    3.1.0       |               |               |       1.2.0       |
 | [Progress indicator (linear)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslinearprogressindicator)     |  3.0.0    |           |               |               |       1.1.0       |
