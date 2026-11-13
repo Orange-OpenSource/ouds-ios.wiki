@@ -44,7 +44,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Badge Count](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgecount)     |   2.2.0   |        2.3.0         |               |               |      1.2.0         |
 | [Badge Icon](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgeicon)     |   2.2.0   |        2.3.0         |               |               |      1.3.0         |
 | [Badge Standard](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgestandard)     |   0.17.0   |        2.3.0         |               |               |      1.2.0         |
-| [Bullet List](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist)     |   1.2.0   |      3.2.0      |               |               |      1.1.0         |
+| [Bullet List](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist)     |   1.2.0   |      3.3.0      |               |               |      1.1.0         |
 | [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       3.1.0   |           |               |       3.4.0      |
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |      1.0.0      |               |               |      2.4.0         |
 | [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxindeterminate)    |   0.12.0  |     1.0.0      |               |               |      2.4.0         |
@@ -103,10 +103,10 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Control Item Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/controlitemcomponenttokens)|    0.13.0   |     2.1.0        |               |               |
 | [Divider Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/dividercomponenttokens)     |    0.13.0   |     0.21.0 (1.0.0-beta.2)       |               |               |
 | [Expand Link Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/expandlinkcomponenttokens)     |    0.20.0 (1.0.0-beta.1)   |     0.21.0 (1.0.0-beta.2)          |               |               |
-| [Icon Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/iconcomponenttokens)     |    0.20.0 (1.0.0-beta.1)   |      0.22.0 (1.0.0-beta.3)         |               |               |
+| [Icon Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/iconcomponenttokens)     |    0.20.0 (1.0.0-beta.1)   |      3.3.0         |               |               |
 | [Link Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/linkcomponenttokens)     |    0.10.0   |       3.0.0       |               |               |
-| [List Item Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/listitemcomponenttokens)     |    3.0.0   |                 |               |               |
-| [Pin Code Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/pincodeinputcomponenttokens)     |    0.17.0   |     3.0.0           |               |               |
+| [List Item Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/listitemcomponenttokens)     |    3.0.0   |     3.3.0            |               |               |
+| [Pin Code Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/pincodeinputcomponenttokens)     |    0.17.0   |     3.3.0           |               |               |
 | [Progress Indicator Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/progressindicatorcomponenttokens)     |    3.0.0   |               |               |               |
 | [Quantity Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/quantityinputcomponenttokens)     |    0.17.0   |       0.21.0 (1.0.0-beta.2)          |               |               |
 | [Radio Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/radiobuttoncomponenttokens)     |    0.12.0   |       0.21.0 (1.0.0-beta.2)           |               |               |
@@ -118,7 +118,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Tab Component Tokens (contained)](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/containedtabscomponenttokens)     |    3.3.0   |           |               |               |
 | [Tag Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/tagcomponenttokens)     |    0.10.0   |      0.21.0 (1.0.0-beta.2)     |               |               |
 | [Tag Input Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/taginputcomponenttokens)     |    0.17.0   |     0.21.0 (1.0.0-beta.2)      |               |               |
-| [Text Input Component tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/textinputcomponenttokens) |       0.17.0 |     3.0.0      |               |               |
+| [Text Input Component tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/textinputcomponenttokens) |       0.17.0 |     3.3.0      |               |               |
 | [Text Area Component tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/textinputcomponenttokens) |       0.17.0 |     3.0.0      |               |               |
 | [Toast Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/toastcomponenttokens)     |    3.0.0   |           |               |               |
 | [Typography Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/typographycomponenttokens)     |    3.0.0   |           |               |               |
@@ -128,10 +128,10 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | Name                                 | Added since | Last updated on | Deprecated since | Removed since |
 |--------------------------------------|-------------|-----------------|------------------|---------------|
 | [Border Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/bordersemantictokens)               |   < 0.8.0   |      0.21.0 (1.0.0-beta.2)      |               |               |
-| [Color Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorsemantictokens)                |   < 0.8.0   |       3.0.0          |               |               |
+| [Color Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorsemantictokens)                |   < 0.8.0   |       3.3.0          |               |               |
 | [Color Mode Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormodesemantictokens/)                |   0.13.0   |       0.21.0 (1.0.0-beta.2)          |               |               |
 | [Color Mode Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormodemultiplesemantictokens/)                |   0.13.0   |       0.21.0 (1.0.0-beta.2)          |               |               |
-| [Color Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormultiplesemantictokens)       |   < 0.8.0   |       0.21.0 (1.0.0-beta.2)          |               |               |
+| [Color Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colormultiplesemantictokens)       |   < 0.8.0   |       3.3.0          |               |               |
 | [Color Chart Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorchartsemantictokens)                |   0.17.0   |      3.0.0           |               |               |
 | [Color Chart Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/colorchartmultiplesemantictokens)                |   0.17.0   |      0.21.0 (1.0.0-beta.2)           |               |               |
 | [Elevation Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/elevationmultiplesemantictokens)        |   0.20.0 (1.0.0-beta.1)   |      0.21.0 (1.0.0-beta.2)            |               |               |
@@ -146,7 +146,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Size Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/sizemultiplesemantictokens)        |   < 0.8.0   |      0.21.0 (1.0.0-beta.2)            |               |               |
 | [Size Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/sizesemantictokens)                 |   < 0.8.0   |       3.0.0          |               |               |
 | [Space Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacemultiplesemantictokens/)       |   < 0.8.0   |       0.21.0 (1.0.0-beta.2)           |               |               |
-| [Space Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacesemantictokens)                |   < 0.8.0   |         3.0.0         |               |               |
+| [Space Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacesemantictokens)                |   < 0.8.0   |         3.3.0         |               |               |
 | [Space Multiple Semantic Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenssemantic/spacemultiplesemantictokens)        |   < 0.8.0   |       0.21.0 (1.0.0-beta.2)           |               |               |
 
 ## Raw tokens
@@ -158,10 +158,10 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Border Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/borderrawtokens)     |   < 0.8.0   |      0.21.0 (1.0.0-beta.2)      |               |               |
 | [Color Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/colorrawtokens)      |   < 0.8.0   |     3.0.0             |               |               |
 | [Color Mode Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/colormoderawtokens)      |   0.13.0   |     0.21.0 (1.0.0-beta.2)             |               |               |
-| [Dimension Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/dimensionrawtokens)  |   < 0.8.0   |   3.0.0             |               |               |
+| [Dimension Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/dimensionrawtokens)  |   < 0.8.0   |   3.3.0             |               |               |
 | [Elevation Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/elevationrawtokens)  |   < 0.8.0   |    0.21.0 (1.0.0-beta.2)              |               |               |
 | [Effect Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/effectrawtokens)        |   0.22.0 (1.0.0-beta.3)   |       3.0.0          |               |               |
-| [Font Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/fontrawtokens)       |   < 0.8.0   |     0.21.0 (1.0.0-beta.2)            |               |               |
+| [Font Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/fontrawtokens)       |   < 0.8.0   |     3.3.0            |               |               |
 | [Grid Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/gridrawtokens)       |   < 0.8.0   |      3.0.0           |               |               |
 | [Opacity Raw Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokensraw/opacityrawtokens)    |   < 0.8.0   |    0.21.0 (1.0.0-beta.2)              |               |               |
 
