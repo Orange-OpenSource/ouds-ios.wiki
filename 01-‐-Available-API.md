@@ -97,6 +97,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Bullet List Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/bulletlistcomponenttokens)     |    0.10.0   |        0.21.0 (1.0.0-beta.2)          |               |               |
 | [Button Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttoncomponenttokens)     |    0.9.0   |        3.0.0          |               |               |
 | [Button Mono Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/buttonmonocomponenttokens)     |    0.16.0   |        0.21.0 (1.0.0-beta.2)          |               |               |
+| [Card Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/cardcomponenttokens)     |    3.3.0   |          |               |               |
 | [Checkbox Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/checkboxcomponenttokens)     |    0.10.0   |     0.21.0 (1.0.0-beta.2)      |               |               |
 | [Chip Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/chipcomponenttokens)     |    0.10.0   |      0.21.0 (1.0.0-beta.2)     |               |               |
 | [Control Item Component Tokens](https://ios.unified-design-system.orange.com/documentation/oudstokenscomponent/controlitemcomponenttokens)|    0.13.0   |     2.1.0        |               |               |
