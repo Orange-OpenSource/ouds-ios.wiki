@@ -230,7 +230,7 @@ gpg --armor --detach-sign SBOM.json
     \## [Unreleased]\(https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/compare/X.Y.Z...develop)
     ```
     
-    - Update in Xcode the version of DesignToolbox target to U.V.W (the new version you suppose it will be) and increment build number
+    - Update in Xcode the version of DesignToolbox targets (iOS, tvOS, macOS, visionOS, watchOS) to U.V.W (the new version you suppose it will be) and increment build numbers by 1
 
     - Point to the devleop branch of the OUDS Swift Package
 
