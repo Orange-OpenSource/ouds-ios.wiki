@@ -63,7 +63,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Password Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspasswordinput)     |  1.2.0    |    3.2.0       |               |               |       1.3.1       |
 | [Progress indicator (circular)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscircularprogressindicator)     |  3.0.0    |    3.1.0       |               |               |       1.2.0       |
 | [Progress indicator (linear)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslinearprogressindicator)     |  3.0.0    |           |               |               |       1.1.0       |
-| [PIN Code Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspincodeinput)     |  1.4.0    |      3.2.0     |               |               |      1.4.0         |
+| [PIN Code Input](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspincodeinput)     |  1.4.0    |      3.3.0     |               |               |      1.4.0         |
 | [Radio](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio)     |  0.12.0    |     3.1.0      |               |               |      1.4.0         |
 | [Radio Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradioitem)     |  0.12.0    |     3.3.0         |               |               |       1.4.0        |
 | [Radio Picker](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker)     |  0.14.0    |      3.1.0           |               |               |      /         |
