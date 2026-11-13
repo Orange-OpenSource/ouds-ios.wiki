@@ -157,19 +157,19 @@ In the _merge commit_ message add the changelog, the authors and the details. Th
 Below is an example of what should be a merge commit in `main` branch for a release (ignore of course // lines, see [this commit for example](https://github.com/Orange-OpenSource/ouds-ios/commit/4b68bdb021c426d5e001b6c4fc3e200e2a19db28)):
 
 ```text
-Version 3.2.0 (#113) // [DO NOT ADD THIS COMMENT] <--- Commit title, #113 is PR nummber, GitHub suggests it
+Version 3.3.0 (#113) // [DO NOT ADD THIS COMMENT] <--- Commit title, #113 is PR nummber, GitHub suggests it
 
 // [DO NOT ADD THIS LINE] Below is commit body, keep an empty line
 Release of version 3.2.0
 Embeds token libraries:
-- Core OUDS version: 1.11.0
+- Core OUDS version: 1.12.0
 - Core Orange version: 1.2.0
-- Brand Orange version: 2.7.0
+- Brand Orange version: 2.8.0
 - Core Sosh version: 1.4.0
-- Brand Sosh version: 2.7.0
+- Brand Sosh version: 2.8.0
 - Core Wireframe version: 1.5.0
-- Brand Wireframe version: 2.7.0
-- Brand Orange Compact version: 2.7.0
+- Brand Wireframe version: 2.8.0
+- Brand Orange Compact version: 2.8.0
 
 See below the full CHANGELOG details.
 
@@ -190,7 +190,6 @@ Fixed:
 - [Library] Fix some typos in documentation ([#89](#89))
 
 // [DO NOT ADD THIS LINE] Add in co authors anyone working on the commits being merged, add the ones who contributed (copy-paste if too lazy, use the ones you need)
-Co-authored-by: Benoit Suzanne <benoit.suzanne@orange.com>
 Co-authored-by: Pierre-Yves Lapersonne <pierreyves.lapersonne@orange.com>
 Co-authored-by: Ludovic Pinel <ludovic.pinel@orange.com>
 Co-authored-by: boosted-bot <boosted-bot@users.noreply.github.com>
