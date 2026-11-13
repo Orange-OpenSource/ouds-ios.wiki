@@ -149,7 +149,6 @@ Fixed:
 - About menu item (Orange-OpenSource/ouds-ios#218)
 
 // [DO NOT ADD THIS LINE] Add in co authors anyone working on the commits being merged, add the ones who contributed (copy-paste if too lazy, use the ones you need)
-Co-authored-by: Benoit Suzanne <benoit.suzanne@orange.com>
 Co-authored-by: Pierre-Yves Lapersonne <pierreyves.lapersonne@orange.com>
 Co-authored-by: Ludovic Pinel <ludovic.pinel@orange.com>
 Co-authored-by: boosted-bot <boosted-bot@users.noreply.github.com>
