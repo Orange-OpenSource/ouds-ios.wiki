@@ -72,6 +72,8 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Switch](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch)     |   0.14.0  |     1.1.0         |               |               |      1.5.0         |
 | [Switch Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem)     |   0.14.0  |       3.3.0          |               |               |      1.5.0         |
 | [Tab bar](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar)     |   1.0.0  |      2.2.0        |               |               |      1.0.0         |
+| [Tab bar (tab view)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabview)     |   1.0.0  |      3.0.0        |               |               |      1.0.0         |
+| [Tab bar (Liquid Glass tab view)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsliquidglasstabview)     |   1.0.0  |      3.0.0        |               |               |      1.0.0         |
 | [Tag](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag)     |   0.18.0   |       3.0.0          |               |               |      1.5.0         |
 | [Tag (categorical)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscategoricaltag)     |  3.2.0   |                  |               |               |       1.1.0        |
 | [Tag (input)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinputtag)     |  0.21.0 (1.0.0-beta.2)   |                  |      3.0.0         |               |       1.2.0        |
