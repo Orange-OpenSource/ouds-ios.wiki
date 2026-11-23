@@ -26,7 +26,7 @@ Then click on "play" button for the _Nightly build (beta version)_ schedule. It 
 For stable builds, go to `Pipeline > New Pipeline` in the iOS app distribution project.
 Then click on "New pipeline" button, and run the build-stable step.
 
-# Use Apple Transporter
+# Or instead use Apple Transporter
 
 ## 1. Download Apple Transporter
 
@@ -52,7 +52,7 @@ You then will see the status of the upload and processing by TestFlight.
 
 <img width="952" height="756" alt="Screenshot of Transporter with upload details" src="https://github.com/user-attachments/assets/04d87c9c-f970-4ddf-9985-bc4ce9ad4c95" />
 
-## 5. Associate like before the build to a test team
+# Finish upload by associating the build to a test team
 
 You will see the upload freshly added to TestFlight. You can check the version and build numbers.
 When the process is done, add the build to the test team.
