@@ -37,28 +37,29 @@ Connect your Apple developer account to it (the same Apple account you use for T
 
 From the artifacts you got after run of build steps, find the IPA file: it is the app to upload to TestFlight, signed with the suitable certificates.
 
-<img width="345" height="191" alt="1" src="https://github.com/user-attachments/assets/c699a348-46c4-49b4-8349-d8b191d9724a" />
+<img width="345" height="191" alt="Finder listing artefacts" src="https://github.com/user-attachments/assets/c699a348-46c4-49b4-8349-d8b191d9724a" />
 
 ## 3. Add the app
 
 Click on the big blue button, and select the IPA file.
 
-<img width="952" height="756" alt="3" src="https://github.com/user-attachments/assets/1d57a5cf-15da-4ac5-afc1-ed7d20aec503" />
+<img width="952" height="756" alt="Screenshot of Transporter asking for IPA selection" src="https://github.com/user-attachments/assets/c61a8a08-c2bd-45fe-bbe9-cb98cbb0a639" />
 
 ## 4. Distribute the app to TestFlight
 
 Then click on the "distribute" big blue button.
 You then will see the status of the upload and processing by TestFlight.
 
-<img width="952" height="756" alt="5" src="https://github.com/user-attachments/assets/04d87c9c-f970-4ddf-9985-bc4ce9ad4c95" />
+<img width="952" height="756" alt="Screenshot of Transporter with upload details" src="https://github.com/user-attachments/assets/04d87c9c-f970-4ddf-9985-bc4ce9ad4c95" />
 
 ## 5. Associate like before the build to a test team
 
 You will see the upload freshly added to TestFlight. You can check the version and build numbers.
 When the process is done, add the build to the test team.
 
-<img width="1147" height="187" alt="Capture d’écran 2026-11-23 à 13 34 43" src="https://github.com/user-attachments/assets/2825f22f-20aa-45d2-b9b3-cbaa402e3833" />
-<img width="313" height="546" alt="Capture d’écran 2026-11-23 à 13 35 04" src="https://github.com/user-attachments/assets/b6dd93f5-cd8b-4e95-9522-b535f10dc64e" />
+<img width="1147" height="187" alt="Builds list" src="https://github.com/user-attachments/assets/2825f22f-20aa-45d2-b9b3-cbaa402e3833" />
+
+<img width="313" height="546" alt="Testing groups" src="https://github.com/user-attachments/assets/b6dd93f5-cd8b-4e95-9522-b535f10dc64e" />
 
 > [!TIP]
 > There is 1 internal test group for OUDS, dedicated to developers, with automatic uploads of builds
