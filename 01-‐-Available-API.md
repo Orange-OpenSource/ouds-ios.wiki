@@ -45,7 +45,7 @@ NOTE: Use for example an online markdown editor or a local one to format the tab
 | [Badge Icon](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgeicon)     |   2.2.0   |        2.3.0         |               |               |      1.3.0         |
 | [Badge Standard](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgestandard)     |   0.17.0   |        2.3.0         |               |               |      1.2.0         |
 | [Bullet List](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist)     |   1.2.0   |      3.3.0      |               |               |      1.1.0         |
-| [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       3.1.0   |           |               |       3.4.0      |
+| [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton)     |    0.10.0   |       3.4.0   |           |               |       3.4.0      |
 | [Checkbox](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox)    |   0.12.0  |      1.0.0      |               |               |      2.4.0         |
 | [Checkbox Indeterminate](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxindeterminate)    |   0.12.0  |     1.0.0      |               |               |      2.4.0         |
 | [Checkbox Item](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxitem)   |  0.12.0   |      3.3.0            |               |               |      2.4.0         |
