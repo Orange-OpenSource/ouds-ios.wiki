@@ -15,7 +15,7 @@ There are several steps to follow to make a new major release, and prepare hit b
 > [!TIP]
 > We have a [script](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/scripts/check-API-break.sh) to use to find some breaks, or not.
 
-# Keep CHANGELOG clean
+# 1. Keep CHANGELOG clean
 
 Any entry in the CHANGELOG impliying a public break or a source break, must be identified and prefixed by a `**BREAKING:**` keyword.
 
@@ -24,7 +24,7 @@ For example:
 **BREAKING**: Semantic tokens of colors (tokens library v2.8) (https://github.com/Orange-OpenSource/ouds-ios/issues/1856)
 ```
 
-# Keep Git history clean
+# 2. Keep Git history clean
 
 Any commit providing a public break or a source break must be identified and prefixed with a bang `!`, and in the commit message `BREAKING CHANGE:` with the details.
 
@@ -39,28 +39,33 @@ some component tokens of icon have been removed.
 
 See for example [this commit](https://github.com/Orange-OpenSource/ouds-ios/commit/f8ad02e768eb2a75829964685d0eaa098785f343).
 
-# Update MIGRATION file
+# 3. Update MIGRATION file
 
 Add a new entry explaining how to make the migration from the last major version to the new one.
 Explain criticity, before/after actions and context.
 
 See for example [this entry](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/MIGRATION.md#v230--v300).
 
-# Update the migration SKILL file
+# 4. Update the migration SKILL file
 
 Add a new entry explaining for an AI agent how to make the migration. Keep explanations short and simple.
 
 See for example [this entry](https://github.com/Orange-OpenSource/ouds-ios/blob/develop/skills/ouds-ios-guide-migration/SKILL.md#v230--v300).
 
-# In the release note, identify breaking changes
+# 5. In the release note, identify breaking changes
 
 When you [generate the release note for the release on GitHub with the git-cliff pattern](https://github.com/Orange-OpenSource/ouds-ios/wiki/11-%E2%80%90-How-to-make-release-of-Swift-Package#publish-release-to-github), check if the breaking changes are identified in the dedicated section.
 
 See for example the [release 2.0.0](https://github.com/Orange-OpenSource/ouds-ios/discussions/1495).
 
-# In the release announcement, use the release note and add details
+# 6. In the release announcement, use the release note and add details
 
 In the release announcement, leave in "few words" sections the main changes.
 Add special sections about API / source / behavior breaks and workarounds.
 
 See for example [this release announcement](https://github.com/Orange-OpenSource/ouds-ios/discussions/1758).
+
+# 7. Update tutorials
+
+Because tutorials expose OUDS iOS codebases, they must be updated.
+Move the codebase to the next major version, and update both dependency settings and locks for Xcode projects.
