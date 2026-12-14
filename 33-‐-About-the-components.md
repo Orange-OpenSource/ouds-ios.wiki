@@ -9,10 +9,13 @@ Components are also explained [in the design system website](https://unified-des
 ## Actions
 
 - [Button](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton/)
+- [Button (Intent)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsintentbutton/)
 
 ## Content Display
 
 - [Bullet List](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist/)
+- [Card](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscard/)
+- [Card (action)](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsactioncard/)
 
 ## Controls
 
@@ -102,6 +105,7 @@ Components are also explained [in the design system website](https://unified-des
 
 ### List items
 
+- [Action](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsactionlistitem/)
 - [Static](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsstaticlistitem/)
 - [Navigation](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsnavigationlistitem)
 - [Navigation Link](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsnavigationlink)
