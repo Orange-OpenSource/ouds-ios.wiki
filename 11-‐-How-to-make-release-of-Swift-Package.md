@@ -137,7 +137,7 @@ Run the command line below:
 ./scripts/build-xcframework.sh X.Y.Z
 ```
 
-It will generate in the _dist_ folder the two XCFramework objects, its SHA256 checksum and a readme.
+It will generate in the _dist_ folder the two XCFramework objects, their SHA256 checksums and a readme.
 Compress all these elements into one *OUDS-iOS-$TARGET-X.Y.Z-XCFramework.zip* archive. It must be added in the release and given to the users.
 `$TARGET` here should be clear, like `OrangeSosh` for the XCFramework embeding Orange and Sosh themes, or `Orange` for the one with Prange and Orange Compact themes.
 
