@@ -16,7 +16,7 @@ Here are all the steps to follow when releasing a new version of OUDS iOS.
 
 You must comply with [semantic versioning rules](https://semver.org/).
 Choose the type of early release you want:
-- If you think the current *develop* code base will be almost equal to the next release make a *release candidate* (preferred)
+- If you think the current *develop* codebase will be almost equal to the next release make a *release candidate* (preferred)
 - If your users need a beta version and ask for it, make a *beta release*
 - If your users need an alpha version and ask for it, make a *alpha release*
 
